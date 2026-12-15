@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: portfolio-ci
+  group: portfolio-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:

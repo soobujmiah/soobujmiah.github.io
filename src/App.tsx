@@ -319,7 +319,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
   const home = copy;
   const about = site.pages[lang].about;
   const contact = site.pages[lang].contact;
-  const verified = site.research[lang].verified;
+  const research = site.research[lang];
   const roles = site.site.roles[lang];
   const { typed, complete, index } = useTypewriter(roles);
   const roleLine = useRef<HTMLSpanElement>(null);
@@ -328,16 +328,19 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
   const featuredProjects = (home.featuredProjects as string[]).map(slug => site.projects.find(project => project.slug === slug)).filter((project): project is Project => Boolean(project));
   const focus = home.focus as string[];
   const ticker = site.services.map(service => service.title[lang]);
-  return <div className="source-home">
+  const researchPanels = [
+    { id: 'verified', label: lang === 'en' ? 'VERIFIED' : 'যাচাইকৃত', title: lang === 'en' ? 'Verified work' : 'যাচাইকৃত কাজ', items: research.verified.slice(0, 3) },
+    { id: 'experimental', label: lang === 'en' ? 'EXPERIMENTAL' : 'পরীক্ষামূলক', title: lang === 'en' ? 'In qualification' : 'পরীক্ষাধীন', items: research.experimental.slice(0, 3) },
+    { id: 'limits', label: lang === 'en' ? 'NOT CLAIMED' : 'দাবি করা হয়নি', title: lang === 'en' ? 'Explicit boundaries' : 'স্পষ্ট সীমাবদ্ধতা', items: research.notClaimed.slice(0, 3) },
+  ];
+
+  return <div className="source-home core-home">
     <section className="hero source-hero" aria-labelledby="hero-title">
       <div className="hero-inner">
         <span className="tagline" data-reveal><span className="pulse" />{site.site.availability[lang]}</span>
         <h1 className="source-name" id="hero-title" data-reveal><span>{lang === 'en' ? 'Sobuj ' : 'সবুজ '}</span><span className="name-accent">{lang === 'en' ? 'Miah' : 'মিয়া'}</span></h1>
         <p className="source-role" data-reveal>
           <span className="sr-only">{roles.join(' · ')}</span>
-          {/* The invisible ghost reserves the width of the whole sentence, so the
-              block is the same size for every frame of the type/delete cycle.
-              The visible line is laid over it, left-anchored on the prompt. */}
           <span className="role-line" ref={roleLine} aria-hidden="true">
             <span className="role-ghost"><b>&gt;</b>{roles[index]}</span>
             <span className="role-live"><b>&gt;</b>{typed}<i className={complete ? 'role-caret is-idle' : 'role-caret'} /></span>
@@ -359,13 +362,13 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
 
     <div className="source-marquee" aria-hidden="true"><div>{[...ticker, ...ticker].map((item, index) => <span key={`${item}-${index}`}>{item}<b>◆</b></span>)}</div></div>
 
-    <section className="source-section" id="about" aria-labelledby="home-about-title">
+    <section className="source-section core-home-philosophy" id="about" aria-labelledby="home-about-title">
       <div className="source-wrap">
-        <SectionHeading number="01" label={lang === 'en' ? 'PROFILE' : 'পরিচিতি'} title={about.headline} lede={about.lede} id="home-about-title" />
+        <SectionHeading number="01" label={lang === 'en' ? 'PHILOSOPHY' : 'দর্শন ও পরিচিতি'} title={about.headline} lede={about.lede} id="home-about-title" />
         <div className="source-about-grid">
-          <div className="source-prose" data-reveal>{(about.paragraphs as string[]).slice(0, 2).map(paragraph => <p key={paragraph}>{paragraph}</p>)}<a className="text-link" href={routePath('about', lang)}>{lang === 'en' ? 'Full profile' : 'সম্পূর্ণ পরিচিতি'}<ArrowRight size={15} /></a></div>
+          <div className="source-prose" data-reveal>{(about.paragraphs as string[]).slice(0, 2).map(paragraph => <p key={paragraph}>{paragraph}</p>)}<a className="text-link" href={routePath('about', lang)}>{lang === 'en' ? 'Read the working philosophy' : 'কাজের দর্শন পড়ুন'}<ArrowRight size={15} /></a></div>
           <div className="source-side" data-reveal>
-            <aside className="quick-facts"><h3>{lang === 'en' ? 'QUICK FACTS' : 'সংক্ষেপে'}</h3><dl>
+            <aside className="quick-facts"><h3>{lang === 'en' ? 'OPERATING CONTEXT' : 'কাজের প্রেক্ষাপট'}</h3><dl>
               <div><dt>{lang === 'en' ? 'Location' : 'অবস্থান'}</dt><dd>{site.site.location[lang]}</dd></div>
               <div><dt>{lang === 'en' ? 'Timezone' : 'সময় অঞ্চল'}</dt><dd>{site.site.timezone[lang]}</dd></div>
               <div><dt>{about.educationLabel as string}</dt><dd>{about.educationValue as string}</dd></div>
@@ -375,7 +378,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
               <div className="terminal-bar"><i /><i /><i /><span>sobuj@portfolio: ~/work</span></div>
               <div className="terminal-body">
                 <p><b>$</b> cat ~/focus</p>{focus.slice(0, 3).map(item => <p className="terminal-result" key={item}><b>›</b> {item}</p>)}
-                <p className="terminal-gap"><b>$</b> research --verified</p>{verified.slice(0, 3).map(item => <p className="terminal-result" key={item}><b>✓</b> {item}</p>)}
+                <p className="terminal-gap"><b>$</b> research --verified</p>{research.verified.slice(0, 3).map(item => <p className="terminal-result" key={item}><b>✓</b> {item}</p>)}
               </div>
             </div>
           </div>
@@ -383,29 +386,67 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       </div>
     </section>
 
-    <section className="source-section source-section-alt" id="services" aria-labelledby="home-services-title">
+    <section className="source-section source-section-alt" id="ecosystem" aria-labelledby="home-ecosystem-title">
       <div className="source-wrap">
-        <SectionHeading number="02" label={lang === 'en' ? 'SERVICES' : 'সেবা'} title={home.servicesTitle as string} lede={home.servicesIntro as string} id="home-services-title" />
-        <ul className="home-index-list">{featuredServices.map((service, index) => <li key={service.slug} data-reveal>
-          <a href={routePath('service', lang, service.slug)}><span className="index-number">{String(index + 1).padStart(2, '0')}</span><span className="index-body"><b>{service.title[lang]}</b><em>{service.summary[lang]}</em></span><ArrowUpRight size={17} aria-hidden="true" /></a>
-        </li>)}</ul>
+        <SectionHeading number="02" label={lang === 'en' ? 'ECOSYSTEM' : 'প্রযুক্তি ও সক্ষমতা'} title={lang === 'en' ? 'A connected toolset' : 'সংযুক্ত প্রযুক্তি ও সক্ষমতা'} lede={lang === 'en' ? 'Capabilities are grouped by the work they support, not by a list of disconnected tools.' : 'বিচ্ছিন্ন টুলের তালিকা নয়—কোন সক্ষমতা কী ধরনের কাজে সহায়তা করে, সেই ভিত্তিতে সাজানো।'} id="home-ecosystem-title" />
+        <div className="home-ecosystem-grid">
+          {site.skills.map((group, i) => <article className="home-ecosystem-card" key={group.title.en} data-reveal>
+            <span className="home-ecosystem-index">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{group.title[lang]}</h3>
+            <ul>{group.items[lang].slice(0, 5).map(item => <li key={item}>{item}</li>)}</ul>
+          </article>)}
+        </div>
+        <a className="section-link" href={routePath('about', lang)}>{lang === 'en' ? 'Explore capabilities' : 'সক্ষমতাগুলো দেখুন'}<ArrowUpRight size={14} /></a>
+      </div>
+    </section>
+
+    <section className="source-section" id="work" aria-labelledby="home-projects-title">
+      <div className="source-wrap">
+        <SectionHeading number="03" label={lang === 'en' ? 'SELECTED WORK' : 'নির্বাচিত কাজ'} title={home.selectedTitle as string} lede={home.selectedIntro as string} id="home-projects-title" />
+        <div className="project-grid home-project-grid">{featuredProjects.slice(0, 3).map((project, index) => <ProjectCard key={project.slug} project={project} lang={lang} index={index} />)}</div>
+        <a className="section-link" href={routePath('projects', lang)}>{lang === 'en' ? 'All projects and case studies' : 'সব প্রকল্প ও কেস স্টাডি'}<ArrowUpRight size={14} /></a>
+      </div>
+    </section>
+
+    <section className="source-section source-section-alt" id="research" aria-labelledby="home-research-title">
+      <div className="source-wrap">
+        <SectionHeading number="04" label={lang === 'en' ? 'RESEARCH / EVIDENCE' : 'গবেষণা ও প্রমাণ'} title={lang === 'en' ? 'Show the boundary, not just the result' : 'শুধু ফল নয়, সীমাটিও স্পষ্ট'} lede={lang === 'en' ? 'Work is separated by what has been verified, what remains experimental, and what is not claimed.' : 'যা যাচাই হয়েছে, যা এখনো পরীক্ষাধীন এবং যা দাবি করা হচ্ছে না—তিনটি বিষয় আলাদা রাখা হয়।'} id="home-research-title" />
+        <div className="home-research-grid">
+          {researchPanels.map(panel => <article className={'home-research-panel home-research-panel--' + panel.id} key={panel.id} data-reveal>
+            <p className="home-research-label">{panel.label}</p>
+            <h3>{panel.title}</h3>
+            <ul>{panel.items.map(item => <li key={item}>{item}</li>)}</ul>
+          </article>)}
+        </div>
+        <a className="section-link" href={routePath('evidence', lang)}>{lang === 'en' ? 'Open the evidence register' : 'প্রমাণের নথি দেখুন'}<ArrowUpRight size={14} /></a>
+      </div>
+    </section>
+
+    <section className="source-section" id="services" aria-labelledby="home-services-title">
+      <div className="source-wrap">
+        <SectionHeading number="05" label={lang === 'en' ? 'SERVICES' : 'সেবা'} title={home.servicesTitle as string} lede={home.servicesIntro as string} id="home-services-title" />
+        <div className="service-grid home-service-grid home-index-list">{featuredServices.map((service, index) => <ServiceCard key={service.slug} service={service} lang={lang} index={index} />)}</div>
         <a className="section-link" href={routePath('services', lang)}>{lang === 'en' ? 'All services' : 'সব সেবা দেখুন'}<ArrowUpRight size={14} /></a>
       </div>
     </section>
 
-    <section className="source-section source-section-alt" id="work" aria-labelledby="home-projects-title">
+    <section className="source-section source-section-alt" id="experience" aria-labelledby="home-experience-title">
       <div className="source-wrap">
-        <SectionHeading number="03" label={lang === 'en' ? 'SELECTED WORK' : 'নির্বাচিত কাজ'} title={home.selectedTitle as string} lede={home.selectedIntro as string} id="home-projects-title" />
-        <ul className="home-index-list home-index-projects">{featuredProjects.slice(0, 3).map((project, index) => <li key={project.slug} data-reveal>
-          <a href={routePath('project', lang, project.slug)}><span className="index-number">{String(index + 1).padStart(2, '0')}</span><span className="index-body"><b>{project.name}</b><em>{project.category[lang]} · {project.state[lang]}</em></span><ArrowUpRight size={17} aria-hidden="true" /></a>
-        </li>)}</ul>
-        <a className="section-link" href={routePath('projects', lang)}>{lang === 'en' ? 'All projects' : 'সব প্রকল্প'}<ArrowUpRight size={14} /></a>
+        <SectionHeading number="06" label={lang === 'en' ? 'EXPERIENCE' : 'অভিজ্ঞতা'} title={lang === 'en' ? 'Work shaped by practice' : 'বাস্তব কাজ থেকে গড়ে ওঠা অভিজ্ঞতা'} lede={lang === 'en' ? 'A short view of the work history; the full timeline keeps the dates and responsibilities.' : 'কাজের ইতিহাসের সংক্ষিপ্ত অংশ; পূর্ণ টাইমলাইনে তারিখ ও দায়িত্ব বিস্তারিত রয়েছে।'} id="home-experience-title" />
+        <div className="home-experience-list">
+          {site.experience.slice(0, 3).map((item, index) => <article className="home-experience-item" key={item.role.en + item.organisation} data-reveal>
+            <span className="home-experience-index">{String(index + 1).padStart(2, '0')}</span>
+            <div className="home-experience-main"><p>{item.organisation} · {item.location[lang]}</p><h3>{item.role[lang]}</h3>{item.work[lang].slice(0, 1).map(task => <span key={task}>{task}</span>)}</div>
+            <time>{item.period}</time>
+          </article>)}
+        </div>
+        <a className="section-link" href={routePath('experience', lang)}>{lang === 'en' ? 'Full experience timeline' : 'সম্পূর্ণ অভিজ্ঞতার টাইমলাইন'}<ArrowUpRight size={14} /></a>
       </div>
     </section>
 
     <section className="source-section" id="process" aria-labelledby="home-process-title">
       <div className="source-wrap">
-        <SectionHeading number="04" label={home.processEyebrow as string} title={home.processTitle as string} lede={home.processLede as string} id="home-process-title" />
+        <SectionHeading number="07" label={home.processEyebrow as string} title={home.processTitle as string} lede={home.processLede as string} id="home-process-title" />
         <div className="process-grid">{site.site.process.map((step, index) => <article className="process-step" key={step.title.en} data-reveal>
           <span className="process-number">{String(index + 1).padStart(2, '0')}</span>
           <h3>{step.title[lang]}</h3><p>{step.body[lang]}</p>
@@ -414,9 +455,9 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     </section>
 
     <section className="source-section source-contact" id="contact" aria-labelledby="home-contact-title">
-      <div className="source-wrap"><SectionHeading number="05" label={lang === 'en' ? 'CONTACT' : 'যোগাযোগ'} title={contact.headline} lede={contact.lede} id="home-contact-title" />
+      <div className="source-wrap"><SectionHeading number="08" label={lang === 'en' ? 'CONTACT' : 'যোগাযোগ'} title={contact.headline} lede={contact.lede} id="home-contact-title" />
         <div className="contact-buttons" data-reveal>{directChannels(lang, true).map(item => <a
-          key={item.icon} className="contact-button" href={item.href} title={`${item.label}: ${item.value}`} aria-label={`${item.label}: ${item.value}`}
+          key={item.icon} className="contact-button" href={item.href} title={item.label + ': ' + item.value} aria-label={item.label + ': ' + item.value}
           {...(item.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         ><SocialIcon name={item.icon} /><span>{item.label}</span><ArrowUpRight size={14} /></a>)}</div>
       </div>

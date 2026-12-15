@@ -5,7 +5,7 @@
 - All changes are committed to redesign/immersive-core-portfolio, based on main.
 - Exactly one consolidated PR targets main.
 - No direct changes to main.
-- PR validation runs only on pull_request.
+- The existing Pages workflow is also the PR validation workflow: pull_request runs build and checks; artifact upload and deployment are explicitly skipped on PRs.
 - The existing Pages deployment workflow remains restricted to main pushes and manual dispatch.
 - No manual deployment, merge or production release is included in this task.
 
