@@ -2,8 +2,9 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperti
 import {
   ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Check,
   Code2, Cpu, Database, FlaskConical, FolderGit2, Globe2, Home, Mail, Monitor,
-  Moon, PenTool, Smartphone, Sun, UserRound, Clock3,
+  PenTool, Smartphone, UserRound, Clock3,
 } from 'lucide-react';
+import CoreExperience from './components/core/CoreExperience';
 import rawSite from './data/site-content.json';
 
 type Lang = 'en' | 'bn';
@@ -225,20 +226,10 @@ function useCountUp(target: number, active: boolean) {
 }
 
 function Header({ lang, path }: { lang: Lang; path: string }) {
-  const [light, setLight] = useState(() => document.documentElement.dataset.theme === 'light');
   const base = path.replace(/^\/bn(?=\/|$)/, '') || '/';
-  const languagePath = lang === 'en' ? `/bn${base === '/' ? '/' : base}` : base;
+  const languagePath = lang === 'en' ? '/bn' + (base === '/' ? '/' : base) : base;
   const icons: Record<string, typeof Home> = { about: UserRound, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
   const homePath = routePath('home', lang);
-
-  const toggleTheme = () => {
-    const next = !light;
-    document.documentElement.dataset.theme = next ? 'light' : 'dark';
-    document.querySelectorAll('meta[name="theme-color"]').forEach(element => element.setAttribute('content', next ? '#f6f7f3' : '#06070a'));
-    try { localStorage.setItem('sm-theme', next ? 'light' : 'dark'); } catch { /* storage can be disabled */ }
-    setLight(next);
-  };
-
   return <header className="site-header">
     <nav id="primary-nav" className="primary-nav" aria-label={lang === 'en' ? 'Main navigation' : 'প্রধান নেভিগেশন'}>
       <a className="dock-home-link" href={homePath} aria-label={lang === 'en' ? 'Home' : 'হোম'} title={lang === 'en' ? 'Home' : 'হোম'} aria-current={path === homePath ? 'page' : undefined}>
@@ -253,7 +244,6 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
       })}
     </nav>
     <span className="dock-separator" aria-hidden="true" />
-    <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={light ? (lang === 'en' ? 'Switch to dark theme' : 'ডার্ক থিম চালু করুন') : (lang === 'en' ? 'Switch to light theme' : 'লাইট থিম চালু করুন')} title={light ? 'Dark theme' : 'Light theme'}>{light ? <Moon size={16} /> : <Sun size={16} />}</button>
     <a className="language-switch" href={languagePath} lang={lang === 'en' ? 'bn' : 'en'} aria-label={lang === 'en' ? 'View this page in Bangla' : 'এই পৃষ্ঠাটি ইংরেজিতে দেখুন'}><Globe2 size={15} aria-hidden="true" /><span className="language-label">{lang === 'en' ? 'বাংলা' : 'EN'}</span></a>
     <a className="nav-contact" href={routePath('contact', lang)} aria-label={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} title={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} aria-current={path === routePath('contact', lang) ? 'page' : undefined}><ArrowUpRight size={18} aria-hidden="true" /></a>
   </header>;
@@ -355,6 +345,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
         </p>
         <p className="source-intro" data-reveal>{home.deck as string}</p>
         <div className="hero-actions" data-reveal><a className="button button-primary" href={routePath('contact', lang)}>{lang === 'en' ? 'Discuss a project' : 'কাজ নিয়ে কথা বলুন'}<ArrowUpRight size={16} /></a><a className="button button-quiet" href={routePath('projects', lang)}>{lang === 'en' ? 'View projects' : 'প্রকল্প দেখুন'}<ArrowDown size={15} /></a></div>
+        <CoreExperience lang={lang} />
         <ul className="focus-chips" aria-label={lang === 'en' ? 'Current focus areas' : 'বর্তমান কাজের ক্ষেত্র'}>{focus.map(item => <li key={item}>{item}</li>)}</ul>
         <div className="source-stats" data-reveal>
           <Stat value={8} suffix="+" label={lang === 'en' ? 'Years · self-reported' : 'বছর · স্ব-প্রতিবেদিত'} />

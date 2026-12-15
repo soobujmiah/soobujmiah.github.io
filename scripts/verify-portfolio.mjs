@@ -17,10 +17,15 @@ for (const lang of ['en', 'bn']) {
   for (const item of data.services) routes.push(`${base}/services/${item.slug}/`);
   for (const item of data.projects) routes.push(`${base}/projects/${item.slug}/`);
 }
-const publicSource = ['index.html', 'src/App.tsx', 'src/styles.css', 'src/data/site-content.json', 'scripts/create-routes.mjs'].map(read).join('\n');
+const publicSource = ['index.html', 'src/App.tsx', 'src/styles.css', 'src/core.css', 'src/components/core/CoreExperience.tsx', 'src/data/site-content.json', 'scripts/create-routes.mjs'].map(read).join('\n');
 const expectedProjects = ['ternux', 'adt', 'lai', 'ggen', 'songjog'];
 const baseUrl = data.site.url.replace(/\/$/, '');
 
+assert('The Pure Black theme uses the approved emerald palette and dark-only browser color scheme', read('src/core.css').includes('--void-black:#000000') && read('src/core.css').includes('--emerald:#00e676') && read('src/core.css').includes('--soft-light:#b7ffd1') && read('index.html').includes('content="dark"') && !read('index.html').includes('sm-theme'));
+assert('CORE provides three deterministic orbital rings and localized node selection', read('src/App.tsx').includes('<CoreExperience lang={lang} />') && read('src/components/core/CoreExperience.tsx').includes('360 / ringNodes.length') && read('src/components/core/CoreExperience.tsx').includes('aria-pressed={selectedId === node.id}') && read('src/components/core/CoreExperience.tsx').includes('setSelectedId(null)'));
+assert('CORE motion has a reduced-motion fallback and visible keyboard focus', read('src/core.css').includes('@media(prefers-reduced-motion:reduce)') && read('src/core.css').includes('.core-node:focus-visible') && read('src/components/core/CoreExperience.tsx').includes('aria-live="polite"'));
+assert('The primary navigation retains all public page destinations without a theme switch', ['about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'].every(key => read('src/App.tsx').includes("key: '" + key + "'")) && !read('src/App.tsx').includes('className="theme-toggle"'));
+assert('PR validation is separate from the main-only Pages deployment workflow', read('.github/workflows/validate.yml').includes('pull_request:') && read('.github/workflows/deploy.yml').includes('branches: [main]') && !read('.github/workflows/validate.yml').includes('deploy-pages'));
 assert('Bilingual content covers all profile pages', ['en', 'bn'].every(lang => ['home', 'about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'].every(page => data.pages[lang][page]?.title && data.pages[lang][page]?.description)));
 assert('Requested public projects are represented and removed projects stay absent', expectedProjects.every(slug => data.projects.some(project => project.slug === slug)) && !data.projects.some(project => ['datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)) && !/ternuxx/i.test(read('src/data/site-content.json') + read('src/App.tsx') + read('src/styles.css')));
 assert('Retired project routes redirect to the living page', read('scripts/create-routes.mjs').includes("['/projects/ternuxx/', '/projects/']") && read('scripts/create-routes.mjs').includes('http-equiv="refresh"'));
