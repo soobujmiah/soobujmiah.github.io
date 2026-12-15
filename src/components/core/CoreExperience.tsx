@@ -75,11 +75,11 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
     const resize=()=>{const rect=canvas.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,1.5);canvas.width=Math.max(1,Math.round(rect.width*d));canvas.height=Math.max(1,Math.round(rect.height*d));gl.viewport(0,0,canvas.width,canvas.height);};
     const draw=(now:number)=>{elapsed+=Math.min(48,now-last||16)/1000;last=now;gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(program);gl.uniform1f(time,elapsed);gl.uniform2f(pointer,mx,my);gl.uniform1f(scroll,scrollY);gl.drawArrays(gl.POINTS,0,points.length/3);if(!reduce.matches&&visible)frame=requestAnimationFrame(draw);};
     const start=()=>{cancelAnimationFrame(frame);if(!reduce.matches&&visible)frame=requestAnimationFrame(draw);else draw(performance.now());};
-    const onPointer=(event:PointerEvent)=>{const r=canvas.getBoundingClientRect();mx=((event.clientX-r.left)/r.width-.5)*2;my=((event.clientY-r.top)/r.height-.5)*2;if(!reduce.matches&&!frame)start();};
+    const stage=canvas.parentElement;const onPointer=(event:PointerEvent)=>{if(!stage)return;const r=stage.getBoundingClientRect();mx=((event.clientX-r.left)/r.width-.5)*2;my=((event.clientY-r.top)/r.height-.5)*2;if(!reduce.matches&&!frame)start();};
     const onScroll=()=>{const r=canvas.getBoundingClientRect();scrollY=Math.max(-1,Math.min(1,(window.innerHeight*.5-r.top)/Math.max(1,window.innerHeight)));};
     const observer=new IntersectionObserver(entries=>{visible=entries.some(entry=>entry.isIntersecting);start();},{threshold:.02});observer.observe(canvas);
-    resize();onScroll();start();window.addEventListener('resize',resize);window.addEventListener('scroll',onScroll,{passive:true});canvas.addEventListener('pointermove',onPointer,{passive:true});reduce.addEventListener('change',start);
-    return()=>{cancelAnimationFrame(frame);observer.disconnect();window.removeEventListener('resize',resize);window.removeEventListener('scroll',onScroll);canvas.removeEventListener('pointermove',onPointer);reduce.removeEventListener('change',start);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vertex);gl.deleteShader(fragment);};
+    resize();onScroll();start();window.addEventListener('resize',resize);window.addEventListener('scroll',onScroll,{passive:true});stage?.addEventListener('pointermove',onPointer,{passive:true});reduce.addEventListener('change',start);
+    return()=>{cancelAnimationFrame(frame);observer.disconnect();window.removeEventListener('resize',resize);window.removeEventListener('scroll',onScroll);stage?.removeEventListener('pointermove',onPointer);reduce.removeEventListener('change',start);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vertex);gl.deleteShader(fragment);};
   }, []);
   const localizedNodes = nodes[lang];
   const selected = localizedNodes.find(node => node.id === selectedId);
