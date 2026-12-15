@@ -39,8 +39,8 @@ const ringOrder: Ring[] = ['inner', 'middle', 'outer'];
 const ringRadius: Record<Ring, number> = { inner: 22, middle: 30, outer: 38 };
 const ringOffset: Record<Ring, number> = { inner: -90, middle: -45, outer: 0 };
 const copy = {
-  en: { eyebrow: 'CORE / PERSONAL ENGINEERING UNIVERSE', heading: 'Explore the system', intro: 'A connected view of engineering, software, research, and the projects behind the work.', identity: 'Independent Software & AI Systems Engineer', identityDetail: 'Practical software, Android systems, local AI research, and digital operations — grounded in real work.', select: 'Select a node to explore', open: 'Explore selected area', reset: 'Reset selection' },
-  bn: { eyebrow: 'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading: 'কাজের পরিসর ঘুরে দেখুন', intro: 'ইঞ্জিনিয়ারিং, সফটওয়্যার, গবেষণা ও প্রকল্পগুলোর একটি সংযুক্ত মানচিত্র।', identity: 'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail: 'বাস্তব কাজের ভিত্তিতে সফটওয়্যার, অ্যান্ড্রয়েড সিস্টেম, লোকাল এআই গবেষণা ও ডিজিটাল অপারেশন।', select: 'বিস্তারিত দেখতে একটি নোড নির্বাচন করুন', open: 'নির্বাচিত অংশ দেখুন', reset: 'নির্বাচন মুছুন' },
+  en: { eyebrow: 'CORE / PERSONAL ENGINEERING UNIVERSE', heading: 'Explore the system', intro: 'Engineering, software, research and the projects behind the work.', identity: 'Independent Software & AI Systems Engineer', identityDetail: 'Software, Android systems, local AI and digital operations.', select: 'Select a node', open: 'Explore selected area', reset: 'Reset selection' },
+  bn: { eyebrow: 'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading: 'কাজের পরিসর ঘুরে দেখুন', intro: 'ইঞ্জিনিয়ারিং, সফটওয়্যার, গবেষণা ও প্রকল্পের সংযুক্ত মানচিত্র।', identity: 'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail: 'সফটওয়্যার, অ্যান্ড্রয়েড সিস্টেম, লোকাল এআই ও ডিজিটাল অপারেশন।', select: 'একটি নোড নির্বাচন করুন', open: 'নির্বাচিত অংশ দেখুন', reset: 'নির্বাচন মুছুন' },
 };
 
 export default function CoreExperience({ lang }: { lang: Lang }) {
@@ -88,7 +88,6 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
         <span>{selected ? (lang === 'en' ? 'SELECTED / ' : 'নির্বাচিত / ') + selected.label : text.select}</span>
         <button type="button" onClick={() => setSelectedId(null)} disabled={!selected}>{text.reset}</button>
       </div>
-      <p className="core-hint">{lang === 'en' ? 'Choose any node. The centre updates before you open its page.' : 'যেকোনো নোড নির্বাচন করুন। পৃষ্ঠা খোলার আগে কেন্দ্রে তার বিবরণ দেখা যাবে।'}</p>
     </section>
   );
 }
