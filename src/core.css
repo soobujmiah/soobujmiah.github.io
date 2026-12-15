@@ -224,3 +224,23 @@ a{color:inherit}button{font:inherit}
   #main>.next-page{margin-bottom:16px;padding-inline:17px}
   #main>.next-page .next-page-inner{min-height:76px}
 }
+
+
+/* Cinematic CORE spatial chapter — WebGL depth field + accessible HTML controls */
+.core-experience{position:relative;width:min(100%,1240px);margin:clamp(56px,9vw,120px) auto clamp(36px,7vw,84px);padding:clamp(26px,5vw,58px) clamp(14px,3vw,36px);border:1px solid rgba(142,255,178,.16);border-radius:clamp(18px,3vw,34px);background:radial-gradient(ellipse at 50% 42%,rgba(0,230,118,.10),transparent 42%),linear-gradient(145deg,#07110b 0%,#020503 68%,#050b07 100%);box-shadow:0 50px 140px rgba(0,0,0,.52),inset 0 1px rgba(255,255,255,.04);overflow:hidden;isolation:isolate}
+.core-experience:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,transparent 20%,rgba(145,255,180,.035) 50%,transparent 80%);transform:translateX(-100%);animation:core-sweep 12s ease-in-out infinite}
+@keyframes core-sweep{0%,30%{transform:translateX(-100%)}70%,100%{transform:translateX(100%)}}
+.core-heading{position:relative;z-index:8;max-width:760px;margin:0 auto 8px;text-align:center}.core-heading h2{font-size:clamp(32px,5.2vw,64px);letter-spacing:-.06em}.core-heading>p:last-child{font-size:clamp(13px,1.2vw,16px)}
+.core-stage{position:relative;z-index:1;width:min(92vw,760px);aspect-ratio:1;margin:10px auto 0;border-radius:50%;background:radial-gradient(circle,rgba(0,230,118,.08),transparent 62%);perspective:1100px;transform-style:preserve-3d}
+.core-depth-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;filter:drop-shadow(0 0 18px rgba(0,230,118,.25))}
+.core-orbit-ring{z-index:1;transform:translate(-50%,-50%) rotateX(62deg);border-color:rgba(142,255,178,.24);box-shadow:0 0 36px rgba(0,230,118,.08)}
+.core-orbit-ring--inner{width:42%;height:42%;border-style:solid;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-18deg)}
+.core-orbit-ring--middle{width:64%;height:64%;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(24deg)}
+.core-orbit-ring--outer{width:84%;height:84%;border-style:dashed;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-34deg)}
+.core-axis{z-index:1;opacity:.35}.core-node{z-index:6;min-width:82px;max-width:126px;min-height:52px;border-radius:6px;background:rgba(2,12,7,.88);backdrop-filter:blur(12px);box-shadow:0 12px 30px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.05);transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s,box-shadow .3s}.core-node:hover,.core-node:focus-visible,.core-node.is-selected{transform:translate(-50%,-50%) translateZ(28px) scale(1.1);box-shadow:0 0 0 4px rgba(0,230,118,.08),0 0 36px rgba(0,230,118,.24)}
+.core-center{z-index:5;width:clamp(132px,19vw,176px);padding:16px;background:radial-gradient(circle at 50% 30%,rgba(19,85,43,.98),rgba(1,8,4,.99) 72%);box-shadow:0 0 0 10px rgba(0,230,118,.035),0 0 80px rgba(0,230,118,.22),inset 0 0 45px rgba(0,230,118,.16)}
+.core-depth-caption{position:absolute;z-index:7;left:50%;bottom:6%;transform:translateX(-50%);color:rgba(161,242,184,.48);font:500 8px/1.4 var(--font-mono);letter-spacing:.2em;white-space:nowrap;pointer-events:none}
+.core-hint{position:relative;z-index:8;margin:18px auto 0;max-width:64ch;color:rgba(191,226,200,.54);font:400 10px/1.7 var(--font-body);text-align:center}
+@media(max-width:760px){.core-experience{margin-inline:0;padding:26px 8px 22px}.core-stage{width:min(96vw,560px);aspect-ratio:1}.core-node{min-width:64px;max-width:90px;min-height:42px;padding:5px 5px}.core-node-label{font-size:9px}.core-center{width:clamp(112px,25vw,142px);padding:10px}.core-depth-caption{bottom:3%;font-size:7px}}
+@media(max-width:420px){.core-stage{width:100%;min-height:340px;aspect-ratio:1}.core-node{min-width:54px;max-width:70px;min-height:38px;padding:4px 3px}.core-node-label{font-size:8px}.core-center{width:108px}.core-depth-caption{letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){.core-experience:before{animation:none}.core-depth-canvas{filter:none}}

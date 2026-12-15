@@ -5,6 +5,7 @@ import {
   PenTool, Smartphone, UserRound, Clock3,
 } from 'lucide-react';
 import rawSite from './data/site-content.json';
+import CoreExperience from './components/core/CoreExperience';
 
 type Lang = 'en' | 'bn';
 type Localized = Record<Lang, string>;
@@ -227,6 +228,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     <div className="immersive-visual"><div className="immersive-orbit orbit-one"/><div className="immersive-orbit orbit-two"/><canvas ref={canvasRef} aria-hidden="true"/><div className="immersive-core-label"><span>SM / CORE</span><strong>{lang==='en'?'Independent systems':'স্বাধীন সিস্টেম'}</strong><small>ARM64 · WEB · AI</small></div><span className="immersive-coordinate coordinate-a">23.8431° N</span><span className="immersive-coordinate coordinate-b">90.2576° E</span>{!webglReady&&<span className="immersive-fallback">{lang==='en'?'3D scene unavailable; navigation remains accessible':'3D দৃশ্য অনুপলব্ধ; নেভিগেশন সচল'}</span>}</div>
     <section className="immersive-explorer"><div className="immersive-explorer-head"><span>{lang==='en'?'EXPLORE THE SYSTEM':'সিস্টেম ঘুরে দেখুন'}</span><span>0{labels.findIndex(x=>x.id===active)+1} / 04</span></div><div className="immersive-tabs" role="tablist">{labels.map((item,i)=><button key={item.id} role="tab" aria-selected={active===item.id} className={active===item.id?'is-active':''} onClick={()=>setActive(item.id)}><span>0{i+1}</span>{item.label}<ArrowUpRight size={13}/></button>)}</div><div className="immersive-detail" role="tabpanel"><p>{selected.detail}</p><a href={target}>{lang==='en'?'Open section':'বিভাগ খুলুন'} <ArrowUpRight size={14}/></a></div></section>
     </section>
+    <CoreExperience lang={lang} />
     <footer className="immersive-footer"><span>© {new Date().getFullYear()} {name}</span><div>{[['about','About','পরিচিতি'],['services','Services','সেবা'],['experience','Experience','অভিজ্ঞতা'],['research','Research','গবেষণা'],['evidence','Evidence','প্রমাণ'],['contact','Contact','যোগাযোগ']].map(([key,en,bn])=><a key={key} href={routePath(key,lang)}>{lang==='en'?en:bn}</a>)}<a href={lang==='en'?'/bn/':'/'}>{lang==='en'?'বাংলা':'English'}</a></div></footer>
     <div className="immersive-archive"><section><h2>{lang==='en'?'Projects':'প্রকল্প'}</h2>{site.projects.map(p=><a key={p.slug} href={routePath('project',lang,p.slug)}><span>{p.name}</span><ArrowUpRight size={13}/></a>)}</section><section><h2>{lang==='en'?'Services':'সেবা'}</h2>{site.services.map(s=><a key={s.slug} href={routePath('service',lang,s.slug)}><span>{s.title[lang]}</span><ArrowUpRight size={13}/></a>)}</section></div>
   </div>;
