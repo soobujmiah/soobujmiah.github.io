@@ -244,3 +244,6 @@ a{color:inherit}button{font:inherit}
 @media(max-width:760px){.core-experience{margin-inline:0;padding:26px 8px 22px}.core-stage{width:min(96vw,560px);aspect-ratio:1}.core-node{min-width:64px;max-width:90px;min-height:42px;padding:5px 5px}.core-node-label{font-size:9px}.core-center{width:clamp(112px,25vw,142px);padding:10px}.core-depth-caption{bottom:3%;font-size:7px}}
 @media(max-width:420px){.core-stage{width:100%;min-height:340px;aspect-ratio:1}.core-node{min-width:54px;max-width:70px;min-height:38px;padding:4px 3px}.core-node-label{font-size:8px}.core-center{width:108px}.core-depth-caption{letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){.core-experience:before{animation:none}.core-depth-canvas{filter:none}}
+
+/* Allow horizontal touch gestures to steer CORE while preserving vertical page scrolling. */
+.core-stage{touch-action:pan-y}
