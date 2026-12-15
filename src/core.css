@@ -274,3 +274,13 @@ a{color:inherit}button{font:inherit}
 .immersive-explorer{margin-top:clamp(36px,6vw,76px)}
 .immersive-footer{max-width:1440px;margin:22px auto 0}
 @media(max-width:640px){.immersive-stage{padding-top:42px}.immersive-explorer{margin-top:34px}.immersive-footer{flex-direction:row;align-items:center}}
+
+/* One continuous necklace of twelve numbered CORE nodes. */
+.core-necklace-track{position:absolute;z-index:1;left:50%;top:50%;width:78%;height:78%;border:1px solid rgba(0,230,118,.32);border-radius:50%;transform:translate(-50%,-50%) rotate(-12deg);box-shadow:0 0 36px rgba(0,230,118,.07),inset 0 0 34px rgba(0,230,118,.035);pointer-events:none}
+.core-necklace-track:before,.core-necklace-track:after{content:"";position:absolute;inset:7%;border:1px dashed rgba(183,255,209,.12);border-radius:50%}
+.core-necklace-track:after{inset:-5%;border-style:dotted;border-color:rgba(183,255,209,.1)}
+.core-node{width:clamp(62px,10vw,86px);min-height:48px;padding:5px 4px;border-radius:999px;gap:3px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.core-node-index{font-size:9px;letter-spacing:.12em}
+.core-node-label{font-size:clamp(8px,.9vw,10px);line-height:1.15}
+.core-depth-caption{position:absolute;z-index:2;top:8%;left:50%;transform:translateX(-50%);color:rgba(183,255,209,.55);font:500 8px/1.4 "JetBrains Mono",monospace;letter-spacing:.15em;white-space:nowrap}
+@media(max-width:640px){.core-stage{min-height:420px}.core-necklace-track{width:84%;height:84%}.core-node{width:58px;min-height:42px;padding:4px 2px}.core-node-label{font-size:8px}.core-depth-caption{top:5%;font-size:7px}.core-center{width:108px;padding:10px}.core-center h3{font-size:12px}.core-center p{font-size:8px}}

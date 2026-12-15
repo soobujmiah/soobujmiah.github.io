@@ -1136,3 +1136,15 @@ html[lang="bn"] .project-main p { line-height: 1.95; }
 .site-header::before{content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;padding:1.5px;background:conic-gradient(from -90deg,#a5f7b8 calc(var(--progress)*1turn),rgba(165,247,184,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .scroll-progress{display:none}
 @media(max-width:640px){.site-header{max-width:calc(100vw - 18px);min-height:50px;padding:5px 6px;gap:3px}.primary-nav{gap:1px}.primary-nav a,.nav-contact{width:32px;height:34px;min-height:34px}.language-switch{min-width:34px;min-height:34px;padding-inline:6px}.dock-separator{height:20px}}
+
+/* Keep the bottom dock clear of the page-transition band and footer. */
+.next-page{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+.site-footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+.immersive-home{padding-bottom:calc(108px + env(safe-area-inset-bottom))}
+.immersive-footer{padding-bottom:10px}
+html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
+@media(max-width:640px){.next-page-inner{padding-bottom:24px}.next-page{padding-bottom:calc(86px + env(safe-area-inset-bottom))}}
+
+.previous-page-link{display:flex;align-items:center;gap:9px;width:fit-content;margin:0 auto 18px;padding:9px 13px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font:500 10px/1.2 var(--font-mono);transition:color .2s,border-color .2s,background .2s}
+.previous-page-link b{color:var(--ink-soft);font:600 11px/1.2 var(--font-body)}
+.previous-page-link:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}

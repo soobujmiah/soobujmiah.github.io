@@ -445,9 +445,9 @@ let arrivedFromNext = false;
  */
 const END_SLACK = 4;          // viewport bottom this close to the document end counts as "at the end"
 const LEAVE_DISTANCE = 240;   // a restored page re-arms only after the reader climbs this far up
-const WHEEL_DISTANCE = 160;   // wheel travel past the end that opens the next page
-const PULL_DISTANCE = 90;     // upward drag on the band that opens the next page
-const SETTLE_MS = 900;        // grace after a load or a history restore
+const WHEEL_DISTANCE = 96;   // wheel travel past the end that opens the next page
+const PULL_DISTANCE = 68;     // upward drag on the band that opens the next page
+const SETTLE_MS = 420;        // grace after a load or a history restore
 
 /**
  * Bottom-of-page "continue" band. Scrolling past the end of a page — or
@@ -526,7 +526,7 @@ function NextPage({ lang, kind }: { lang: Lang; kind: Kind }) {
       }
       accumulated += event.deltaY;
       window.clearTimeout(idle);
-      idle = window.setTimeout(() => { accumulated = 0; }, 900);
+      idle = window.setTimeout(() => { accumulated = 0; }, 520);
       if (accumulated >= WHEEL_DISTANCE) { accumulated = 0; ready = false; navigate(); }
     };
 
@@ -626,13 +626,13 @@ function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
     };
     const onWheel = (event: WheelEvent) => {
       const now = performance.now();
-      if (now - lastWheelAt > 400) accumulated = 0; // a fresh turn, not the tail of the previous one
+      if (now - lastWheelAt > 260) accumulated = 0; // a fresh turn, not the tail of the previous one
       lastWheelAt = now;
       if (!atTop() || event.deltaY >= 0 || now < settleUntil) { accumulated = 0; setPull(0); return; }
       accumulated += -event.deltaY;
       setPull(Math.min(1, accumulated / WHEEL_DISTANCE));
       window.clearTimeout(idle);
-      idle = window.setTimeout(() => { accumulated = 0; setPull(0); }, 900);
+      idle = window.setTimeout(() => { accumulated = 0; setPull(0); }, 520);
       if (accumulated >= WHEEL_DISTANCE) { accumulated = 0; setPull(0); go(); }
     };
     const onControl = (target: EventTarget | null) =>
@@ -675,10 +675,10 @@ function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
   }, [prev]);
 
   if (!prev) return null;
-  return <div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
+  return <><a className="previous-page-link" href={prev.href}><ArrowLeft size={14}/><span>{lang === 'en' ? 'Previous' : 'আগের পৃষ্ঠা'}</span><b>{prev.label}</b></a><div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
     <i className="back-hint-line" />
     <span className="back-hint-pill"><ArrowLeft size={14} />{prev.label}</span>
-  </div>;
+  </div></>;
 }
 
 function App() {
