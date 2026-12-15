@@ -50,7 +50,7 @@ assert('The home page follows the new spatial information architecture', read('s
 assert('The footer carries only the claims link on every page', !read('src/App.tsx').includes('footer-name') && !read('src/App.tsx').includes('footer-links') && !read('src/App.tsx').includes('footer-meta') && !read('src/styles.css').includes('.footer-meta') && read('src/App.tsx').includes('footer-evidence'));
 assert('Every route shares the global navigation and every top-level page exposes next-page navigation', read('src/App.tsx').includes('<Header lang={lang} path={route.path} /><main id="main">{content}<NextPage lang={lang} kind={kind} /></main>') && read('src/App.tsx').includes("kind !== 'home' && <><ScrollBack") && read('src/App.tsx').includes('immersive-footer'));
 assert('The immersive homepage uses valid section structure and has no nested main landmark', read('src/App.tsx').includes('<section className="immersive-stage">') && !read('src/App.tsx').includes('<main className="immersive-stage">'));
-assert('Wheel continuation threshold is usable without extreme overscroll', read('src/App.tsx').includes('const WHEEL_DISTANCE = 160;'));
+assert('Wheel continuation threshold is usable without extreme overscroll', read('src/App.tsx').includes('const WHEEL_DISTANCE = 96;'));
 assert('Every page but the last offers a next-page band in reading order, fully styled', read('src/App.tsx').includes('next-page') && read('src/App.tsx').includes("const pageOrder") && ['.next-page {', '.next-page-inner {', '.next-page-step {', '.next-page-body b {', '.next-page-arrow {', '.next-page-pull {', '.next-page:hover .next-page-body b'].every(rule => read('src/styles.css').includes(rule)));
 assert('Immersive homepage provides dedicated mobile and reduced-motion layouts', read('src/core.css').includes('@media(max-width:640px)') && read('src/core.css').includes('@media(prefers-reduced-motion:reduce)') && read('src/core.css').includes('.immersive-visual canvas'));
 assert('The footer claims link is a comfortable tap target on every page', read('src/styles.css').includes('min-height: 42px; padding: 0 18px;') && read('src/styles.css').includes('padding: 22px var(--side-pad) calc(86px + env(safe-area-inset-bottom));'));
@@ -145,12 +145,13 @@ function jsFiles() {
 function gzipKb(files) { return files.reduce((sum, file) => sum + gzipSync(fs.readFileSync(path.join(root, 'dist/assets', file))).byteLength, 0) / 1024; }
 function totalJsSize() { return gzipKb(jsFiles()); }
 
-const failures = checks.filter(item => !item.pass);
-for (const check of checks) console.log(`${check.pass ? 'PASS' : 'FAIL'} ${check.name}${check.details ? ` — ${check.details}` : ''}`);
-console.log(`\nPortfolio checks: ${checks.length - failures.length}/${checks.length} passed`);
-if (failures.length) process.exitCode = 1;
 
 assert('CORE uses one numbered necklace loop instead of three repeated orbital rings', read('src/components/core/CoreExperience.tsx').includes('core-necklace-track') && !read('src/components/core/CoreExperience.tsx').includes('ringOrder.map'));
 assert('Bottom page transition remains clear of the fixed navigation dock', read('src/styles.css').includes('.next-page{padding-bottom:calc(82px + env(safe-area-inset-bottom))}'));
 assert('Previous-page navigation has an explicit accessible link and touch overscroll path', read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('const PULL_DISTANCE = 68;'));
 assert('CORE particle rendering is capped for smoother mobile scrolling', read('src/components/core/CoreExperience.tsx').includes('now-last<24') && read('src/components/core/CoreExperience.tsx').includes('devicePixelRatio||1,1.25'));
+
+const failures = checks.filter(item => !item.pass);
+for (const check of checks) console.log(`${check.pass ? 'PASS' : 'FAIL'} ${check.name}${check.details ? ` — ${check.details}` : ''}`);
+console.log(`\nPortfolio checks: ${checks.length - failures.length}/${checks.length} passed`);
+if (failures.length) process.exitCode = 1;
