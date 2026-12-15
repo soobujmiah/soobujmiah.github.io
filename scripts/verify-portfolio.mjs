@@ -151,6 +151,11 @@ assert('Bottom page transition remains clear of the fixed navigation dock', read
 assert('Previous-page navigation has an explicit accessible link and touch overscroll path', read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('const PULL_DISTANCE = 68;'));
 assert('CORE particle rendering is capped for smoother mobile scrolling', read('src/components/core/CoreExperience.tsx').includes('now-last<24') && read('src/components/core/CoreExperience.tsx').includes('devicePixelRatio||1,1.25'));
 
+
+assert('CORE nodes orbit the centre on three animated planetary paths', read('src/components/core/CoreExperience.tsx').includes('core-orbit--') && read('src/components/core/CoreExperience.tsx').includes('orbitNodes') && read('src/core.css').includes('@keyframes core-planet-orbit'));
+assert('Homepage projects and services use the redesigned catalogue panels', read('src/App.tsx').includes('home-catalog-grid') && read('src/App.tsx').includes('catalog-project-list') && read('src/App.tsx').includes('catalog-service-list'));
+assert('Reverse page navigation has no redundant visible previous-page button', !read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('function ScrollBack'));
+
 const failures = checks.filter(item => !item.pass);
 for (const check of checks) console.log(`${check.pass ? 'PASS' : 'FAIL'} ${check.name}${check.details ? ` — ${check.details}` : ''}`);
 console.log(`\nPortfolio checks: ${checks.length - failures.length}/${checks.length} passed`);

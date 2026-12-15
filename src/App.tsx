@@ -208,7 +208,12 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     <section className="immersive-explorer"><div className="immersive-explorer-head"><span>{lang==='en'?'EXPLORE THE SYSTEM':'সিস্টেম ঘুরে দেখুন'}</span><span>0{labels.findIndex(x=>x.id===active)+1} / 04</span></div><div className="immersive-tabs" role="tablist">{labels.map((item,i)=><button key={item.id} role="tab" aria-selected={active===item.id} className={active===item.id?'is-active':''} onClick={()=>setActive(item.id)}><span>0{i+1}</span>{item.label}<ArrowUpRight size={13}/></button>)}</div><div className="immersive-detail" role="tabpanel"><p>{selected.detail}</p><a href={target}>{lang==='en'?'Open section':'বিভাগ খুলুন'} <ArrowUpRight size={14}/></a></div></section>
     </section>
     <CoreExperience lang={lang} />
-    <div className="immersive-archive"><section><h2>{lang==='en'?'Projects':'প্রকল্প'}</h2>{site.projects.map(p=><a key={p.slug} href={routePath('project',lang,p.slug)}><span>{p.name}</span><ArrowUpRight size={13}/></a>)}</section><section><h2>{lang==='en'?'Services':'সেবা'}</h2>{site.services.map(s=><a key={s.slug} href={routePath('service',lang,s.slug)}><span>{s.title[lang]}</span><ArrowUpRight size={13}/></a>)}</section></div>
+    <section className="home-catalog" aria-label={lang==='en'?'Projects and services':'প্রকল্প ও সেবা'}>
+<div className="home-catalog-heading"><div><p className="immersive-kicker">{lang==='en'?'SELECTED DIRECTORY':'নির্বাচিত তালিকা'}</p><h2>{lang==='en'?'Built work. Practical services.':'নির্মিত কাজ। ব্যবহারিক সেবা।'}</h2></div><p>{lang==='en'?'A clearer route into the projects and capabilities behind the work.':'প্রকল্প ও কাজের সক্ষমতাগুলো আলাদাভাবে দেখার সহজ পথ।'}</p></div>
+<div className="home-catalog-grid">
+<section className="catalog-panel catalog-projects"><div className="catalog-panel-head"><span className="catalog-index">01 / PROJECTS</span><a href={routePath('projects',lang)}>{lang==='en'?'All projects':'সব প্রকল্প'} <ArrowUpRight size={14}/></a></div><div className="catalog-project-list">{site.projects.map((p,i)=><a className="catalog-project" key={p.slug} href={routePath('project',lang,p.slug)}><span className="catalog-project-number">{String(i+1).padStart(2,'0')}</span><span className="catalog-project-copy"><b>{p.name}</b><small>{p.category[lang]}</small></span><ArrowUpRight className="catalog-arrow" size={17}/></a>)}</div></section>
+<section className="catalog-panel catalog-services"><div className="catalog-panel-head"><span className="catalog-index">02 / SERVICES</span><a href={routePath('services',lang)}>{lang==='en'?'All services':'সব সেবা'} <ArrowUpRight size={14}/></a></div><div className="catalog-service-list">{site.services.map((s,i)=><a className="catalog-service" key={s.slug} href={routePath('service',lang,s.slug)}><span className="catalog-service-number">{String(i+1).padStart(2,'0')}</span><span>{s.title[lang]}</span><ArrowUpRight className="catalog-arrow" size={15}/></a>)}</div></section>
+</div></section>
     <footer className="immersive-footer"><span>© {new Date().getFullYear()} {lang==='en'?'Sobuj Miah':'সবুজ মিয়া'}</span><a href={routePath('evidence',lang)}>{lang==='en'?'Claims & limits':'দাবি ও সীমাবদ্ধতা'} <ArrowUpRight size={13}/></a></footer>
   </div>;
 }
@@ -675,7 +680,7 @@ function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
   }, [prev]);
 
   if (!prev) return null;
-  return <><a className="previous-page-link" href={prev.href}><ArrowLeft size={14}/><span>{lang === 'en' ? 'Previous' : 'আগের পৃষ্ঠা'}</span><b>{prev.label}</b></a><div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
+  return <><div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
     <i className="back-hint-line" />
     <span className="back-hint-pill"><ArrowLeft size={14} />{prev.label}</span>
   </div></>;

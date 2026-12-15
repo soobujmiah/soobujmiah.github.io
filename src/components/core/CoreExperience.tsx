@@ -91,27 +91,26 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
         <h2 id="core-heading">{text.heading}</h2>
         <p>{text.intro}</p>
       </header>
-      <div className="core-stage" role="group" aria-label={lang === 'en' ? 'Interactive CORE navigation map' : 'ইন্টার‌্যাক্টিভ CORE নেভিগেশন মানচিত্র'}>
+      <div className="core-stage" role="group" aria-label={lang === 'en' ? 'Interactive CORE planetary navigation' : 'ইন্টার‌্যাক্টিভ CORE গ্রহীয় নেভিগেশন'}>
         <canvas ref={canvasRef} className="core-depth-canvas" aria-hidden="true" />
-        <span className="core-necklace-track" aria-hidden="true" />
-        <span className="core-depth-caption" aria-hidden="true">{lang === 'en' ? '12 CONNECTED NODES / ONE SYSTEM' : '১২টি সংযুক্ত নোড / একটি সিস্টেম'}</span>
-        {localizedNodes.map((node, index) => {
-          const angle = -90 + (360 / localizedNodes.length) * index;
-          const radians = (angle * Math.PI) / 180;
-          const style = { left: (50 + Math.cos(radians) * necklaceRadius) + '%', top: (50 + Math.sin(radians) * necklaceRadius) + '%' } as CSSProperties;
-          return (
-            <button className={'core-node' + (selectedId === node.id ? ' is-selected' : '')} key={node.id} type="button" style={style} aria-pressed={selectedId === node.id} aria-label={String(index + 1).padStart(2, '0') + '. ' + node.label + '. ' + node.description} onClick={() => setSelectedId(node.id)}>
-              <span className="core-node-index">{String(index + 1).padStart(2, '0')}</span>
-              <span className="core-node-label">{node.label}</span>
-            </button>
-          );
+        <span className="core-depth-caption" aria-hidden="true">{lang === 'en' ? '12 SATELLITES / 3 ORBITAL PATHS' : '১২টি নোড / ৩টি কক্ষপথ'}</span>
+        {[0,1,2].map(ring => {
+          const orbitNodes = localizedNodes.slice(ring * 4, ring * 4 + 4);
+          const duration = [58,76,96][ring] + 's';
+          return <div className={'core-orbit core-orbit--' + (ring + 1)} key={ring} style={{'--orbit-duration':duration} as CSSProperties}>
+            {orbitNodes.map((node, index) => {
+              const angle = index * 90;
+              const style = {'--node-angle': angle + 'deg'} as CSSProperties;
+              const nodeIndex = ring * 4 + index;
+              return <div className="core-node-position" key={node.id} style={style}>
+                <button className={'core-node' + (selectedId === node.id ? ' is-selected' : '')} type="button" aria-pressed={selectedId === node.id} aria-label={String(nodeIndex + 1).padStart(2, '0') + '. ' + node.label + '. ' + node.description} onClick={() => setSelectedId(node.id)}>
+                  <span className="core-node-index">{String(nodeIndex + 1).padStart(2, '0')}</span><span className="core-node-label">{node.label}</span>
+                </button>
+              </div>;
+            })}
+          </div>;
         })}
-        <div className="core-center" aria-live="polite" aria-atomic="true">
-          <span className="core-center-mark">CORE</span>
-          <h3>{selected ? selected.label : 'Sobuj Miah'}</h3>
-          <p>{selected ? selected.description : text.identityDetail}</p>
-          <a href={selected ? selected.href : (lang === 'en' ? '/projects/' : '/bn/projects/')}>{selected ? text.open : text.identity}</a>
-        </div>
+        <div className="core-center" aria-live="polite" aria-atomic="true"><span className="core-center-mark">CORE</span><h3>{selected ? selected.label : 'Sobuj Miah'}</h3><p>{selected ? selected.description : text.identityDetail}</p><a href={selected ? selected.href : (lang === 'en' ? '/projects/' : '/bn/projects/')}>{selected ? text.open : text.identity}</a></div>
       </div>
       <div className="core-controls">
         <span>{selected ? (lang === 'en' ? 'SELECTED / ' : 'নির্বাচিত / ') + selected.label : text.select}</span>
