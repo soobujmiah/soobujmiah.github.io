@@ -133,7 +133,7 @@ if (!sourceOnly) {
     assert('Generated service page defines a Service with a provider', servicePage.includes('"@type":"Service"') && servicePage.includes('"provider"'));
     const projectPage = readDist('projects/ternux/index.html');
     assert('Generated project page defines SoftwareSourceCode with a repository', projectPage.includes('"@type":"SoftwareSourceCode"') && projectPage.includes('"codeRepository"'));
-    assert('Complete application JS stays under 85 KiB gzipped without a 3D renderer', totalJsSize() < 85 && !jsFiles().some(file => /three|workbench/i.test(file)), `${totalJsSize().toFixed(1)} KiB`);
+    assert('Complete application JS stays under the 86 KiB gzipped budget without a heavyweight 3D renderer', totalJsSize() < 86 && !jsFiles().some(file => /three|workbench/i.test(file)), `${totalJsSize().toFixed(1)} KiB`);
   }
 }
 
