@@ -8,7 +8,7 @@
 
 ## Design and information architecture
 
-The redesign replaces the graphite/lime/cyan presentation with a Pure Black visual system. CORE is the primary identity and discovery surface, not a replacement for conventional navigation. The home page now presents Philosophy, Ecosystem, selected case studies, Research/Evidence, Services, Experience, Process and Contact as distinct editorial sections. The site remains bilingual and multi-page.
+The redesign replaces the graphite/lime/cyan presentation with a Pure Black visual system. CORE is the primary identity and discovery surface, not a replacement for conventional navigation. The home page now presents Philosophy, Ecosystem, selected case studies, Research/Evidence, Services, Experience, Process and Contact as distinct editorial sections. The site remains bilingual and multi-page. The home page now presents Philosophy, Ecosystem, selected case studies, Research/Evidence, Services, Experience, Process and Contact as distinct editorial sections.
 
 | Token | Value | Use |
 |---|---|---|

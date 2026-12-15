@@ -11,22 +11,22 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "public" / "og.png"
 W, H = 1200, 630
 
-INK = (238, 241, 245)
-INK_SOFT = (203, 211, 221)
-MUTED = (152, 162, 179)
-DIM = (115, 125, 140)
-LIME = (205, 255, 87)
-MINT = (87, 232, 255)
-BG = (6, 7, 10)
-PANEL = (11, 14, 20)
-LINE = (42, 47, 56)
+INK = (239, 255, 244)
+INK_SOFT = (200, 229, 209)
+MUTED = (145, 173, 153)
+DIM = (100, 124, 107)
+LIME = (0, 230, 118)
+MINT = (183, 255, 209)
+BG = (0, 0, 0)
+PANEL = (5, 8, 6)
+LINE = (35, 58, 43)
 
 image = Image.new("RGB", (W, H), BG)
 pixels = image.load()
 for y in range(H):
     for x in range(W):
         glow = max(0.0, 1.0 - (((x - 690) / 760) ** 2 + ((y - 270) / 560) ** 2) ** 0.5)
-        pixels[x, y] = (int(6 + glow * 5), int(7 + glow * 9), int(10 + glow * 6))
+        pixels[x, y] = (int(glow * 4), int(glow * 18), int(glow * 8))
 
 draw = ImageDraw.Draw(image, "RGBA")
 
@@ -59,13 +59,13 @@ for y in range(0, H, 64):
     draw.line((700, y, 1200, y), fill=(255, 255, 255, 8), width=1)
 
 # Accent glows behind the terminal card.
-draw.ellipse((690, 60, 1210, 580), fill=(87, 232, 255, 10))
-draw.ellipse((820, 150, 1130, 470), fill=(205, 255, 87, 8))
+draw.ellipse((690, 60, 1210, 580), fill=(183, 255, 209, 8))
+draw.ellipse((820, 150, 1130, 470), fill=(0, 230, 118, 10))
 
 # Status pill.
-draw.rounded_rectangle((84, 76, 468, 108), radius=16, fill=(205, 255, 87, 16), outline=(205, 255, 87, 78), width=1)
+draw.rounded_rectangle((84, 76, 468, 108), radius=16, fill=(0, 230, 118, 16), outline=(0, 230, 118, 78), width=1)
 draw.ellipse((99, 88, 107, 96), fill=LIME)
-text(118, 82, "SOFTWARE  ·  LINUX ON ANDROID  ·  OPERATIONS", font("mono", 12), (190, 207, 160, 245))
+text(118, 82, "SOFTWARE  ·  LINUX ON ANDROID  ·  OPERATIONS", font("mono", 12), (183, 255, 209, 235))
 
 # Name.
 name_face = font("bold", 96)
@@ -124,7 +124,7 @@ for prompt, command, colour, _ in lines:
     y += 28
 
 # Corner marks.
-draw.line((1120, 120, 1120, 150), fill=(205, 255, 87, 120), width=2)
+draw.line((1120, 120, 1120, 150), fill=(0, 230, 118, 130), width=2)
 draw.line((1090, 120, 1120, 120), fill=(205, 255, 87, 120), width=2)
 
 image.save(OUT, format="PNG", optimize=True)
