@@ -67,9 +67,9 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
     // A deep orbital lattice: three tilted torus bands plus a sparse spherical shell.
     for(let ring=0;ring<3;ring++){const radius=[.62,.94,1.28][ring],tilt=[.18,-.48,.72][ring],count=ring===0?360:480;for(let i=0;i<count;i++){const a=i/count*Math.PI*2, wobble=Math.sin(a*5+ring)*.035;const x=(radius+wobble)*Math.cos(a),z=(radius+wobble)*Math.sin(a),y=Math.sin(a*2+ring)*.045;const yy=y*Math.cos(tilt)-z*Math.sin(tilt),zz=y*Math.sin(tilt)+z*Math.cos(tilt);add(x,yy,zz,ring===0?2.1:1.45);}}
     for(let i=0;i<560;i++){const y=1-(i/559)*2,r=Math.sqrt(1-y*y),a=i*2.399963;add(Math.cos(a)*r*1.52,y*1.52,Math.sin(a)*r*1.52,1.15+(i%5)*.13);}
-    const packed=new Float32Array(points.length+sizes.length);packed.set(points);packed.set(sizes,points.length);
+    const packed=new Float32Array((points.length/3)*4);for(let i=0;i<points.length/3;i++){packed[i*4]=points[i*3];packed[i*4+1]=points[i*3+1];packed[i*4+2]=points[i*3+2];packed[i*4+3]=sizes[i];}
     const buffer=gl.createBuffer();if(!buffer)return;gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,packed,gl.STATIC_DRAW);gl.useProgram(program);
-    const pos=gl.getAttribLocation(program,'aPosition'),size=gl.getAttribLocation(program,'aSize'),stride=16;gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,3,gl.FLOAT,false,stride,0);gl.enableVertexAttribArray(size);gl.vertexAttribPointer(size,1,gl.FLOAT,false,stride,points.length*4);
+    const pos=gl.getAttribLocation(program,'aPosition'),size=gl.getAttribLocation(program,'aSize'),stride=16;gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,3,gl.FLOAT,false,stride,0);gl.enableVertexAttribArray(size);gl.vertexAttribPointer(size,1,gl.FLOAT,false,stride,12);
     const time=gl.getUniformLocation(program,'uTime'),pointer=gl.getUniformLocation(program,'uPointer'),scroll=gl.getUniformLocation(program,'uScroll');
     let frame=0,last=0,elapsed=0,mx=0,my=0,scrollY=0,visible=true;const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
     const resize=()=>{const rect=canvas.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,1.5);canvas.width=Math.max(1,Math.round(rect.width*d));canvas.height=Math.max(1,Math.round(rect.height*d));gl.viewport(0,0,canvas.width,canvas.height);};
