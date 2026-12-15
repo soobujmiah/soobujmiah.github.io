@@ -144,12 +144,10 @@ function useTypewriter(roles: string[]) {
   const chars = useMemo(() => graphemes(list[index] ?? ''), [list, index]);
   const [count, setCount] = useState(0);
   const [deleting, setDeleting] = useState(false);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     if (!list.length) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setCount(chars.length); setDeleting(false); setPaused(false); return; }
-    if (paused) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setCount(chars.length); setDeleting(false); return; }
     const total = chars.length;
     let timer: number;
     if (!deleting && count < total) {
@@ -162,18 +160,10 @@ function useTypewriter(roles: string[]) {
       timer = window.setTimeout(() => {
         setDeleting(false);
         setIndex(value => (value + 1) % list.length);
-        setPaused(true);
-      }, 640);
+      }, 1540);
     }
     return () => window.clearTimeout(timer);
-  }, [chars, count, deleting, list, paused]);
-
-  // A beat of stillness between roles, so the swap reads as a deliberate change.
-  useEffect(() => {
-    if (!paused) return;
-    const timer = window.setTimeout(() => { setPaused(false); }, 900);
-    return () => window.clearTimeout(timer);
-  }, [paused]);
+  }, [chars, count, deleting, list]);
 
   return { typed: chars.slice(0, count).join(''), complete: count >= chars.length && !deleting, index };
 }
