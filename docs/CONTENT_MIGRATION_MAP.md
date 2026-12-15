@@ -31,7 +31,7 @@ No unsupported benchmark, client, income, performance gain or shipped capability
 
 ## Routes and SEO
 
-Preserve the 50-route bilingual matrix: 2 home routes, 14 shared page routes, 22 service-detail routes and 12 project-detail routes. Keep the retired Ternuxx redirect, canonical URLs, reciprocal hreflang, x-default, JSON-LD, sitemap, robots, 404 and Google Search Console verification assets.
+Preserve the 48-route bilingual matrix: 2 home routes, 14 shared page routes, 22 service-detail routes and 10 project-detail routes. Keep the retired Ternuxx redirect, canonical URLs, reciprocal hreflang, x-default, JSON-LD, sitemap, robots, 404 and Google Search Console verification assets.
 
 ## Language quality
 
