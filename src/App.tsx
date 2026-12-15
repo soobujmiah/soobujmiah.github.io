@@ -463,7 +463,7 @@ let arrivedFromNext = false;
  */
 const END_SLACK = 4;          // viewport bottom this close to the document end counts as "at the end"
 const LEAVE_DISTANCE = 240;   // a restored page re-arms only after the reader climbs this far up
-const WHEEL_DISTANCE = 520;   // wheel travel past the end that opens the next page
+const WHEEL_DISTANCE = 160;   // wheel travel past the end that opens the next page
 const PULL_DISTANCE = 90;     // upward drag on the band that opens the next page
 const SETTLE_MS = 900;        // grace after a load or a history restore
 
