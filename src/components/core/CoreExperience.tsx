@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties, type PointerEvent } from 'react';
+import { useState, type CSSProperties } from 'react';
 
 type Lang = 'en' | 'bn';
 type Ring = 'inner' | 'middle' | 'outer';
@@ -44,16 +44,10 @@ const copy = {
 
 export default function CoreExperience({ lang }: { lang: Lang }) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [pointer, setPointer] = useState({ x: 50, y: 50 });
   const localized = nodes[lang];
   const selected = localized.find(node => node.id === selectedId);
   const text = copy[lang];
-  const grouped = useMemo(() => rings.map(ring => ({ ring, nodes: localized.filter(node => node.ring === ring) })), [localized]);
-  const movePointer = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType === 'touch') return;
-    const rect = event.currentTarget.getBoundingClientRect();
-    setPointer({ x: Math.max(0, Math.min(100, ((event.clientX - rect.left) / rect.width) * 100)), y: Math.max(0, Math.min(100, ((event.clientY - rect.top) / rect.height) * 100)) });
-  };
+  const grouped = rings.map(ring => ({ ring, nodes: localized.filter(node => node.ring === ring) }));
 
   return (
     <section className="core-experience" aria-labelledby="core-heading">
@@ -65,7 +59,7 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
         </div>
         <div className="core-live"><span /><b>{text.live}</b><small>12 NODES · 03 ORBITS</small></div>
       </header>
-      <div className="core-stage" data-core-scene onPointerMove={movePointer} style={{ '--pointer-x': pointer.x + '%', '--pointer-y': pointer.y + '%' } as CSSProperties}>
+      <div className="core-stage" data-core-scene>
         <div className="core-scene-grid" aria-hidden="true" />
         <div className="core-scene-noise" aria-hidden="true" />
         <div className="core-sweep core-sweep--one" aria-hidden="true" />
