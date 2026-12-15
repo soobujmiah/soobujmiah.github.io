@@ -1130,3 +1130,9 @@ html[lang="bn"] .project-main p { line-height: 1.95; }
 @media(max-width:760px){.core-stage{min-height:clamp(440px,112vw,570px)}.core-orbit-ring--outer{width:94%;height:auto;aspect-ratio:1}.core-orbit-ring--middle{width:68%;height:auto;aspect-ratio:1}.core-orbit-ring--inner{width:42%;height:auto;aspect-ratio:1}.core-node{min-width:58px;max-width:82px;min-height:34px;padding:5px 6px}.core-node-label{font-size:8px}.core-node-index{font-size:6px}.core-center{width:31%;min-width:130px}}
 @media(max-width:420px){.core-stage{min-height:420px}.core-node{min-width:50px;max-width:66px;padding-inline:4px}.core-node-label{font-size:7px}.core-center{width:34%;min-width:118px}}
 @media(prefers-reduced-motion:reduce){.core-stage:before,.core-orbit-ring,.core-node,.core-center:before,.core-center:after{animation:none!important}.core-node,.core-center{transition:none!important}}
+
+/* Bottom navigation dock with a four-sided reading-progress perimeter. */
+.site-header{top:auto!important;bottom:max(12px,env(safe-area-inset-bottom))!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;isolation:isolate;--progress:0;overflow:visible}
+.site-header::before{content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;padding:1.5px;background:conic-gradient(from -90deg,#a5f7b8 calc(var(--progress)*1turn),rgba(165,247,184,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.scroll-progress{display:none}
+@media(max-width:640px){.site-header{max-width:calc(100vw - 18px);min-height:50px;padding:5px 6px;gap:3px}.primary-nav{gap:1px}.primary-nav a,.nav-contact{width:32px;height:34px;min-height:34px}.language-switch{min-width:34px;min-height:34px;padding-inline:6px}.dock-separator{height:20px}}

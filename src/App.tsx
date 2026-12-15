@@ -197,40 +197,17 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
 }
 
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
   const [active, setActive] = useState('work');
-  const [webglReady, setWebglReady] = useState(false);
-  const reduced = useRef(false);
-  const labels = lang === 'en' ? [{id:'work',label:'Selected work',detail:'Public projects, source links and clearly stated boundaries.'},{id:'services',label:'Services',detail:'Engineering, Linux/Android, operations and digital support.'},{id:'research',label:'Research',detail:'Verified results, experimental paths and explicit limits.'},{id:'profile',label:'Profile',detail:'Independent software and AI systems engineering from Savar, Dhaka.'}] : [{id:'work',label:'নির্বাচিত কাজ',detail:'পাবলিক প্রকল্প, সোর্স লিংক এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'services',label:'সেবা',detail:'সফটওয়্যার, Linux/Android, পরিচালনা ও ডিজিটাল সহায়তা।'},{id:'research',label:'গবেষণা',detail:'যাচাইকৃত ফলাফল, পরীক্ষাধীন বিষয় এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'profile',label:'পরিচিতি',detail:'সাভার, ঢাকা থেকে স্বাধীন সফটওয়্যার ও এআই সিস্টেম নির্মাণ।'}];
-  const selected = labels.find(item => item.id === active) ?? labels[0];
-  const target = active === 'services' ? routePath('services',lang) : active === 'profile' ? routePath('about',lang) : active === 'research' ? routePath('research',lang) : routePath('projects',lang);
-  useEffect(() => {
-    const canvas=canvasRef.current; if(!canvas)return;
-    const stage=canvas.parentElement;stage?.classList.remove('is-fallback');const gl=canvas.getContext('webgl',{alpha:true,antialias:true,powerPreference:'low-power'}); if(!gl){stage?.classList.add('is-fallback');return;}
-    const vs=gl.createShader(gl.VERTEX_SHADER)!; gl.shaderSource(vs,'attribute vec3 p; uniform float t; uniform vec2 m; varying float zed; void main(){float c=cos(t*.12+m.x*.5),s=sin(t*.12+m.x*.5);vec3 q=vec3(p.x*c-p.z*s,p.y,p.x*s+p.z*c);float cy=cos(m.y*.25),sy=sin(m.y*.25);q=vec3(q.x,q.y*cy-q.z*sy,q.y*sy+q.z*cy);float d=3.1-q.z*.7;gl_Position=vec4(q.x*1.35/d,q.y*1.35/d,0.,1.);gl_PointSize=1.5+1.1*(q.z+1.);zed=.55+.45*(q.z+1.)*.5;}');
-    const fs=gl.createShader(gl.FRAGMENT_SHADER)!; gl.shaderSource(fs,'precision mediump float;varying float zed;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.08,d);if(a<.02)discard;gl_FragColor=vec4(.55,1.,.72,a*zed*.88);}');
-    gl.compileShader(vs);gl.compileShader(fs);if(!gl.getShaderParameter(vs,gl.COMPILE_STATUS)||!gl.getShaderParameter(fs,gl.COMPILE_STATUS)){stage?.classList.add('is-fallback');return;}
-    const program=gl.createProgram()!;gl.attachShader(program,vs);gl.attachShader(program,fs);gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS)){stage?.classList.add('is-fallback');return;}
-    const n=1500,data=new Float32Array(n*3),gold=Math.PI*(3-Math.sqrt(5));for(let i=0;i<n;i++){const y=1-i/(n-1)*2,r=Math.sqrt(1-y*y),a=gold*i;data[i*3]=Math.cos(a)*r;data[i*3+1]=y;data[i*3+2]=Math.sin(a)*r;}
-    const buffer=gl.createBuffer()!;gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.useProgram(program);const pos=gl.getAttribLocation(program,'p');gl.enableVertexAttribArray(pos);gl.vertexAttribPointer(pos,3,gl.FLOAT,false,0,0);
-    const time=gl.getUniformLocation(program,'t'),mouse=gl.getUniformLocation(program,'m');let frame=0,elapsed=0,last=0,mx=0,my=0;
-    const resize=()=>{const r=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);canvas.width=Math.max(1,r.width*d);canvas.height=Math.max(1,r.height*d);gl.viewport(0,0,canvas.width,canvas.height);};
-    const draw=(now:number)=>{elapsed+=Math.min(48,now-last||16)/1000;last=now;gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(program);gl.uniform1f(time,elapsed);gl.uniform2f(mouse,mx,my);gl.drawArrays(gl.POINTS,0,n);if(!reduced.current)frame=requestAnimationFrame(draw);};
-    const media=matchMedia('(prefers-reduced-motion: reduce)');reduced.current=media.matches;const motion=()=>{reduced.current=media.matches;cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);};
-    const move=(e:PointerEvent)=>{const r=canvas.getBoundingClientRect();mx=((e.clientX-r.left)/r.width-.5)*2;my=((e.clientY-r.top)/r.height-.5)*2;};
-    resize();setWebglReady(true);frame=requestAnimationFrame(draw);window.addEventListener('resize',resize);canvas.addEventListener('pointermove',move);media.addEventListener('change',motion);
-    return()=>{cancelAnimationFrame(frame);window.removeEventListener('resize',resize);canvas.removeEventListener('pointermove',move);media.removeEventListener('change',motion);gl.deleteBuffer(buffer);gl.deleteProgram(program);gl.deleteShader(vs);gl.deleteShader(fs);};
-  },[]);
   const name=lang==='en'?'Sobuj Miah':'সবুজ মিয়া';
   return <div className="immersive-home">
     <header className="immersive-topline"><a className="immersive-mark" href={routePath('home',lang)}>SM<span>·</span></a><span>{lang==='en'?'INDEPENDENT ENGINEER · SAVAR, DHAKA':'স্বাধীন প্রকৌশলী · সাভার, ঢাকা'}</span><span className="immersive-live"><i/>{site.site.availability[lang]}</span></header>
     <section className="immersive-stage"><section className="immersive-copy"><p className="immersive-kicker">{lang==='en'?'SOFTWARE / ANDROID / LOCAL AI':'সফটওয়্যার / অ্যান্ড্রয়েড / লোকাল এআই'}</p><h1>{lang==='en'?'Systems':'সিস্টেম'}<br/><em>{lang==='en'?'made useful.':'কাজে লাগে।'}</em></h1><p className="immersive-deck">{copy.deck as string}</p><div className="immersive-actions"><a className="immersive-primary" href={routePath('contact',lang)}>{lang==='en'?'Start a conversation':'কথা শুরু করুন'} <ArrowUpRight size={16}/></a><a href={routePath('projects',lang)}>{lang==='en'?'Explore projects':'প্রকল্প দেখুন'} <ArrowRight size={15}/></a></div></section>
-    <div className="immersive-visual"><div className="immersive-orbit orbit-one"/><div className="immersive-orbit orbit-two"/><canvas ref={canvasRef} aria-hidden="true"/><div className="immersive-core-label"><span>SM / CORE</span><strong>{lang==='en'?'Independent systems':'স্বাধীন সিস্টেম'}</strong><small>ARM64 · WEB · AI</small></div><span className="immersive-coordinate coordinate-a">23.8431° N</span><span className="immersive-coordinate coordinate-b">90.2576° E</span>{!webglReady&&<span className="immersive-fallback">{lang==='en'?'Static spatial view · navigation remains available':'স্থির স্পেশাল দৃশ্য · নেভিগেশন সচল'}</span>}</div>
+
     <section className="immersive-explorer"><div className="immersive-explorer-head"><span>{lang==='en'?'EXPLORE THE SYSTEM':'সিস্টেম ঘুরে দেখুন'}</span><span>0{labels.findIndex(x=>x.id===active)+1} / 04</span></div><div className="immersive-tabs" role="tablist">{labels.map((item,i)=><button key={item.id} role="tab" aria-selected={active===item.id} className={active===item.id?'is-active':''} onClick={()=>setActive(item.id)}><span>0{i+1}</span>{item.label}<ArrowUpRight size={13}/></button>)}</div><div className="immersive-detail" role="tabpanel"><p>{selected.detail}</p><a href={target}>{lang==='en'?'Open section':'বিভাগ খুলুন'} <ArrowUpRight size={14}/></a></div></section>
     </section>
     <CoreExperience lang={lang} />
-    <footer className="immersive-footer"><span>© {new Date().getFullYear()} {name}</span><div>{[['about','About','পরিচিতি'],['services','Services','সেবা'],['experience','Experience','অভিজ্ঞতা'],['research','Research','গবেষণা'],['evidence','Evidence','প্রমাণ'],['contact','Contact','যোগাযোগ']].map(([key,en,bn])=><a key={key} href={routePath(key,lang)}>{lang==='en'?en:bn}</a>)}<a href={lang==='en'?'/bn/':'/'}>{lang==='en'?'বাংলা':'English'}</a></div></footer>
     <div className="immersive-archive"><section><h2>{lang==='en'?'Projects':'প্রকল্প'}</h2>{site.projects.map(p=><a key={p.slug} href={routePath('project',lang,p.slug)}><span>{p.name}</span><ArrowUpRight size={13}/></a>)}</section><section><h2>{lang==='en'?'Services':'সেবা'}</h2>{site.services.map(s=><a key={s.slug} href={routePath('service',lang,s.slug)}><span>{s.title[lang]}</span><ArrowUpRight size={13}/></a>)}</section></div>
+    <footer className="immersive-footer"><span>© {new Date().getFullYear()} {lang==='en'?'Sobuj Miah':'সবুজ মিয়া'}</span><a href={routePath('evidence',lang)}>{lang==='en'?'Claims & limits':'দাবি ও সীমাবদ্ধতা'} <ArrowUpRight size={13}/></a></footer>
   </div>;
 }
 function AboutPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['about'] }) {
@@ -790,7 +767,7 @@ function App() {
       frame = 0;
       const limit = document.documentElement.scrollHeight - window.innerHeight;
       const progress = limit > 0 ? Math.min(1, Math.max(0, window.scrollY / limit)) : 0;
-      bar.style.setProperty('--progress', progress.toFixed(4));
+      bar.style.setProperty('--progress', progress.toFixed(4)); document.querySelector<HTMLElement>('.site-header')?.style.setProperty('--progress', progress.toFixed(4));
     };
     const onScroll = () => { if (!frame) frame = window.requestAnimationFrame(update); };
     update();
