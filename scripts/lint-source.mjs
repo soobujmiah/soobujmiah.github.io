@@ -7,7 +7,7 @@ const files = [
   'src/App.tsx', 'src/main.tsx', 'src/components/core/CoreExperience.tsx', 'src/data/site-content.json',
   'src/styles.css', 'src/core.css', 'index.html',
   'scripts/create-routes.mjs', 'scripts/verify-portfolio.mjs', 'scripts/make-og.py', 'scripts/make-icons.py',
-  'README.md', 'DESIGN_SYSTEM.md', 'docs/IMPLEMENTATION_AUDIT.md', 'docs/SEO.md', 'docs/REDESIGN_IMPLEMENTATION_SPEC.md', '.github/PULL_REQUEST_TEMPLATE.md', '.github/workflows/validate.yml',
+  'README.md', 'DESIGN_SYSTEM.md', 'docs/IMPLEMENTATION_AUDIT.md', 'docs/SEO.md', 'docs/REDESIGN_IMPLEMENTATION_SPEC.md', 'docs/CONTENT_MIGRATION_MAP.md', 'docs/PR_CI_EXECUTION_PLAN.md', '.github/PULL_REQUEST_TEMPLATE.md', '.github/workflows/validate.yml',
   'public/site.webmanifest',
 ];
 const errors = [];

@@ -30,7 +30,7 @@ Three concentric orbital groups, four nodes each:
 - Middle: Ternux, ADT, LAI, GGEN.
 - Outer: Services, Research, Evidence, Contact.
 
-Node angles are distributed by 360 degrees divided by node count. Ring radii are 23%, 32.25%, and 41.5% of the square stage. Each ring uses one fixed radius and a fixed phase offset. Positions are calculated from node count and ring configuration, never hand-positioned independently.
+Node angles are distributed by 360 degrees divided by node count. Ring radii are 22%, 30%, and 38% of the square stage. Each ring uses one fixed radius and a fixed phase offset. Positions are calculated from node count and ring configuration, never hand-positioned independently.
 
 Selecting a node updates the center title, description and destination link. Reset returns the center to identity. Nodes are real buttons with accessible names and aria-pressed; the center destination is a real link. Conventional site navigation remains available on every route.
 

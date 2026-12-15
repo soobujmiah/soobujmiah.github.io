@@ -36,7 +36,7 @@ const nodes: Record<Lang, CoreNode[]> = {
   ],
 };
 const ringOrder: Ring[] = ['inner', 'middle', 'outer'];
-const ringRadius: Record<Ring, number> = { inner: 23, middle: 32.25, outer: 41.5 };
+const ringRadius: Record<Ring, number> = { inner: 22, middle: 30, outer: 38 };
 const ringOffset: Record<Ring, number> = { inner: -90, middle: -45, outer: 0 };
 const copy = {
   en: { eyebrow: 'CORE / PERSONAL ENGINEERING UNIVERSE', heading: 'Explore the system', intro: 'A connected view of engineering, software, research, and the projects behind the work.', identity: 'Independent Software & AI Systems Engineer', identityDetail: 'Practical software, Android systems, local AI research, and digital operations — grounded in real work.', select: 'Select a node to explore', open: 'Explore selected area', reset: 'Reset selection' },
