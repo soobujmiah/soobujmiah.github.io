@@ -923,7 +923,7 @@ function App() {
   else if (kind === 'contact') content = <div className="page-shell"><ContactPage lang={lang} copy={locale.contact} /></div>;
   else content = <div className="page-shell"><NotFound lang={lang} /></div>;
 
-  return <><a className="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'মূল কনটেন্টে যান'}</a><span className="scroll-progress" aria-hidden="true" /><Header lang={lang} path={route.path} /><main id="main">{content}<NextPage lang={lang} kind={kind} /></main><ScrollBack lang={lang} kind={kind} /><Footer lang={lang} /></>;
+  return <><a className="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'মূল কনটেন্টে যান'}</a><span className="scroll-progress" aria-hidden="true" />{kind !== 'home' && <Header lang={lang} path={route.path} />}<main id="main">{content}{kind !== 'home' && <NextPage lang={lang} kind={kind} />}</main>{kind !== 'home' && <><ScrollBack lang={lang} kind={kind} /><Footer lang={lang} /></>}</>;
 }
 
 export default App;
