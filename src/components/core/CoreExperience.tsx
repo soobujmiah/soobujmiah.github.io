@@ -1,4 +1,5 @@
-import { useState, type CSSProperties } from 'react';
+import { useState } from 'react';
+import type { CSSProperties } from 'react';
 
 type Lang = 'en' | 'bn';
 type Ring = 'inner' | 'middle' | 'outer';
@@ -31,78 +32,61 @@ const nodes: Record<Lang, CoreNode[]> = {
     { id: 'services', label: 'সেবা', description: 'সফটওয়্যার, অপারেশন ও ডিজিটাল সহায়তা।', href: '/bn/services/', ring: 'outer' },
     { id: 'research', label: 'গবেষণা', description: 'প্রমাণ ও সীমাবদ্ধতাসহ প্রযুক্তিগত পরীক্ষা।', href: '/bn/research/', ring: 'outer' },
     { id: 'evidence', label: 'প্রমাণ', description: 'উৎস, ফলাফল ও দাবির সীমা।', href: '/bn/evidence/', ring: 'outer' },
-    { id: 'contact', label: 'যোগাযোগ', description: 'প্রকল্প বা সহযোগিতা নিয়ে কথা বলুন।', href: '/bn/contact/', ring: 'outer' },
+    { id: 'contact', label: 'যোগাযোগ', description: 'প্রকল্প বা সহযোগিতা নিয়ে কথা বলুন.', href: '/bn/contact/', ring: 'outer' },
   ],
 };
-const rings: Ring[] = ['inner', 'middle', 'outer'];
-const radius: Record<Ring, number> = { inner: 19, middle: 31, outer: 44 };
-const offsets: Record<Ring, number> = { inner: -90, middle: -45, outer: 0 };
+const ringOrder: Ring[] = ['inner', 'middle', 'outer'];
+const ringRadius: Record<Ring, number> = { inner: 22, middle: 30, outer: 38 };
+const ringOffset: Record<Ring, number> = { inner: -90, middle: -45, outer: 0 };
 const copy = {
-  en: { eyebrow: 'AN INTERACTIVE MAP OF THE WORK', heading: 'Enter the CORE', intro: 'A living map of the systems, ideas and projects connected to my work.', identity: 'Sobuj Miah', identityDetail: 'Independent Software & AI Systems Engineer', select: 'SELECT A SIGNAL', open: 'Explore this direction', reset: 'Clear selection', orbit: 'ORBITAL SYSTEM / 01', live: 'LIVE INTERFACE', hint: 'Move through the field. Select a node to open a path.' },
-  bn: { eyebrow: 'কাজের একটি ইন্টার‌্যাক্টিভ মানচিত্র', heading: 'CORE-এ প্রবেশ করুন', intro: 'আমার কাজের সঙ্গে যুক্ত সিস্টেম, ধারণা ও প্রকল্পের একটি জীবন্ত মানচিত্র।', identity: 'সবুজ মিয়া', identityDetail: 'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', select: 'একটি সংকেত নির্বাচন করুন', open: 'এই পথে এগিয়ে যান', reset: 'নির্বাচন মুছুন', orbit: 'অরবিটাল সিস্টেম / ০১', live: 'লাইভ ইন্টারফেস', hint: 'এই জগতে ঘুরে দেখুন। কোনো নোড বেছে নিলে সংশ্লিষ্ট পথে যেতে পারবেন।' },
+  en: { eyebrow: 'CORE / PERSONAL ENGINEERING UNIVERSE', heading: 'Explore the system', intro: 'Engineering, software, research and the projects behind the work.', identity: 'Independent Software & AI Systems Engineer', identityDetail: 'Software, Android systems, local AI and digital operations.', select: 'Select a node', open: 'Explore selected area', reset: 'Reset selection' },
+  bn: { eyebrow: 'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading: 'কাজের পরিসর ঘুরে দেখুন', intro: 'ইঞ্জিনিয়ারিং, সফটওয়্যার, গবেষণা ও প্রকল্পের সংযুক্ত মানচিত্র।', identity: 'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail: 'সফটওয়্যার, অ্যান্ড্রয়েড সিস্টেম, লোকাল এআই ও ডিজিটাল অপারেশন।', select: 'একটি নোড নির্বাচন করুন', open: 'নির্বাচিত অংশ দেখুন', reset: 'নির্বাচন মুছুন' },
 };
 
 export default function CoreExperience({ lang }: { lang: Lang }) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const localized = nodes[lang];
-  const selected = localized.find(node => node.id === selectedId);
+  const localizedNodes = nodes[lang];
+  const selected = localizedNodes.find(node => node.id === selectedId);
   const text = copy[lang];
-  const grouped = rings.map(ring => ({ ring, nodes: localized.filter(node => node.ring === ring) }));
 
   return (
     <section className="core-experience" aria-labelledby="core-heading">
       <header className="core-heading">
-        <div>
-          <p className="core-eyebrow"><span />{text.eyebrow}</p>
-          <h2 id="core-heading">{text.heading}<i aria-hidden="true">.</i></h2>
-          <p className="core-intro">{text.intro}</p>
-        </div>
-        <div className="core-live"><span /><b>{text.live}</b><small>12 NODES · 03 ORBITS</small></div>
+        <p className="core-eyebrow"><span aria-hidden="true" />{text.eyebrow}</p>
+        <h2 id="core-heading">{text.heading}</h2>
+        <p>{text.intro}</p>
       </header>
-      <div className="core-stage" data-core-scene>
-        <div className="core-scene-grid" aria-hidden="true" />
-        <div className="core-scene-noise" aria-hidden="true" />
-        <div className="core-sweep core-sweep--one" aria-hidden="true" />
-        <div className="core-sweep core-sweep--two" aria-hidden="true" />
-        <div className="core-planet core-planet--one" aria-hidden="true" />
-        <div className="core-planet core-planet--two" aria-hidden="true" />
-        <div className="core-orbit core-orbit--outer" aria-hidden="true"><i /><i /><i /></div>
-        <div className="core-orbit core-orbit--middle" aria-hidden="true"><i /><i /></div>
-        <div className="core-orbit core-orbit--inner" aria-hidden="true"><i /></div>
-        <div className="core-crosshair core-crosshair--x" aria-hidden="true" />
-        <div className="core-crosshair core-crosshair--y" aria-hidden="true" />
-        {grouped.map(({ ring, nodes: ringNodes }) => ringNodes.map((node, index) => {
-          const angle = offsets[ring] + (360 / ringNodes.length) * index;
-          const radians = (angle * Math.PI) / 180;
-          const r = radius[ring];
-          const style = { left: (50 + Math.cos(radians) * r) + '%', top: (50 + Math.sin(radians) * r) + '%', '--node-delay': (index * -0.31) + 's' } as CSSProperties;
-          return (
-            <button className={'core-node core-node--' + ring + (selectedId === node.id ? ' is-selected' : '')} key={node.id} type="button" style={style} aria-pressed={selectedId === node.id} aria-label={node.label + '. ' + node.description} onClick={() => setSelectedId(node.id)}>
-              <span className="core-node-ping" aria-hidden="true" />
-              <span className="core-node-index">{String(index + 1).padStart(2, '0')}</span>
-              <span className="core-node-label">{node.label}</span>
-            </button>
-          );
-        }))}
+      <div className="core-stage" role="group" aria-label={lang === 'en' ? 'Interactive CORE navigation map' : 'ইন্টার‌্যাক্টিভ CORE নেভিগেশন মানচিত্র'}>
+        <span className="core-orbit-ring core-orbit-ring--inner" aria-hidden="true" />
+        <span className="core-orbit-ring core-orbit-ring--middle" aria-hidden="true" />
+        <span className="core-orbit-ring core-orbit-ring--outer" aria-hidden="true" />
+        <span className="core-axis core-axis--horizontal" aria-hidden="true" />
+        <span className="core-axis core-axis--vertical" aria-hidden="true" />
+        {ringOrder.map(ring => {
+          const ringNodes = localizedNodes.filter(node => node.ring === ring);
+          return ringNodes.map((node, index) => {
+            const angle = ringOffset[ring] + (360 / ringNodes.length) * index;
+            const radians = (angle * Math.PI) / 180;
+            const radius = ringRadius[ring];
+            const style = { left: (50 + Math.cos(radians) * radius) + '%', top: (50 + Math.sin(radians) * radius) + '%' } as CSSProperties;
+            return (
+              <button className={'core-node core-node--' + ring + (selectedId === node.id ? ' is-selected' : '')} key={node.id} type="button" style={style} aria-pressed={selectedId === node.id} aria-label={node.label + '. ' + node.description} onClick={() => setSelectedId(node.id)}>
+                <span className="core-node-index">{String(index + 1).padStart(2, '0')}</span>
+                <span className="core-node-label">{node.label}</span>
+              </button>
+            );
+          });
+        })}
         <div className="core-center" aria-live="polite" aria-atomic="true">
-          <div className="core-center-aura" aria-hidden="true" />
-          <div className="core-center-inner">
-            <span className="core-center-overline">CORE / IDENTITY</span>
-            <span className="core-center-mark">SM<span>+</span></span>
-            <h3>{selected ? selected.label : text.identity}</h3>
-            <p>{selected ? selected.description : text.identityDetail}</p>
-            <a href={selected ? selected.href : (lang === 'en' ? '/projects/' : '/bn/projects/')}>
-              {selected ? text.open : text.select}<span aria-hidden="true">↗</span>
-            </a>
-          </div>
+          <span className="core-center-mark">CORE</span>
+          <h3>{selected ? selected.label : 'Sobuj Miah'}</h3>
+          <p>{selected ? selected.description : text.identityDetail}</p>
+          <a href={selected ? selected.href : (lang === 'en' ? '/projects/' : '/bn/projects/')}>{selected ? text.open : text.identity}</a>
         </div>
-        <div className="core-stage-meta core-stage-meta--top"><span>FIELD / 001</span><span>{text.orbit}</span></div>
-        <div className="core-stage-meta core-stage-meta--bottom"><span>+ 00.00 / 00.00</span><span>{text.hint}</span></div>
-        <div className="core-stage-vignette" aria-hidden="true" />
       </div>
       <div className="core-controls">
-        <span><i />{selected ? 'FOCUS / ' + selected.label : text.select}</span>
-        <button type="button" onClick={() => setSelectedId(null)} disabled={!selected}>{text.reset}<span aria-hidden="true"> ↺</span></button>
+        <span>{selected ? (lang === 'en' ? 'SELECTED / ' : 'নির্বাচিত / ') + selected.label : text.select}</span>
+        <button type="button" onClick={() => setSelectedId(null)} disabled={!selected}>{text.reset}</button>
       </div>
     </section>
   );
