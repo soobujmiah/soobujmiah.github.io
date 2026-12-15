@@ -1,10 +1,9 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import {
-  ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Check,
+  ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Check,
   Code2, Cpu, Database, FlaskConical, FolderGit2, Globe2, Home, Mail, Monitor,
   PenTool, Smartphone, UserRound, Clock3,
 } from 'lucide-react';
-import CoreExperience from './components/core/CoreExperience';
 import rawSite from './data/site-content.json';
 
 type Lang = 'en' | 'bn';
@@ -128,93 +127,6 @@ function IconFor({ name, size = 18 }: { name: string; size?: number }) {
   return <Icon size={size} strokeWidth={1.6} aria-hidden="true" />;
 }
 
-/** Split a string into grapheme clusters so Bengali conjuncts and marks are typed whole. */
-function graphemes(value: string): string[] {
-  const Segmenter = (Intl as unknown as {
-    Segmenter?: new (locale: string, options: { granularity: string }) => { segment: (input: string) => Iterable<{ segment: string }> };
-  }).Segmenter;
-  if (!Segmenter) return Array.from(value);
-  return Array.from(new Segmenter('en', { granularity: 'grapheme' }).segment(value), part => part.segment);
-}
-
-/** Type → hold → delete → next role → repeat, for as long as the list runs. */
-function useTypewriter(roles: string[]) {
-  const list = useMemo(() => roles.filter(Boolean), [roles]);
-  const [index, setIndex] = useState(0);
-  const chars = useMemo(() => graphemes(list[index] ?? ''), [list, index]);
-  const [count, setCount] = useState(0);
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    if (!list.length) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setCount(chars.length); setDeleting(false); return; }
-    const total = chars.length;
-    let timer: number;
-    if (!deleting && count < total) {
-      timer = window.setTimeout(() => setCount(value => Math.min(total, value + 1)), count === 0 ? 420 : 42);
-    } else if (!deleting) {
-      timer = window.setTimeout(() => setDeleting(true), 3000);
-    } else if (count > 0) {
-      timer = window.setTimeout(() => setCount(value => Math.max(0, value - 1)), 18);
-    } else {
-      timer = window.setTimeout(() => {
-        setDeleting(false);
-        setIndex(value => (value + 1) % list.length);
-      }, 1540);
-    }
-    return () => window.clearTimeout(timer);
-  }, [chars, count, deleting, list]);
-
-  return { typed: chars.slice(0, count).join(''), complete: count >= chars.length && !deleting, index };
-}
-
-/**
- * Keep the role line on one line whatever the viewport, system font scale or
- * script: the hidden ghost is laid out without wrapping, and whenever it is
- * wider than the hero column the whole line's font-size is scaled down to fit.
- */
-function useFitRoleLine(ref: { current: HTMLSpanElement | null }, text: string) {
-  useLayoutEffect(() => {
-    const line = ref.current;
-    const column = line?.parentElement;
-    if (!line || !column) return;
-    let timer = 0;
-    const fit = () => {
-      line.style.fontSize = '';
-      const base = parseFloat(getComputedStyle(line).fontSize) || 11.5;
-      const natural = line.scrollWidth;
-      const available = column.clientWidth;
-      if (natural > available && natural > 0) line.style.fontSize = `${Math.max(7, Math.floor((base * available * 10) / natural) / 10)}px`;
-    };
-    const later = () => { window.clearTimeout(timer); timer = window.setTimeout(fit, 80); };
-    fit();
-    document.fonts?.ready.then(fit, () => undefined);
-    window.addEventListener('resize', later);
-    return () => { window.removeEventListener('resize', later); window.clearTimeout(timer); };
-  }, [ref, text]);
-}
-
-/** Count a number up from zero once the element scrolls into view. */
-function useCountUp(target: number, active: boolean) {
-  const [value, setValue] = useState(0);
-  useEffect(() => {
-    if (!active) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setValue(target); return; }
-    let frame = 0;
-    const started = performance.now();
-    const duration = 900;
-    const step = (now: number) => {
-      const progress = Math.min(1, (now - started) / duration);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setValue(Math.round(target * eased));
-      if (progress < 1) frame = window.requestAnimationFrame(step);
-    };
-    frame = window.requestAnimationFrame(step);
-    return () => window.cancelAnimationFrame(frame);
-  }, [active, target]);
-  return value;
-}
-
 function Header({ lang, path }: { lang: Lang; path: string }) {
   const base = path.replace(/^\/bn(?=\/|$)/, '') || '/';
   const languagePath = lang === 'en' ? '/bn' + (base === '/' ? '/' : base) : base;
@@ -255,11 +167,6 @@ function PageHeading({ copy }: { copy: PageText }) {
   return <header className="page-heading" data-reveal><p className="eyebrow"><span />{copy.eyebrow}</p><h1>{copy.headline}</h1>{copy.lede && <p className="page-lede">{copy.lede}</p>}</header>;
 }
 
-function SectionHeading({ number, label, title, lede, id }: { number: string; label: string; title: string; lede?: string; id: string }) {
-  const [first, ...rest] = title.split(/(?<=\s)/);
-  return <header className="source-section-heading" data-reveal><p className="source-eyebrow"><span>{number}</span>{label}</p><h2 id={id}>{first}<em>{rest.join('')}</em></h2>{lede && <p>{lede}</p>}</header>;
-}
-
 function Stack({ items, label }: { items: string[]; label: string }) {
   return <ul className="stack-row" aria-label={label}>{items.map(item => <li key={item}>{item}</li>)}</ul>;
 }
@@ -286,23 +193,6 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
       <a href={project.url} target="_blank" rel="noopener noreferrer" className="text-link">{lang === 'en' ? 'Open repository' : 'Source repository খুলুন'}<ArrowUpRight size={14} /></a>
     </div>
   </article>;
-}
-
-function Stat({ value, suffix = '', label }: { value: number; suffix?: string; label: string }) {
-  const ref = useRef<HTMLDivElement | null>(null);
-  const [active, setActive] = useState(false);
-  useEffect(() => {
-    const node = ref.current;
-    if (!node) return;
-    if (!('IntersectionObserver' in window)) { setActive(true); return; }
-    const observer = new IntersectionObserver(entries => {
-      if (entries.some(entry => entry.isIntersecting)) { setActive(true); observer.disconnect(); }
-    }, { threshold: 0.4 });
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
-  const shown = useCountUp(value, active);
-  return <div ref={ref}><strong data-value={value}>{shown}{suffix}</strong><span>{label}</span></div>;
 }
 
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
