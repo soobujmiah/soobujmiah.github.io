@@ -7,9 +7,10 @@ const dist = path.join(root, 'dist');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'src/data/site-content.json'), 'utf8'));
 const baseUrl = data.site.url.replace(/\/$/, '');
 const buildDate = new Date().toISOString().slice(0, 10);
-const sharedPages = ['about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'];
+const sharedPages = ['about', 'systems', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'];
 const nav = [
   ['about', { en: 'About', bn: 'পরিচিতি' }],
+  ['systems', { en: 'Systems', bn: 'সিস্টেম' }],
   ['services', { en: 'Services', bn: 'সেবা' }],
   ['projects', { en: 'Projects', bn: 'প্রকল্প' }],
   ['experience', { en: 'Experience', bn: 'অভিজ্ঞতা' }],
@@ -210,16 +211,18 @@ function fallbackHeader(lang) {
 
 function homeFallback(route, page) {
   const lang = route.lang;
-  const projects = data.projects.map(item => `<li><a href="${localePath('project',lang,item.slug)}"><strong>${esc(item.name)}</strong></a><p>${esc(item.summary[lang])}</p><p>${esc(item.boundary[lang])}</p></li>`).join('');
-  const services = data.services.map(item => `<li><a href="${localePath('service',lang,item.slug)}"><strong>${esc(item.title[lang])}</strong></a><p>${esc(item.summary[lang])}</p></li>`).join('');
-  const about = data.pages[lang].about;
-  return `<section class="fallback-hero"><p class="eyebrow">${esc(page.eyebrow)}</p><h1>${esc(data.site.name)}</h1><p>${esc(page.identity)}</p><p>${esc(page.deck)}</p><p><a href="${localePath('contact',lang)}">${lang==='en'?'Start a conversation':'কথা শুরু করুন'}</a> · <a href="${localePath('projects',lang)}">${lang==='en'?'Explore projects':'প্রকল্প দেখুন'}</a></p></section><section><h2>${lang==='en'?'Explore the portfolio':'পোর্টফোলিও ঘুরে দেখুন'}</h2><p>${esc(about.lede)}</p><nav aria-label="${lang==='en'?'Portfolio sections':'পোর্টফোলিও বিভাগ'}"><a href="${localePath('about',lang)}">${lang==='en'?'Profile':'পরিচিতি'}</a> · <a href="${localePath('services',lang)}">${lang==='en'?'Services':'সেবা'}</a> · <a href="${localePath('projects',lang)}">${lang==='en'?'Projects':'প্রকল্প'}</a> · <a href="${localePath('experience',lang)}">${lang==='en'?'Experience':'অভিজ্ঞতা'}</a> · <a href="${localePath('research',lang)}">${lang==='en'?'Research':'গবেষণা'}</a> · <a href="${localePath('evidence',lang)}">${lang==='en'?'Evidence':'প্রমাণ'}</a> · <a href="${localePath('contact',lang)}">${lang==='en'?'Contact':'যোগাযোগ'}</a></nav></section><section><h2>${lang==='en'?'Public projects':'পাবলিক প্রকল্প'}</h2><ul>${projects}</ul></section><section><h2>${lang==='en'?'Services':'সেবা'}</h2><ul>${services}</ul></section><section><h2>${esc(data.pages[lang].contact.headline)}</h2><p>${esc(data.pages[lang].contact.lede)}</p><p><a href="mailto:${esc(data.site.email)}">${esc(data.site.email)}</a> · <a href="tel:${esc(data.site.phoneHref)}">${esc(data.site.phone)}</a></p></section>`;
+  const contact = data.pages[lang].contact;
+  const domains = lang === 'en'
+    ? [['Software engineering','Websites, applications, and useful digital products.'],['Systems engineering','Android, Linux, automation, and dependable integrations.'],['AI and research','Local inference and evidence-led technical research.'],['Digital operations','Practical technology and clearer workflows.']]
+    : [['সফটওয়্যার নির্মাণ','ওয়েবসাইট, অ্যাপ্লিকেশন ও ব্যবহারিক ডিজিটাল পণ্য।'],['সিস্টেম প্রকৌশল','অ্যান্ড্রয়েড, লিনাক্স, অটোমেশন ও নির্ভরযোগ্য সংযোগ।'],['এআই ও গবেষণা','লোকাল ইনফারেন্স ও প্রমাণনির্ভর প্রযুক্তি গবেষণা।'],['ডিজিটাল পরিচালনা','ব্যবহারিক প্রযুক্তি ও সুসংগঠিত কর্মপ্রবাহ।']];
+  return `<section class="fallback-hero"><p class="eyebrow">${esc(page.eyebrow)}</p><h1>${esc(page.headline)}</h1><p>${esc(page.deck)}</p><p><a href="${localePath('contact',lang)}">${esc(page.primary)}</a> · <a href="${localePath('systems',lang)}">${esc(page.secondary)}</a></p></section><section><h2>${lang==='en'?'Areas of work':'কাজের ক্ষেত্র'}</h2><ul>${domains.map(([title,body])=>`<li><h3>${esc(title)}</h3><p>${esc(body)}</p></li>`).join('')}</ul></section><section><h2>${lang==='en'?'Explore the portfolio':'পোর্টফোলিও ঘুরে দেখুন'}</h2><nav aria-label="${lang==='en'?'Portfolio sections':'পোর্টফোলিও বিভাগ'}">${nav.map(([kind,label])=>`<a href="${localePath(kind,lang)}">${esc(label[lang])}</a> · `).join('')}<a href="${localePath('contact',lang)}">${lang==='en'?'Contact':'যোগাযোগ'}</a></nav></section><section><h2>${esc(contact.headline)}</h2><p>${esc(contact.lede)}</p><p><a href="mailto:${esc(data.site.email)}">${esc(data.site.email)}</a></p></section>`;
 }
 function fallbackContent(route, meta) {
   const lang = route.lang;
   const locale = data.pages[lang];
   const page = locale[route.kind === 'service' ? 'services' : route.kind === 'project' ? 'projects' : route.kind];
   if (route.kind === 'home') return homeFallback(route, page);
+  if (route.kind === 'systems') return `<section><p class="eyebrow">${esc(page.eyebrow)}</p><h1>${esc(page.headline)}</h1><p>${esc(page.lede)}</p><p>${esc(page.summary)}</p><p><a href="${localePath('about',lang)}">${lang==='en'?'About the engineer':'প্রকৌশলীর পরিচিতি'}</a></p></section>`;
   if (route.kind === 'about') {
     return `<section><p class="eyebrow">${esc(page.eyebrow)}</p><h1>${esc(page.headline)}</h1><p>${esc(page.lede)}</p>${page.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}<h2>${esc(page.factsTitle)}</h2><p>${esc(data.site.location[lang])} · ${esc(data.site.timezone[lang])} · ${esc(page.experienceValue)} · ${esc(page.educationValue)}</p><h2>${esc(page.languagesTitle)}</h2><ul>${data.site.languages.map(item => `<li>${esc(item[lang])} — ${esc(lang === 'en' ? item.levelEn : item.levelBn)}</li>`).join('')}</ul><h2>${esc(page.capabilitiesTitle)}</h2>${data.skills.map(group => `<h3>${esc(group.title[lang])}</h3><p>${group.items[lang].map(esc).join(' · ')}</p>`).join('')}</section>`;
   }

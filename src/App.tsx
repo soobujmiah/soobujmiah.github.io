@@ -10,7 +10,7 @@ import CoreExperience from './components/core/CoreExperience';
 type Lang = 'en' | 'bn';
 type Localized = Record<Lang, string>;
 type LocalizedList = Record<Lang, string[]>;
-type Kind = 'home' | 'about' | 'services' | 'service' | 'experience' | 'projects' | 'project' | 'research' | 'evidence' | 'contact';
+type Kind = 'home' | 'about' | 'systems' | 'services' | 'service' | 'experience' | 'projects' | 'project' | 'research' | 'evidence' | 'contact';
 
 interface PageText {
   title: string;
@@ -19,6 +19,10 @@ interface PageText {
   eyebrow: string;
   headline: string;
   lede?: string;
+  deck?: string;
+  primary?: string;
+  secondary?: string;
+  summary?: string;
   [key: string]: unknown;
 }
 
@@ -73,7 +77,7 @@ interface SiteData {
     social: Array<{ id: string; label: Localized; items: Array<{ label: string; href: string; icon: string }> }>;
   };
   serviceGroups: Array<{ id: string; title: Localized; lede: Localized }>;
-  pages: Record<Lang, Record<'home' | 'about' | 'services' | 'experience' | 'projects' | 'research' | 'evidence' | 'contact', PageText>>;
+  pages: Record<Lang, Record<'home' | 'about' | 'systems' | 'services' | 'experience' | 'projects' | 'research' | 'evidence' | 'contact', PageText>>;
   services: Service[];
   experience: Array<{ role: Localized; period: string; organisation: string; location: Localized; work: Record<Lang, string[]> }>;
   skills: Array<{ title: Localized; items: Record<Lang, string[]> }>;
@@ -84,8 +88,9 @@ interface SiteData {
 const site = rawSite as unknown as SiteData;
 const socialLinks = site.site.social.flatMap(group => group.items);
 
-const navigation: Array<{ key: 'about' | 'services' | 'projects' | 'experience' | 'research' | 'evidence' | 'contact'; label: Localized }> = [
+const navigation: Array<{ key: 'about' | 'systems' | 'services' | 'projects' | 'experience' | 'research' | 'evidence' | 'contact'; label: Localized }> = [
   { key: 'about', label: { en: 'About', bn: 'পরিচিতি' } },
+  { key: 'systems', label: { en: 'Systems', bn: 'সিস্টেম' } },
   { key: 'services', label: { en: 'Services', bn: 'সেবা' } },
   { key: 'projects', label: { en: 'Projects', bn: 'প্রকল্প' } },
   { key: 'experience', label: { en: 'Experience', bn: 'অভিজ্ঞতা' } },
@@ -108,7 +113,7 @@ function readRoute() {
   if (path[0] === 'services' && path[1]) return { lang, kind: 'service' as Kind, slug: path[1], path: routePath('service', lang, path[1]) };
   if (path[0] === 'services') return { lang, kind: 'services' as Kind, path: routePath('services', lang) };
   if (path[0] === 'projects' && path[1]) return { lang, kind: 'project' as Kind, slug: path[1], path: routePath('project', lang, path[1]) };
-  const allowed = new Set(['about', 'experience', 'projects', 'research', 'evidence', 'contact']);
+  const allowed = new Set(['about', 'systems', 'experience', 'projects', 'research', 'evidence', 'contact']);
   if (allowed.has(path[0])) return { lang, kind: path[0] as Kind, path: routePath(path[0], lang) };
   return { lang, kind: 'home' as Kind, path: lang === 'bn' ? '/bn/' : '/' };
 }
@@ -131,7 +136,7 @@ function IconFor({ name, size = 18 }: { name: string; size?: number }) {
 function Header({ lang, path }: { lang: Lang; path: string }) {
   const base = path.replace(/^\/bn(?=\/|$)/, '') || '/';
   const languagePath = lang === 'en' ? '/bn' + (base === '/' ? '/' : base) : base;
-  const icons: Record<string, typeof Home> = { about: UserRound, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
+  const icons: Record<string, typeof Home> = { about: UserRound, systems: Cpu, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
   const homePath = routePath('home', lang);
   return <header className="site-header">
     <nav id="primary-nav" className="primary-nav" aria-label={lang === 'en' ? 'Main navigation' : 'প্রধান নেভিগেশন'}>
@@ -197,25 +202,55 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
 }
 
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
-  const [active, setActive] = useState('work');
-  const labels = lang === 'en' ? [{id:'work',label:'Selected work',detail:'Public projects, source links and clearly stated boundaries.'},{id:'services',label:'Services',detail:'Engineering, Linux/Android, operations and digital support.'},{id:'research',label:'Research',detail:'Verified results, experimental paths and explicit limits.'},{id:'profile',label:'Profile',detail:'Independent software and AI systems engineering from Savar, Dhaka.'}] : [{id:'work',label:'নির্বাচিত কাজ',detail:'পাবলিক প্রকল্প, সোর্স লিংক এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'services',label:'সেবা',detail:'সফটওয়্যার, Linux/Android, পরিচালনা ও ডিজিটাল সহায়তা।'},{id:'research',label:'গবেষণা',detail:'যাচাইকৃত ফলাফল, পরীক্ষাধীন বিষয় এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'profile',label:'পরিচিতি',detail:'সাভার, ঢাকা থেকে স্বাধীন সফটওয়্যার ও এআই সিস্টেম নির্মাণ।'}];
-  const selected = labels.find(item => item.id === active) ?? labels[0];
-  const target = active === 'services' ? routePath('services',lang) : active === 'profile' ? routePath('about',lang) : active === 'research' ? routePath('research',lang) : routePath('projects',lang);
-  return <div className="immersive-home">
-    <header className="immersive-topline"><a className="immersive-mark" href={routePath('home',lang)}>SM<span>·</span></a><span>{lang==='en'?'INDEPENDENT ENGINEER · SAVAR, DHAKA':'স্বাধীন প্রকৌশলী · সাভার, ঢাকা'}</span><span className="immersive-live"><i/>{site.site.availability[lang]}</span></header>
-    <section className="immersive-stage"><section className="immersive-copy"><p className="immersive-kicker">{lang==='en'?'SOFTWARE / ANDROID / LOCAL AI':'সফটওয়্যার / অ্যান্ড্রয়েড / লোকাল এআই'}</p><h1>{lang==='en'?'Systems':'সিস্টেম'}<br/><em>{lang==='en'?'made useful.':'কাজে লাগে।'}</em></h1><p className="immersive-deck">{copy.deck as string}</p><div className="immersive-actions"><a className="immersive-primary" href={routePath('contact',lang)}>{lang==='en'?'Start a conversation':'কথা শুরু করুন'} <ArrowUpRight size={16}/></a><a href={routePath('projects',lang)}>{lang==='en'?'Explore projects':'প্রকল্প দেখুন'} <ArrowRight size={15}/></a></div></section>
-
-    <section className="immersive-explorer"><div className="immersive-explorer-head"><span>{lang==='en'?'EXPLORE THE SYSTEM':'সিস্টেম ঘুরে দেখুন'}</span><span>0{labels.findIndex(x=>x.id===active)+1} / 04</span></div><div className="immersive-tabs" role="tablist">{labels.map((item,i)=><button key={item.id} role="tab" aria-selected={active===item.id} className={active===item.id?'is-active':''} onClick={()=>setActive(item.id)}><span>0{i+1}</span>{item.label}<ArrowUpRight size={13}/></button>)}</div><div className="immersive-detail" role="tabpanel"><p>{selected.detail}</p><a href={target}>{lang==='en'?'Open section':'বিভাগ খুলুন'} <ArrowUpRight size={14}/></a></div></section>
+  const domains = lang === 'en'
+    ? [['01','Software engineering'],['02','Systems engineering'],['03','AI and research'],['04','Digital operations']]
+    : [['০১','সফটওয়্যার নির্মাণ'],['০২','সিস্টেম প্রকৌশল'],['০৩','এআই ও গবেষণা'],['০৪','ডিজিটাল পরিচালনা']];
+  const principles = lang === 'en'
+    ? ['Grounded in real needs','Evidence before claims','Privacy and reliability']
+    : ['বাস্তব প্রয়োজন','দাবির আগে প্রমাণ','গোপনীয়তা ও নির্ভরযোগ্যতা'];
+  return <div className="overview-home">
+    <header className="overview-topline">
+      <a className="overview-mark" href={routePath('home',lang)}>SM<span>·</span></a>
+      <span>{copy.eyebrow}</span>
+      <span className="overview-availability"><i />{site.site.availability[lang]}</span>
+    </header>
+    <section className="overview-hero" aria-labelledby="home-title">
+      <div className="overview-hero-copy">
+        <p className="overview-kicker">{lang==='en'?'SOFTWARE · SYSTEMS · APPLIED AI':'সফটওয়্যার · সিস্টেম · ব্যবহারিক এআই'}</p>
+        <h1 id="home-title">{copy.headline}</h1>
+        <p className="overview-deck">{copy.deck}</p>
+        <div className="overview-actions">
+          <a className="overview-primary" href={routePath('contact',lang)}>{copy.primary}<ArrowUpRight size={16}/></a>
+          <a className="overview-secondary" href={routePath('systems',lang)}>{copy.secondary}<ArrowRight size={15}/></a>
+        </div>
+      </div>
     </section>
-    <CoreExperience lang={lang} />
-    <section className="home-catalog" aria-label={lang==='en'?'Projects and services':'প্রকল্প ও সেবা'}>
-<div className="home-catalog-heading"><div><p className="immersive-kicker">{lang==='en'?'SELECTED DIRECTORY':'নির্বাচিত তালিকা'}</p><h2>{lang==='en'?'Built work. Practical services.':'নির্মিত কাজ। ব্যবহারিক সেবা।'}</h2></div><p>{lang==='en'?'A clearer route into the projects and capabilities behind the work.':'প্রকল্প ও কাজের সক্ষমতাগুলো আলাদাভাবে দেখার সহজ পথ।'}</p></div>
-<div className="home-catalog-grid">
-<section className="catalog-panel catalog-projects"><div className="catalog-panel-head"><span className="catalog-index">01 / PROJECTS</span><a href={routePath('projects',lang)}>{lang==='en'?'All projects':'সব প্রকল্প'} <ArrowUpRight size={14}/></a></div><div className="catalog-project-list">{site.projects.map((p,i)=><a className="catalog-project" key={p.slug} href={routePath('project',lang,p.slug)}><span className="catalog-project-number">{String(i+1).padStart(2,'0')}</span><span className="catalog-project-copy"><b>{p.name}</b><small>{p.category[lang]}</small></span><ArrowUpRight className="catalog-arrow" size={17}/></a>)}</div></section>
-<section className="catalog-panel catalog-services"><div className="catalog-panel-head"><span className="catalog-index">02 / SERVICES</span><a href={routePath('services',lang)}>{lang==='en'?'All services':'সব সেবা'} <ArrowUpRight size={14}/></a></div><div className="catalog-service-list">{site.services.map((s,i)=><a className="catalog-service" key={s.slug} href={routePath('service',lang,s.slug)}><span className="catalog-service-number">{String(i+1).padStart(2,'0')}</span><span>{s.title[lang]}</span><ArrowUpRight className="catalog-arrow" size={15}/></a>)}</div></section>
-</div></section>
-    <footer className="immersive-footer"><span>© {new Date().getFullYear()} {lang==='en'?'Sobuj Miah':'সবুজ মিয়া'}</span><a href={routePath('evidence',lang)}>{lang==='en'?'Claims & limits':'দাবি ও সীমাবদ্ধতা'} <ArrowUpRight size={13}/></a></footer>
+    <section className="overview-section" aria-labelledby="domains-title">
+      <div className="overview-section-heading">
+        <p className="overview-kicker">{lang==='en'?'AREAS OF WORK':'কাজের ক্ষেত্র'}</p>
+        <h2 id="domains-title">{lang==='en'?'Four areas. One practical approach.':'চারটি ক্ষেত্র। একটি ব্যবহারিক দৃষ্টিভঙ্গি।'}</h2>
+        <p>{lang==='en'?'Different disciplines. One goal: useful, dependable technology.':'ভিন্ন ক্ষেত্র, এক লক্ষ্য—কার্যকর ও নির্ভরযোগ্য প্রযুক্তি।'}</p>
+      </div>
+      <div className="overview-domain-grid">{domains.map(([n,t])=><article className="overview-domain-card" key={n}><span>{n}</span><h3>{t}</h3></article>)}</div>
+      <a className="overview-text-link" href={routePath('services',lang)}>{lang==='en'?'Explore practical services':'ব্যবহারিক সেবাগুলো দেখুন'}<ArrowUpRight size={15}/></a>
+    </section>
+    <section className="overview-section overview-principles" aria-labelledby="principles-title">
+      <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I work.':'কাজের নীতি।'}</h2></div>
+      <div className="overview-principle-grid">{principles.map((t,i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3></article>)}</div>
+      <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
+    </section>
+    <section className="overview-contact" aria-labelledby="overview-contact-title">
+      <p className="overview-kicker">{lang==='en'?'HAVE A PROBLEM TO SOLVE?':'কোনো সমস্যার সমাধান দরকার?'}</p>
+      <h2 id="overview-contact-title">{lang==='en'?'Let’s make something useful.':'চলুন, কাজের একটি সমাধান তৈরি করি।'}</h2>
+      <p>{lang==='en'?'Share the goal and the constraints. We can define a practical next step.':'লক্ষ্য ও সীমাবদ্ধতার কথা জানান। আমরা বাস্তবসম্মত পরবর্তী ধাপ ঠিক করতে পারি।'}</p>
+      <div className="overview-actions"><a className="overview-primary" href={routePath('contact',lang)}>{lang==='en'?'Get in touch':'যোগাযোগ করুন'}<ArrowUpRight size={16}/></a><a className="overview-secondary" href={routePath('projects',lang)}>{lang==='en'?'Browse all projects':'সব প্রকল্প দেখুন'}<ArrowRight size={15}/></a></div>
+    </section>
+    <footer className="overview-footer"><span>© {new Date().getFullYear()} {lang==='en'?'Sobuj Miah':'সবুজ মিয়া'}</span><a href={routePath('evidence',lang)}>{lang==='en'?'Claims & limits':'দাবি ও সীমাবদ্ধতা'}<ArrowUpRight size={13}/></a></footer>
   </div>;
+}
+
+function SystemsPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['systems'] }) {
+  return <div className="page-wrap systems-page"><PageHeading copy={copy}/><p className="page-summary systems-summary">{copy.summary as string}</p><CoreExperience lang={lang}/></div>;
 }
 function AboutPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['about'] }) {
   const c = copy;
@@ -424,7 +459,7 @@ function NotFound({ lang }: { lang: Lang }) {
 }
 
 /** Reading order of the top-level pages. Detail pages keep their own prev/next nav. */
-const pageOrder: Kind[] = ['home', 'about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'];
+const pageOrder: Kind[] = ['home', 'about', 'systems', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'];
 
 function nextPageFor(kind: Kind, lang: Lang) {
   const index = pageOrder.indexOf(kind);
@@ -767,6 +802,7 @@ function App() {
   let content;
   if (kind === 'home') content = <HomePage lang={lang} copy={homeCopy} />;
   else if (kind === 'about') content = <div className="page-shell"><AboutPage lang={lang} copy={locale.about} /></div>;
+  else if (kind === 'systems') content = <div className="page-shell"><SystemsPage lang={lang} copy={locale.systems} /></div>;
   else if (kind === 'services') content = <div className="page-shell"><ServicesPage lang={lang} copy={locale.services} /></div>;
   else if (kind === 'service') content = <div className="page-shell"><ServiceDetail lang={lang} copy={locale.services} slug={route.slug ?? ''} /></div>;
   else if (kind === 'experience') content = <div className="page-shell"><ExperiencePage lang={lang} copy={locale.experience} /></div>;
