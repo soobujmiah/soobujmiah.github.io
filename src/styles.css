@@ -1157,3 +1157,26 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
 .previous-page-link{display:flex;align-items:center;gap:9px;width:fit-content;margin:0 auto 18px;padding:9px 13px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font:500 10px/1.2 var(--font-mono);transition:color .2s,border-color .2s,background .2s}
 .previous-page-link b{color:var(--ink-soft);font:600 11px/1.2 var(--font-body)}
 .previous-page-link:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+
+
+/* Final responsive dock: fixed controls never shrink; only the page links scroll. */
+.site-header{box-sizing:border-box;display:flex;align-items:center;width:min(720px,calc(100vw - 24px));max-width:calc(100vw - 24px);min-width:0;gap:6px;padding:6px 8px;overflow:visible}
+.primary-nav{display:flex;flex:1 1 0;width:0;min-width:0;max-width:none;gap:2px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.primary-nav::-webkit-scrollbar{display:none}
+.primary-nav a{flex:0 0 40px;width:40px;height:40px;min-height:40px}
+.site-header .dock-separator,.site-header .language-switch,.site-header .nav-contact{flex:0 0 auto}
+.site-header .language-switch{min-width:44px;min-height:40px}
+.site-header .nav-contact{width:40px;height:40px;min-height:40px}
+@media(max-width:620px){
+ .site-header{width:calc(100vw - 16px);max-width:calc(100vw - 16px);min-height:48px;gap:3px;padding:4px 5px}
+ .primary-nav a{flex-basis:36px;width:36px;height:36px;min-height:36px}
+ .site-header .language-switch{min-width:36px;min-height:36px;padding-inline:4px}
+ .site-header .language-label{display:inline;font-size:10px}
+ .site-header .nav-contact{width:36px;height:36px;min-height:36px}
+}
+@media(max-width:360px){
+ .site-header{width:calc(100vw - 12px);max-width:calc(100vw - 12px);gap:2px;padding-inline:4px}
+ .primary-nav a{flex-basis:33px;width:33px;height:34px;min-height:34px}
+ .site-header .language-switch{min-width:32px;padding-inline:3px}
+ .site-header .nav-contact{width:34px;height:34px;min-height:34px}
+}
