@@ -391,3 +391,26 @@ a{color:inherit}button{font:inherit}
 
 /* Page navigation is intentionally the persistent dock; no redundant next-page strip. */
 #main>.next-page{display:none!important}
+
+
+/* Last-loaded dock override: preserve a real nav viewport instead of collapsing it. */
+.site-header{box-sizing:border-box;display:flex;align-items:center;width:min(720px,calc(100vw - 24px)) !important;max-width:calc(100vw - 24px) !important;min-width:0;gap:6px;overflow:visible}
+.primary-nav{display:flex;flex:1 1 0% !important;width:auto !important;min-width:0;max-width:none !important;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.primary-nav::-webkit-scrollbar{display:none}
+.primary-nav a{flex:0 0 40px;width:40px;height:40px;min-height:40px}
+.site-header .dock-separator,.site-header .language-switch,.site-header .nav-contact{flex:0 0 auto}
+.site-header .language-switch{min-width:44px;min-height:40px}
+.site-header .nav-contact{width:40px;height:40px;min-height:40px}
+@media(max-width:620px){
+ .site-header{width:calc(100vw - 16px) !important;max-width:calc(100vw - 16px) !important;min-height:48px;gap:3px;padding:4px 5px}
+ .primary-nav a{flex-basis:36px;width:36px;height:36px;min-height:36px}
+ .site-header .language-switch{min-width:36px;min-height:36px;padding-inline:4px}
+ .site-header .language-label{display:inline;font-size:10px}
+ .site-header .nav-contact{width:36px;height:36px;min-height:36px}
+}
+@media(max-width:360px){
+ .site-header{width:calc(100vw - 12px) !important;max-width:calc(100vw - 12px) !important;gap:2px;padding-inline:4px}
+ .primary-nav a{flex-basis:33px;width:33px;height:34px;min-height:34px}
+ .site-header .language-switch{min-width:32px;padding-inline:3px}
+ .site-header .nav-contact{width:34px;height:34px;min-height:34px}
+}
