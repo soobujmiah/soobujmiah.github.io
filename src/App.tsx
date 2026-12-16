@@ -224,11 +224,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
           <a className="overview-secondary" href={routePath('systems',lang)}>{copy.secondary}<ArrowRight size={15}/></a>
         </div>
       </div>
-      <aside className="overview-identity">
-        <span className="overview-identity-index">SM / ENGINEERING</span>
-        <strong>{lang==='en'?'Independent engineer':'স্বাধীন প্রকৌশলী'}</strong>
-        <span className="overview-location">{site.site.location[lang]}</span>
-      </aside>
     </section>
     <section className="overview-section" aria-labelledby="domains-title">
       <div className="overview-section-heading">
