@@ -1251,8 +1251,8 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
   grid-template-columns: repeat(10, minmax(0, 1fr));
   align-items: center;
   gap: clamp(2px, .4vw, 5px);
-  width: min(600px, calc(100vw - 40px)) !important;
-  max-width: calc(100vw - 40px) !important;
+  width: min(600px, calc(100vw - 64px)) !important;
+  max-width: calc(100vw - 64px) !important;
   min-width: 0;
   padding: 6px 8px;
   border-radius: 999px;
@@ -1310,8 +1310,8 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
 .site-header a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 430px) {
   .site-header {
-    width: calc(100vw - 40px) !important;
-    max-width: calc(100vw - 40px) !important;
+    width: calc(100vw - 64px) !important;
+    max-width: calc(100vw - 64px) !important;
     gap: 2px;
     padding: 5px 6px;
   }
@@ -1329,8 +1329,8 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
 }
 @media (max-width: 350px) {
   .site-header {
-    width: calc(100vw - 32px) !important;
-    max-width: calc(100vw - 32px) !important;
+    width: calc(100vw - 56px) !important;
+    max-width: calc(100vw - 56px) !important;
     padding-inline: 5px;
   }
   .site-header .primary-nav a,
