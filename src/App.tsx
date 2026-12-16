@@ -228,14 +228,14 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     <section className="overview-section" aria-labelledby="domains-title">
       <div className="overview-section-heading">
         <p className="overview-kicker">{lang==='en'?'AREAS OF WORK':'কাজের ক্ষেত্র'}</p>
-        <h2 id="domains-title">{lang==='en'?'Four connected areas. One practical approach.':'চারটি সম্পর্কিত ক্ষেত্র। একটি ব্যবহারিক দৃষ্টিভঙ্গি।'}</h2>
-        <p>{lang==='en'?'Different disciplines, connected by the same goal: make technology useful, understandable, and dependable.':'ভিন্ন ভিন্ন কাজের ক্ষেত্র, কিন্তু লক্ষ্য এক—প্রযুক্তিকে কার্যকর, বোধগম্য ও নির্ভরযোগ্য করা।'}</p>
+        <h2 id="domains-title">{lang==='en'?'Four areas. One practical approach.':'চারটি ক্ষেত্র। একটি ব্যবহারিক দৃষ্টিভঙ্গি।'}</h2>
+        <p>{lang==='en'?'Different disciplines. One goal: useful, dependable technology.':'ভিন্ন ক্ষেত্র, এক লক্ষ্য—কার্যকর ও নির্ভরযোগ্য প্রযুক্তি।'}</p>
       </div>
       <div className="overview-domain-grid">{domains.map(([n,t])=><article className="overview-domain-card" key={n}><span>{n}</span><h3>{t}</h3></article>)}</div>
       <a className="overview-text-link" href={routePath('services',lang)}>{lang==='en'?'Explore practical services':'ব্যবহারিক সেবাগুলো দেখুন'}<ArrowUpRight size={15}/></a>
     </section>
     <section className="overview-section overview-principles" aria-labelledby="principles-title">
-      <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I think about the work.':'কাজকে যেভাবে দেখি।'}</h2></div>
+      <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I work.':'কাজের নীতি।'}</h2></div>
       <div className="overview-principle-grid">{principles.map((t,i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3></article>)}</div>
       <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
     </section>
