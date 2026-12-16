@@ -616,7 +616,7 @@ a{color:inherit}button{font:inherit}
 .overview-topline>span:nth-child(2){flex:1;min-width:0}
 .overview-availability{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .overview-availability i{width:6px;height:6px;border-radius:50%;background:var(--emerald,#00e676);box-shadow:0 0 12px rgba(0,230,118,.5)}
-.overview-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.65fr);gap:clamp(28px,7vw,92px);align-items:center;padding:clamp(54px,10vw,118px) 0 clamp(58px,9vw,104px)}
+.overview-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,7vw,92px);align-items:center;padding:clamp(54px,10vw,118px) 0 clamp(58px,9vw,104px)}
 .overview-hero-copy{max-width:760px}
 .overview-kicker{margin:0 0 18px;color:var(--emerald,#00e676);font:600 9px/1.6 "JetBrains Mono","Hind Siliguri",monospace;letter-spacing:.14em;text-transform:uppercase}
 .overview-hero h1{max-width:790px;margin:0;color:var(--ink,#effff4);font:600 clamp(38px,7.2vw,78px)/1.04 Sora,"Anek Bangla",sans-serif;letter-spacing:-.065em;text-wrap:balance}
