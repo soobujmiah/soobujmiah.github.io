@@ -424,4 +424,360 @@ function NotFound({ lang }: { lang: Lang }) {
 }
 
 /** Reading order of the top-level pages. Detail pages keep their own prev/next nav. */
+const pageOrder: Kind[] = ['home', 'about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'];
+
+function nextPageFor(kind: Kind, lang: Lang) {
+  const index = pageOrder.indexOf(kind);
+  if (index < 0 || index >= pageOrder.length - 1) return null;
+  const next = pageOrder[index + 1];
+  const entry = navigation.find(item => item.key === next);
+  const copy = site.pages[lang] as unknown as Record<string, { headline?: string }>;
+  return {
+    href: routePath(next, lang),
+    label: next === 'home' ? (lang === 'en' ? 'Home' : 'হোম') : (entry?.label[lang] ?? next),
+    title: next === 'home' ? site.site.name : (copy[next]?.headline ?? entry?.label[lang] ?? next),
+    step: String(index + 2).padStart(2, '0'),
+  };
+}
+
+/** Session flag set just before a scroll-back: the previous page should land at its end. */
+const FLOW_ARRIVAL = 'soobuj:flow-arrival';
+let arrivedFromNext = false;
+
+/**
+ * Distances (px) and timings (ms) that separate a deliberate "continue" or
+ * "go back" from a stray gesture at either end of a page.
+ */
+const END_SLACK = 4;          // viewport bottom this close to the document end counts as "at the end"
+const LEAVE_DISTANCE = 240;   // a restored page re-arms only after the reader climbs this far up
+const WHEEL_DISTANCE = 96;   // wheel travel past the end that opens the next page
+const PULL_DISTANCE = 68;     // upward drag on the band that opens the next page
+const SETTLE_MS = 420;        // grace after a load or a history restore
+
+/**
+ * Bottom-of-page "continue" band. Scrolling past the end of a page — or
+ * dragging up on the band — opens the next page in reading order, so the
+ * sections read as one continuous scroll while every page keeps its own URL.
+ *
+ * History restores land exactly where the reader left off — at the end, right
+ * on this band — usually with the wheel or finger still moving. A restored page
+ * therefore starts "cold": the band ignores wheel spin and drags until the
+ * reader has climbed LEAVE_DISTANCE away from the end and come back. A tap on
+ * the band always works, because a tap cannot happen by accident.
+ */
+/**
+ * Invisible end-of-page scroll bridge. There is deliberately no CTA or band:
+ * a deliberate wheel continuation or upward swipe at the document end opens
+ * the next top-level route. Ordinary scrolling remains native everywhere else.
+ */
+function PageScrollFlow({ lang, kind }: { lang: Lang; kind: Kind }) {
+  const next = useMemo(() => nextPageFor(kind, lang), [kind, lang]);
+  const startY = useRef(Number.NaN);
+  const drag = useRef(0);
+  const navigating = useRef(false);
+
+  useEffect(() => {
+    if (!next) return;
+    const doc = document.documentElement;
+    const atEnd = () => window.scrollY + window.innerHeight >= doc.scrollHeight - END_SLACK;
+    const away = () => window.scrollY + window.innerHeight < doc.scrollHeight - LEAVE_DISTANCE;
+    const shortPage = () => doc.scrollHeight - window.innerHeight < LEAVE_DISTANCE;
+    const navType = () => {
+      const entries = performance.getEntriesByType('navigation');
+      return (entries[0] as PerformanceNavigationTiming | undefined)?.type;
+    };
+    let ready = !(navType() === 'back_forward' || arrivedFromNext) || away();
+    let wheelDistance = 0;
+    let lastWheelAt = 0;
+    let settleUntil = performance.now() + SETTLE_MS;
+    let idle: number | undefined;
+    const go = () => {
+      if (navigating.current) return;
+      navigating.current = true;
+      window.location.assign(next.href);
+    };
+    const onScroll = () => {
+      if (performance.now() >= settleUntil && away()) ready = true;
+    };
+    const onWheel = (event: WheelEvent) => {
+      const now = performance.now();
+      if (now - lastWheelAt > 280) wheelDistance = 0;
+      lastWheelAt = now;
+      if (shortPage() && event.deltaY < 0) ready = true;
+      if (!ready || navigating.current || !atEnd() || now < settleUntil || event.deltaY <= 0) {
+        wheelDistance = 0;
+        return;
+      }
+      wheelDistance += event.deltaY;
+      window.clearTimeout(idle);
+      idle = window.setTimeout(() => { wheelDistance = 0; }, 500);
+      if (wheelDistance >= WHEEL_DISTANCE) go();
+    };
+    const isInteractive = (target: EventTarget | null) =>
+      (target as Element | null)?.closest?.('.site-header, a, button, input, textarea, select, [contenteditable="true"]') != null;
+    const onTouchStart = (event: TouchEvent) => {
+      const remaining = doc.scrollHeight - (window.scrollY + window.innerHeight);
+      startY.current = ready && remaining <= 110 && !isInteractive(event.target)
+        ? event.touches[0]?.clientY ?? Number.NaN
+        : Number.NaN;
+      drag.current = 0;
+    };
+    const onTouchMove = (event: TouchEvent) => {
+      if (Number.isNaN(startY.current)) return;
+      drag.current = Math.max(0, startY.current - (event.touches[0]?.clientY ?? startY.current));
+    };
+    const onTouchEnd = () => {
+      const shouldAdvance = ready && atEnd() && drag.current >= PULL_DISTANCE && performance.now() >= settleUntil;
+      startY.current = Number.NaN;
+      drag.current = 0;
+      if (shouldAdvance) go();
+    };
+    const onPageShow = (event: PageTransitionEvent) => {
+      const restored = event.persisted || navType() === 'back_forward';
+      ready = !restored || away();
+      wheelDistance = 0;
+      navigating.current = false;
+      settleUntil = performance.now() + SETTLE_MS;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('wheel', onWheel, { passive: true });
+    window.addEventListener('touchstart', onTouchStart, { passive: true });
+    window.addEventListener('touchmove', onTouchMove, { passive: true });
+    window.addEventListener('touchend', onTouchEnd, { passive: true });
+    window.addEventListener('pageshow', onPageShow);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('touchstart', onTouchStart);
+      window.removeEventListener('touchmove', onTouchMove);
+      window.removeEventListener('touchend', onTouchEnd);
+      window.removeEventListener('pageshow', onPageShow);
+      window.clearTimeout(idle);
+    };
+  }, [next]);
+
+  return null;
+}
+
+function prevPageFor(kind: Kind, lang: Lang) {
+  const index = pageOrder.indexOf(kind);
+  if (index <= 0) return null;
+  const prev = pageOrder[index - 1];
+  const entry = navigation.find(item => item.key === prev);
+  const copy = site.pages[lang] as unknown as Record<string, { headline?: string }>;
+  return {
+    href: routePath(prev, lang),
+    label: prev === 'home' ? (lang === 'en' ? 'Home' : 'হোম') : (entry?.label[lang] ?? prev),
+    title: prev === 'home' ? site.site.name : (copy[prev]?.headline ?? entry?.label[lang] ?? prev),
+  };
+}
+
+/**
+ * The mirror of the next-page band. Scrolling up past the top of a page — a
+ * sustained upward wheel turn on desktop, a downward pull on touch — returns to
+ * the previous page in reading order and lands at its end, so the pages read as
+ * one strip that can be scrolled in both directions. A hint at the top of the
+ * viewport names the page you would return to and fills as you pull.
+ *
+ * The same "deliberate only" rules apply as at the bottom end: a wheel turn
+ * only counts when it starts after a pause (not as the tail of the scroll that
+ * reached the top), nothing fires during the settle window after a load or a
+ * history restore, and touches that begin on the dock, a link or a control are
+ * ignored.
+ */
+function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
+  const prev = useMemo(() => prevPageFor(kind, lang), [kind, lang]);
+  const [pull, setPull] = useState(0);
+  const startY = useRef(Number.NaN);
+  const drag = useRef(0);
+  const navigating = useRef(false);
+
+  useEffect(() => {
+    if (!prev) return;
+    let accumulated = 0;
+    let lastWheelAt = 0;
+    let idle: number | undefined;
+    let settleUntil = performance.now() + SETTLE_MS;
+    navigating.current = false;
+    const atTop = () => window.scrollY <= 0;
+    const go = () => {
+      if (navigating.current) return;
+      navigating.current = true;
+      try { sessionStorage.setItem(FLOW_ARRIVAL, 'end'); } catch { /* storage unavailable: the previous page simply opens at its top */ }
+      window.location.assign(prev.href);
+    };
+    const onWheel = (event: WheelEvent) => {
+      const now = performance.now();
+      if (now - lastWheelAt > 260) accumulated = 0; // a fresh turn, not the tail of the previous one
+      lastWheelAt = now;
+      if (!atTop() || event.deltaY >= 0 || now < settleUntil) { accumulated = 0; setPull(0); return; }
+      accumulated += -event.deltaY;
+      setPull(Math.min(1, accumulated / WHEEL_DISTANCE));
+      window.clearTimeout(idle);
+      idle = window.setTimeout(() => { accumulated = 0; setPull(0); }, 520);
+      if (accumulated >= WHEEL_DISTANCE) { accumulated = 0; setPull(0); go(); }
+    };
+    const onControl = (target: EventTarget | null) =>
+      (target as Element | null)?.closest?.('.site-header, a, button, input, textarea, select') != null;
+    const onTouchStart = (event: TouchEvent) => {
+      startY.current = atTop() && !onControl(event.target) ? event.touches[0].clientY : Number.NaN;
+      drag.current = 0;
+    };
+    const onTouchMove = (event: TouchEvent) => {
+      if (Number.isNaN(startY.current) || !atTop()) return;
+      drag.current = Math.max(0, event.touches[0].clientY - startY.current);
+      setPull(Math.min(1, drag.current / PULL_DISTANCE));
+    };
+    const onTouchEnd = () => {
+      const fire = drag.current >= PULL_DISTANCE && atTop();
+      startY.current = Number.NaN;
+      drag.current = 0;
+      setPull(0);
+      if (fire) go();
+    };
+    const onPageShow = () => {
+      accumulated = 0;
+      navigating.current = false;
+      settleUntil = performance.now() + SETTLE_MS;
+      setPull(0);
+    };
+    window.addEventListener('wheel', onWheel, { passive: true });
+    window.addEventListener('touchstart', onTouchStart, { passive: true });
+    window.addEventListener('touchmove', onTouchMove, { passive: true });
+    window.addEventListener('touchend', onTouchEnd, { passive: true });
+    window.addEventListener('pageshow', onPageShow);
+    return () => {
+      window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('touchstart', onTouchStart);
+      window.removeEventListener('touchmove', onTouchMove);
+      window.removeEventListener('touchend', onTouchEnd);
+      window.removeEventListener('pageshow', onPageShow);
+      window.clearTimeout(idle);
+    };
+  }, [prev]);
+
+  if (!prev) return null;
+  return <><div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
+    <i className="back-hint-line" />
+    <span className="back-hint-pill"><ArrowLeft size={14} />{prev.label}</span>
+  </div></>;
+}
+
+function App() {
+  const route = useMemo(readRoute, []);
+  const { lang, kind } = route;
+  const locale = site.pages[lang];
+  const homeCopy = locale.home;
+  const meta = kind === 'service'
+    ? (() => { const service = site.services.find(item => item.slug === route.slug); return service ? { title: `${service.title[lang]} — ${lang === 'en' ? 'Sobuj Miah' : 'সবুজ মিয়া'}`, description: service.summary[lang], keywords: service.keywords } : { title: '404 | Sobuj Miah', description: 'Page not found.' }; })()
+    : kind === 'project'
+      ? (() => { const project = site.projects.find(item => item.slug === route.slug); return project ? { title: project.metaTitle[lang], description: project.metaDescription[lang], keywords: project.keywords } : { title: '404 | Sobuj Miah', description: 'Page not found.' }; })()
+      : { title: locale[kind].title, description: locale[kind].description, keywords: locale[kind].keywords };
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.documentElement.dataset.locale = lang;
+    document.title = meta.title;
+    setMeta('meta[name="description"]', 'content', meta.description);
+    setMeta('meta[name="keywords"]', 'content', meta.keywords?.join(', ') ?? site.site.keywords[lang].join(', '));
+    setMeta('meta[property="og:title"]', 'content', meta.title);
+    setMeta('meta[property="og:description"]', 'content', meta.description);
+    setMeta('meta[property="og:url"]', 'content', `${site.site.url}${route.path}`);
+    setMeta('meta[name="twitter:title"]', 'content', meta.title);
+    setMeta('meta[name="twitter:description"]', 'content', meta.description);
+    setMeta('link[rel="canonical"]', 'href', `${site.site.url}${route.path}`);
+  }, [lang, meta, route.path]);
+
+  useLayoutEffect(() => {
+    // Coming back by scroll: land where the reader left this page — at its end —
+    // before the first paint, so nothing flashes at the top.
+    let arrival: string | null = null;
+    try { arrival = sessionStorage.getItem(FLOW_ARRIVAL); sessionStorage.removeItem(FLOW_ARRIVAL); } catch { arrival = null; }
+    if (arrival !== 'end') return;
+    arrivedFromNext = true;
+    const atEnd = () => {
+      const limit = document.documentElement.scrollHeight - window.innerHeight;
+      return limit <= 0 || window.scrollY >= limit - 4;
+    };
+    const toEnd = () => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' as ScrollBehavior });
+    // Late layout (fonts, images) can grow the page: re-pin, but only while the
+    // reader is still at the end — never pull back someone who has moved on.
+    const rePin = () => { if (atEnd()) toEnd(); };
+    toEnd();
+    const timer = window.setTimeout(rePin, 300);
+    window.addEventListener('load', rePin);
+    return () => { window.clearTimeout(timer); window.removeEventListener('load', rePin); };
+  }, []);
+
+  useLayoutEffect(() => {
+    const root = document.documentElement;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const nodes = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
+    if (reduce || !('IntersectionObserver' in window)) {
+      nodes.forEach(node => node.classList.add('is-visible'));
+      return;
+    }
+    root.classList.add('reveal-ready');
+    const observer = new IntersectionObserver(entries => {
+      const entering = entries.filter(entry => entry.isIntersecting);
+      entering.forEach((entry, order) => {
+        (entry.target as HTMLElement).style.transitionDelay = `${Math.min(order * 70, 280)}ms`;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+    nodes.forEach(node => observer.observe(node));
+    return () => { observer.disconnect(); root.classList.remove('reveal-ready'); };
+  }, []);
+
+  useEffect(() => {
+    // Card glow follows the cursor; the CSS falls back to the centre without this.
+    const track = (event: PointerEvent) => {
+      const card = (event.target as Element | null)?.closest?.('.service-card, .project-card') as HTMLElement | null;
+      if (!card) return;
+      const box = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${((event.clientX - box.left) / box.width) * 100}%`);
+      card.style.setProperty('--my', `${((event.clientY - box.top) / box.height) * 100}%`);
+    };
+    window.addEventListener('pointermove', track, { passive: true });
+    return () => window.removeEventListener('pointermove', track);
+  }, []);
+
+  useEffect(() => {
+    const bar = document.querySelector<HTMLElement>('.scroll-progress');    if (!bar) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const limit = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = limit > 0 ? Math.min(1, Math.max(0, window.scrollY / limit)) : 0;
+      bar.style.setProperty('--progress', progress.toFixed(4)); document.querySelector<HTMLElement>('.site-header')?.style.setProperty('--progress', progress.toFixed(4));
+    };
+    const onScroll = () => { if (!frame) frame = window.requestAnimationFrame(update); };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
+
+  let content;
+  if (kind === 'home') content = <HomePage lang={lang} copy={homeCopy} />;
+  else if (kind === 'about') content = <div className="page-shell"><AboutPage lang={lang} copy={locale.about} /></div>;
+  else if (kind === 'services') content = <div className="page-shell"><ServicesPage lang={lang} copy={locale.services} /></div>;
+  else if (kind === 'service') content = <div className="page-shell"><ServiceDetail lang={lang} copy={locale.services} slug={route.slug ?? ''} /></div>;
+  else if (kind === 'experience') content = <div className="page-shell"><ExperiencePage lang={lang} copy={locale.experience} /></div>;
+  else if (kind === 'projects') content = <div className="page-shell"><ProjectsPage lang={lang} copy={locale.projects} /></div>;
+  else if (kind === 'project') content = <div className="page-shell"><ProjectDetail lang={lang} copy={locale.projects} slug={route.slug ?? ''} /></div>;
+  else if (kind === 'research') content = <div className="page-shell"><ResearchPage lang={lang} copy={locale.research} /></div>;
+  else if (kind === 'evidence') content = <div className="page-shell"><EvidencePage lang={lang} copy={locale.evidence} /></div>;
+  else if (kind === 'contact') content = <div className="page-shell"><ContactPage lang={lang} copy={locale.contact} /></div>;
+  else content = <div className="page-shell"><NotFound lang={lang} /></div>;
+
+  return <><a className="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'মূল কনটেন্টে যান'}</a><span className="scroll-progress" aria-hidden="true" /><Header lang={lang} path={route.path} /><main id="main">{content}</main><PageScrollFlow lang={lang} kind={kind} />{kind !== 'home' && <><ScrollBack lang={lang} kind={kind} /><Footer lang={lang} /></>}</>;
+}
+
 export default App;
