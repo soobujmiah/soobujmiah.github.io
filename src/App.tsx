@@ -222,15 +222,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     ['দাবির আগে প্রমাণ','যাচাইকৃত বিষয়কে পরীক্ষাধীন, পরিকল্পিত ও অজানা বিষয় থেকে আলাদা রাখা।'],
     ['গোপনীয়তা ও নির্ভরযোগ্যতা','স্পষ্ট অনুমতি, বোধগম্য আচরণ ও রক্ষণাবেক্ষণযোগ্য সিস্টেমকে অগ্রাধিকার।'],
   ];
-  const layers = lang === 'en' ? [
-    ['01','Foundations','Identity · principles · engineering methods'],
-    ['02','Implementation','Software · devices · platforms · AI'],
-    ['03','Public work','Projects · services · research · evidence'],
-  ] : [
-    ['০১','ভিত্তি','পরিচিতি · নীতি · প্রকৌশল পদ্ধতি'],
-    ['০২','বাস্তবায়ন','সফটওয়্যার · ডিভাইস · প্ল্যাটফর্ম · এআই'],
-    ['০৩','প্রকাশ্য কাজ','প্রকল্প · সেবা · গবেষণা · প্রমাণ'],
-  ];
   return <div className="overview-home">
     <header className="overview-topline">
       <a className="overview-mark" href={routePath('home',lang)}>SM<span>·</span></a>
@@ -267,11 +258,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I think about the work.':'কাজকে যেভাবে দেখি।'}</h2></div>
       <div className="overview-principle-grid">{principles.map(([t,b],i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3><p>{b}</p></article>)}</div>
       <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
-    </section>
-    <section className="overview-section overview-ecosystem" aria-labelledby="ecosystem-title">
-      <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'THE WIDER PICTURE':'সামগ্রিক চিত্র'}</p><h2 id="ecosystem-title">{lang==='en'?'A connected engineering ecosystem.':'একটি সংযুক্ত প্রকৌশল ইকোসিস্টেম।'}</h2><p>{lang==='en'?'The work connects foundations, implementation, and the evidence shared with others.':'এই কাজের মধ্যে ভিত্তি, বাস্তবায়ন এবং অন্যদের সঙ্গে ভাগ করা প্রমাণের সংযোগ রয়েছে।'}</p></div>
-      <div className="overview-layer-map">{layers.map(([n,t,b],i)=><article className="overview-layer" key={n}><span>{n}</span><div><h3>{t}</h3><p>{b}</p></div>{i<2&&<ArrowRight className="overview-layer-arrow" size={18}/>}</article>)}</div>
-      <a className="overview-systems-link" href={routePath('systems',lang)}><span>{lang==='en'?'Explore the interactive CORE map':'ইন্টারঅ্যাকটিভ CORE মানচিত্র দেখুন'}</span><ArrowUpRight size={17}/></a>
     </section>
     <section className="overview-section overview-method" aria-labelledby="method-title">
       <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'WORKING METHOD':'কাজের পদ্ধতি'}</p><h2 id="method-title">{lang==='en'?'Clear scope. Visible progress. Responsible handover.':'স্পষ্ট কাজের পরিধি। দৃশ্যমান অগ্রগতি। দায়িত্বশীল হ্যান্ডওভার।'}</h2></div>
