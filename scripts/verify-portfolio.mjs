@@ -156,3 +156,5 @@ const failures = checks.filter(item => !item.pass);
 for (const check of checks) console.log(`${check.pass ? 'PASS' : 'FAIL'} ${check.name}${check.details ? ` — ${check.details}` : ''}`);
 console.log(`\nPortfolio checks: ${checks.length - failures.length}/${checks.length} passed`);
 if (failures.length) process.exitCode = 1;
+
+assert('Final navigation dock has a nonzero horizontal nav viewport and fixed language/contact controls', read('src/core.css').includes('width:calc(100vw - 16px) !important') && read('src/core.css').includes('width:auto !important') && read('src/core.css').includes('flex:1 1 0% !important') && read('src/core.css').includes('overflow-x:auto') && read('src/App.tsx').includes('className="language-switch"') && read('src/App.tsx').includes('className="nav-contact"'));
