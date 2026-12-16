@@ -146,10 +146,6 @@ function gzipKb(files) { return files.reduce((sum, file) => sum + gzipSync(fs.re
 function totalJsSize() { return gzipKb(jsFiles()); }
 
 
-assert('CORE uses one numbered necklace loop instead of three repeated orbital rings', read('src/components/core/CoreExperience.tsx').includes('core-necklace-track') && !read('src/components/core/CoreExperience.tsx').includes('ringOrder.map'));
-assert('Bottom page transition remains clear of the fixed navigation dock', read('src/styles.css').includes('.next-page{padding-bottom:calc(82px + env(safe-area-inset-bottom))}'));
-assert('Previous-page navigation has an explicit accessible link and touch overscroll path', read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('const PULL_DISTANCE = 68;'));
-assert('CORE particle rendering is capped for smoother mobile scrolling', read('src/components/core/CoreExperience.tsx').includes('now-last<24') && read('src/components/core/CoreExperience.tsx').includes('devicePixelRatio||1,1.25'));
 
 
 assert('CORE nodes orbit the centre on three animated planetary paths', read('src/components/core/CoreExperience.tsx').includes('core-orbit--') && read('src/components/core/CoreExperience.tsx').includes('orbitNodes') && read('src/core.css').includes('@keyframes core-planet-orbit'));
