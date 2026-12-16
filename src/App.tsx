@@ -19,6 +19,10 @@ interface PageText {
   eyebrow: string;
   headline: string;
   lede?: string;
+  deck?: string;
+  primary?: string;
+  secondary?: string;
+  summary?: string;
   [key: string]: unknown;
 }
 
