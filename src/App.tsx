@@ -203,24 +203,24 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
 
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
   const domains = lang === 'en' ? [
-    ['01','Software engineering','Websites, applications, custom software, and useful digital products.'],
-    ['02','Systems engineering','Android, Linux, ARM64 tooling, automation, and dependable integrations.'],
-    ['03','AI and research','Local inference, on-device experiments, and evidence-led technical research.'],
-    ['04','Digital operations','Practical technology and clearer workflows for everyday operations.'],
+    ['01','Software engineering','Websites, apps, and digital products.'],
+    ['02','Systems engineering','Android, Linux, tooling, and automation.'],
+    ['03','AI and research','Local AI and applied research.'],
+    ['04','Digital operations','Useful tools for everyday work.'],
   ] : [
-    ['০১','সফটওয়্যার নির্মাণ','ওয়েবসাইট, অ্যাপ্লিকেশন, কাস্টম সফটওয়্যার ও ব্যবহারিক ডিজিটাল পণ্য।'],
-    ['০২','সিস্টেম প্রকৌশল','অ্যান্ড্রয়েড, লিনাক্স, এআরএম৬৪ টুলিং, অটোমেশন ও নির্ভরযোগ্য সংযোগ।'],
-    ['০৩','এআই ও গবেষণা','লোকাল ইনফারেন্স, ডিভাইসভিত্তিক পরীক্ষা ও প্রমাণনির্ভর প্রযুক্তি গবেষণা।'],
-    ['০৪','ডিজিটাল পরিচালনা','দৈনন্দিন কাজের জন্য ব্যবহারিক প্রযুক্তি ও সুসংগঠিত কর্মপ্রবাহ।'],
+    ['০১','সফটওয়্যার নির্মাণ','ওয়েব, অ্যাপ ও ডিজিটাল পণ্য।'],
+    ['০২','সিস্টেম প্রকৌশল','অ্যান্ড্রয়েড, লিনাক্স ও অটোমেশন।'],
+    ['০৩','এআই ও গবেষণা','লোকাল এআই ও প্রযুক্তি গবেষণা।'],
+    ['০৪','ডিজিটাল পরিচালনা','দৈনন্দিন কাজের ব্যবহারিক কর্মপ্রবাহ।'],
   ];
   const principles = lang === 'en' ? [
-    ['Grounded in real needs','Start with the problem, constraints, and the people who will use the result.'],
-    ['Evidence before claims','Separate what is verified from what is experimental, planned, or unknown.'],
-    ['Privacy and reliability','Prefer clear permissions, understandable behaviour, and maintainable systems.'],
+    ['Grounded in real needs','Solve the actual problem.'],
+    ['Evidence before claims','Verify before making claims.'],
+    ['Privacy and reliability','Protect privacy; build to last.'],
   ] : [
-    ['বাস্তব প্রয়োজনকে ভিত্তি','সমস্যা, সীমাবদ্ধতা এবং যাঁরা ব্যবহার করবেন—তাঁদের প্রয়োজন দিয়ে শুরু।'],
-    ['দাবির আগে প্রমাণ','যাচাইকৃত বিষয়কে পরীক্ষাধীন, পরিকল্পিত ও অজানা বিষয় থেকে আলাদা রাখা।'],
-    ['গোপনীয়তা ও নির্ভরযোগ্যতা','স্পষ্ট অনুমতি, বোধগম্য আচরণ ও রক্ষণাবেক্ষণযোগ্য সিস্টেমকে অগ্রাধিকার।'],
+    ['বাস্তব প্রয়োজনকে ভিত্তি','বাস্তব সমস্যা দিয়ে শুরু।'],
+    ['দাবির আগে প্রমাণ','দাবির আগে যাচাই।'],
+    ['গোপনীয়তা ও নির্ভরযোগ্যতা','গোপনীয়তা ও স্থায়িত্ব।'],
   ];
   return <div className="overview-home">
     <header className="overview-topline">
@@ -241,7 +241,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       <aside className="overview-identity">
         <span className="overview-identity-index">SM / ENGINEERING</span>
         <strong>{lang==='en'?'Independent engineer':'স্বাধীন প্রকৌশলী'}</strong>
-        <p>{lang==='en'?'Software and AI systems · Web development · Practical technology':'সফটওয়্যার ও এআই সিস্টেম · ওয়েব ডেভেলপমেন্ট · ব্যবহারিক প্রযুক্তি'}</p>
+        <p>{lang==='en'?'Software, AI, and web systems':'সফটওয়্যার, এআই ও ওয়েব সিস্টেম'}</p>
         <span className="overview-location">{site.site.location[lang]}</span>
       </aside>
     </section>
