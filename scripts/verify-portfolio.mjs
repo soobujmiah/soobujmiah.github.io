@@ -13,7 +13,7 @@ const routes = [];
 for (const lang of ['en', 'bn']) {
   const base = lang === 'en' ? '' : '/bn';
   routes.push(`${base}/`);
-  for (const page of ['about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact']) routes.push(`${base}/${page}/`);
+  for (const page of ['about', 'systems', 'services', 'experience', 'projects', 'research', 'evidence', 'contact']) routes.push(`${base}/${page}/`);
   for (const item of data.services) routes.push(`${base}/services/${item.slug}/`);
   for (const item of data.projects) routes.push(`${base}/projects/${item.slug}/`);
 }
@@ -30,7 +30,7 @@ assert('CORE touch interaction preserves native vertical scrolling', read('src/c
 assert('CORE motion has a reduced-motion fallback and visible keyboard focus', read('src/core.css').includes('@media(prefers-reduced-motion:reduce)') && read('src/core.css').includes('.core-node:focus-visible') && read('src/components/core/CoreExperience.tsx').includes('aria-live="polite"'));
 assert('The primary navigation retains all public page destinations without a theme switch', ['about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'].every(key => read('src/App.tsx').includes("key: '" + key + "'")) && !read('src/App.tsx').includes('className="theme-toggle"'));
 assert('Pull requests run the existing CI workflow without uploading or deploying Pages', read('.github/workflows/deploy.yml').includes('pull_request:') && read('.github/workflows/deploy.yml').includes("if: github.event_name != 'pull_request'") && read('.github/workflows/deploy.yml').includes('branches: [main]'));
-assert('Bilingual content covers all profile pages', ['en', 'bn'].every(lang => ['home', 'about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'].every(page => data.pages[lang][page]?.title && data.pages[lang][page]?.description)));
+assert('Bilingual content covers all profile pages', ['en', 'bn'].every(lang => ['home', 'about', 'systems', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'].every(page => data.pages[lang][page]?.title && data.pages[lang][page]?.description)));
 assert('Requested public projects are represented and removed projects stay absent', expectedProjects.every(slug => data.projects.some(project => project.slug === slug)) && !data.projects.some(project => ['datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)) && !/ternuxx/i.test(read('src/data/site-content.json') + read('src/App.tsx') + read('src/styles.css')));
 assert('Retired project routes redirect to the living page', read('scripts/create-routes.mjs').includes("['/projects/ternuxx/', '/projects/']") && read('scripts/create-routes.mjs').includes('http-equiv="refresh"'));
 assert('Full source-file work history and time zone are represented', data.experience.length === 7 && data.experience.every(item => item.period) && data.site.timezone.en.startsWith('GMT+6'));
@@ -90,7 +90,7 @@ assert('Services are grouped and carry search keywords', data.serviceGroups.leng
 assert('Bilingual FAQ covers the services page', ['en', 'bn'].every(lang => data.pages[lang].services.faq?.length === 6 && data.pages[lang].services.faq.every(item => item.question && item.answer)));
 assert('Contact page includes a message brief and response expectation', ['en', 'bn'].every(lang => data.pages[lang].contact.brief?.length === 3 && data.pages[lang].contact.responseValue));
 assert('Evidence page includes verification steps', ['en', 'bn'].every(lang => data.pages[lang].evidence.how?.length >= 3));
-assert('Home features the requested projects and services', data.pages.en.home.featuredProjects?.join(',') === 'ternux,lai,adt' && data.pages.bn.home.featuredProjects?.join(',') === 'ternux,lai,adt' && data.pages.en.home.featuredServices?.length === 3 && data.pages.bn.home.featuredServices?.length === 3);
+assert('Homepage uses concise bilingual overview copy and routes visitors to Systems and Contact', ['en', 'bn'].every(lang => data.pages[lang].home.headline && data.pages[lang].home.deck && data.pages[lang].home.primary && data.pages[lang].home.secondary) && !data.pages.en.home.featuredProjects && !data.pages.bn.home.featuredProjects);
 assert('Every profile page has a keyword set', ['en', 'bn'].every(lang => Object.values(data.pages[lang]).every(page => page.keywords?.length >= 5)));
 assert('Social preview, manifest, and icon assets exist', ['public/og.png', 'public/icon.svg', 'public/icon-192.png', 'public/icon-512.png', 'public/apple-touch-icon.png', 'public/site.webmanifest'].every(file => fs.existsSync(path.join(root, file))));
 assert('HTML head includes social image alt text and manifest', read('index.html').includes('og:image:alt') && read('index.html').includes('twitter:image:alt') && read('index.html').includes('site.webmanifest') && read('index.html').includes('apple-touch-icon'));
