@@ -606,3 +606,91 @@ a{color:inherit}button{font:inherit}
  .core-experience--chapters .core-orbit{animation:none!important}
  .core-experience--chapters .core-node{transition:none!important}
 }
+
+
+/* Editorial homepage and dedicated Systems page */
+.overview-home{width:min(1120px,calc(100% - 48px));margin:0 auto;padding:24px 0 54px;color:var(--ink,#effff4)}
+.overview-topline{display:flex;align-items:center;gap:18px;min-height:44px;padding:0 0 16px;border-bottom:1px solid rgba(183,255,209,.13);color:var(--muted,#91a99a);font:500 9px/1.5 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.overview-mark{display:inline-flex;align-items:center;gap:3px;color:var(--ink,#effff4);font:700 17px/1 Sora,sans-serif;text-decoration:none;letter-spacing:-.08em}
+.overview-mark span{color:var(--emerald,#00e676)}
+.overview-topline>span:nth-child(2){flex:1;min-width:0}
+.overview-availability{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.overview-availability i{width:6px;height:6px;border-radius:50%;background:var(--emerald,#00e676);box-shadow:0 0 12px rgba(0,230,118,.5)}
+.overview-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.65fr);gap:clamp(28px,7vw,92px);align-items:center;padding:clamp(54px,10vw,118px) 0 clamp(58px,9vw,104px)}
+.overview-hero-copy{max-width:760px}
+.overview-kicker{margin:0 0 18px;color:var(--emerald,#00e676);font:600 9px/1.6 "JetBrains Mono","Hind Siliguri",monospace;letter-spacing:.14em;text-transform:uppercase}
+.overview-hero h1{max-width:790px;margin:0;color:var(--ink,#effff4);font:600 clamp(38px,7.2vw,78px)/1.04 Sora,"Anek Bangla",sans-serif;letter-spacing:-.065em;text-wrap:balance}
+.overview-deck{max-width:650px;margin:24px 0 0;color:var(--soft-light,#b7ffd1);font-size:clamp(14px,1.55vw,17px);line-height:1.85}
+.overview-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+.overview-primary,.overview-secondary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 17px;border-radius:999px;font-size:11px;font-weight:650;text-decoration:none;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.overview-primary{border:1px solid var(--emerald,#00e676);background:var(--emerald,#00e676);color:#001b0b}
+.overview-secondary{border:1px solid rgba(183,255,209,.25);color:var(--ink,#effff4);background:rgba(183,255,209,.035)}
+.overview-primary:hover,.overview-secondary:hover{transform:translateY(-2px)}
+.overview-secondary:hover{border-color:rgba(183,255,209,.65)}
+.overview-identity{display:grid;gap:14px;align-content:center;padding:24px 0 24px 24px;border-left:1px solid rgba(183,255,209,.16)}
+.overview-identity-index{color:var(--emerald,#00e676);font:500 9px/1.5 "JetBrains Mono",monospace;letter-spacing:.13em}
+.overview-identity strong{color:var(--ink,#effff4);font:600 17px/1.4 Sora,"Anek Bangla",sans-serif}
+.overview-identity p,.overview-location{margin:0;color:var(--muted,#91a99a);font-size:11px;line-height:1.8}
+.overview-location{padding-top:10px;border-top:1px solid rgba(183,255,209,.12)}
+.overview-section{padding:clamp(42px,7vw,76px) 0;border-top:1px solid rgba(183,255,209,.12)}
+.overview-section-heading{max-width:700px;margin-bottom:30px}
+.overview-section-heading .overview-kicker{margin-bottom:12px}
+.overview-section-heading h2,.overview-contact h2{margin:0;color:var(--ink,#effff4);font:600 clamp(24px,4vw,39px)/1.2 Sora,"Anek Bangla",sans-serif;letter-spacing:-.045em;text-wrap:balance}
+.overview-section-heading>p:last-child,.overview-contact>p:not(.overview-kicker){max-width:620px;margin:14px 0 0;color:var(--muted,#91a99a);font-size:12px;line-height:1.85}
+.overview-domain-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.overview-domain-card{min-height:176px;padding:19px 16px;border:1px solid rgba(183,255,209,.13);border-radius:15px;background:linear-gradient(145deg,rgba(8,27,15,.82),rgba(2,8,4,.8))}
+.overview-domain-card>span,.overview-principle>span,.overview-layer>span,.overview-method-card>span{color:var(--emerald,#00e676);font:500 9px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em}
+.overview-domain-card h3,.overview-principle h3,.overview-layer h3,.overview-method-card h3{margin:18px 0 8px;color:var(--ink,#effff4);font:600 14px/1.4 Sora,"Anek Bangla",sans-serif}
+.overview-domain-card p,.overview-principle p,.overview-layer p,.overview-method-card p{margin:0;color:var(--muted,#91a99a);font-size:10px;line-height:1.8}
+.overview-text-link{display:inline-flex;align-items:center;gap:9px;margin-top:20px;color:var(--soft-light,#b7ffd1);font-size:11px;text-decoration:none}
+.overview-text-link:hover,.overview-systems-link:hover{color:var(--emerald,#00e676)}
+.overview-principle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.overview-principle{padding:4px 16px 4px 0}
+.overview-principle h3{margin-top:14px}
+.overview-layer-map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.overview-layer{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;min-height:116px;padding:19px 16px;border:1px solid rgba(183,255,209,.14);border-radius:14px;background:rgba(183,255,209,.025)}
+.overview-layer h3{margin:0 0 8px}
+.overview-layer-arrow{position:absolute;right:-15px;top:45%;z-index:2;color:var(--emerald,#00e676)}
+.overview-systems-link{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;padding:15px 17px;border:1px solid rgba(0,230,118,.3);border-radius:13px;color:var(--soft-light,#b7ffd1);font-size:11px;text-decoration:none;background:rgba(0,230,118,.035);transition:border-color .2s ease,color .2s ease}
+.overview-method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.overview-method-card{padding:0 16px 0 0}
+.overview-method-card h3{margin-top:13px}
+.overview-contact{margin-top:28px;padding:clamp(26px,5vw,48px);border:1px solid rgba(0,230,118,.23);border-radius:20px;background:radial-gradient(ellipse at 90% 10%,rgba(0,230,118,.09),transparent 48%),linear-gradient(145deg,rgba(8,27,15,.9),rgba(2,8,4,.9))}
+.overview-contact .overview-kicker{margin-bottom:12px}
+.overview-contact h2{max-width:680px}
+.overview-footer{display:flex;justify-content:space-between;gap:18px;padding:28px 0 4px;color:var(--muted,#91a99a);font:500 9px/1.5 "JetBrains Mono",monospace}
+.overview-footer a{display:inline-flex;align-items:center;gap:7px;color:var(--soft-light,#b7ffd1);text-decoration:none}
+.systems-page{padding-bottom:54px}
+.systems-summary{max-width:720px;margin:0 auto 20px;color:var(--muted,#91a99a);font-size:12px;line-height:1.8}
+@media(max-width:760px){
+ .overview-home{width:min(100% - 32px,620px);padding-top:16px}
+ .overview-topline{gap:10px;font-size:8px;letter-spacing:.06em}
+ .overview-hero{grid-template-columns:1fr;gap:28px;padding:58px 0 54px}
+ .overview-hero h1{font-size:clamp(38px,10vw,60px)}
+ .overview-identity{grid-template-columns:1fr 1fr;gap:8px 16px;padding:16px 0 0;border-left:0;border-top:1px solid rgba(183,255,209,.16)}
+ .overview-identity-index{grid-column:1/-1}
+ .overview-identity p{grid-column:1/-1}
+ .overview-location{grid-column:1/-1}
+ .overview-domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .overview-domain-card{min-height:150px;padding:15px 13px}
+ .overview-principle-grid,.overview-method-grid{grid-template-columns:1fr;gap:22px}
+ .overview-principle,.overview-method-card{padding:0}
+ .overview-layer-map{grid-template-columns:1fr;gap:8px}
+ .overview-layer{min-height:0;padding:15px}
+ .overview-layer-arrow{display:none}
+ .overview-section{padding:42px 0}
+}
+@media(max-width:420px){
+ .overview-home{width:calc(100% - 28px)}
+ .overview-topline>span:nth-child(2){font-size:7px;letter-spacing:.02em}
+ .overview-availability{font-size:7px;gap:5px}
+ .overview-hero h1{font-size:38px}
+ .overview-actions{align-items:stretch}
+ .overview-primary,.overview-secondary{flex:1 1 auto;padding-inline:12px;font-size:10px}
+ .overview-domain-card h3{font-size:12px}
+ .overview-domain-card p{font-size:9px}
+ .overview-footer{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ .overview-primary,.overview-secondary,.overview-systems-link{transition:none}
+}
