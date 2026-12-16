@@ -330,3 +330,66 @@ a{color:inherit}button{font:inherit}
 .catalog-service .catalog-arrow{width:13px}
 @media(max-width:760px){.home-catalog-heading{align-items:start;flex-direction:column;gap:10px}.home-catalog-heading>p{max-width:58ch}.home-catalog-grid{grid-template-columns:1fr}.catalog-project-list,.catalog-service-list{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.catalog-project-list,.catalog-service-list{grid-template-columns:1fr}.catalog-panel{padding:15px}.catalog-project,.catalog-service{padding:12px 10px}}
+
+
+/* Responsive CORE: use a spatial orbit on wide screens and a readable node matrix on phones. */
+.core-orbit--1{--orbit-size:42%}
+.core-orbit--2{--orbit-size:69%}
+.core-orbit--3{--orbit-size:96%}
+.core-orbit--2 .core-node-position{--node-angle:calc(var(--node-angle) + 45deg)}
+.core-orbit--3 .core-node-position{--node-angle:calc(var(--node-angle) + 22.5deg)}
+.core-node-position{width:0;height:0}
+.core-node{width:clamp(66px,9vw,86px);min-width:0;max-width:86px;min-height:48px;padding:5px 4px;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .core-experience{width:100%;margin-inline:auto}
+  .core-stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;width:100%;min-height:0;height:auto;aspect-ratio:auto;padding:12px 4px 4px;border-radius:18px;overflow:visible}
+  .core-depth-canvas{inset:0;opacity:.32}
+  .core-orbit{display:contents;animation:none!important}
+  .core-orbit:before{display:none}
+  .core-node-position{position:relative;inset:auto;width:auto;height:auto;transform:none!important;z-index:3}
+  .core-node{position:relative;left:auto;top:auto;transform:none!important;width:100%;max-width:none;min-width:0;min-height:58px;padding:7px 4px;border-radius:12px;gap:4px}
+  .core-node:hover,.core-node:focus-visible,.core-node.is-selected{transform:translateY(-2px)!important}
+  .core-node-label{max-width:100%;font-size:clamp(9px,2.2vw,11px);overflow-wrap:anywhere}
+  .core-center{position:relative;grid-column:1/-1;grid-row:1;left:auto;top:auto;transform:none;width:100%;min-width:0;min-height:0;aspect-ratio:auto;border-radius:16px;padding:15px 18px;margin-bottom:4px}
+  .core-center h3{font-size:17px}
+  .core-center p{max-width:46ch;font-size:11px}
+  .core-center a{font-size:10px}
+  .core-depth-caption{top:auto;bottom:-18px;font-size:7px;letter-spacing:.08em}
+  .core-controls{margin-top:24px}
+}
+@media(max-width:380px){
+  .core-stage{gap:7px;padding-inline:0}
+  .core-node{min-height:54px;padding:6px 2px}
+  .core-node-index{font-size:8px}
+  .core-node-label{font-size:8px}
+}
+
+/* Compact dock: keep language/contact fixed while the page links scroll inside the available width. */
+.site-header{box-sizing:border-box;width:max-content;max-width:calc(100vw - 20px);min-width:0;gap:5px;padding:5px 7px;overflow:hidden}
+.primary-nav{display:flex;flex:1 1 auto;min-width:0;max-width:calc(100vw - 112px);gap:2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.primary-nav::-webkit-scrollbar{display:none}
+.primary-nav a{flex:0 0 38px;width:38px;height:38px;min-height:38px}
+.site-header .dock-separator,.site-header .language-switch,.site-header .nav-contact{flex:0 0 auto}
+.site-header .dock-separator{height:24px}
+.site-header .language-switch{min-width:44px;width:auto;min-height:38px;padding-inline:7px}
+.site-header .language-label{display:inline}
+.site-header .nav-contact{width:38px;height:38px;min-height:38px}
+@media(max-width:620px){
+  .site-header{top:max(8px,env(safe-area-inset-top));max-width:calc(100vw - 16px);gap:3px;padding:4px 5px}
+  .primary-nav{max-width:calc(100vw - 112px);gap:0}
+  .primary-nav a{flex-basis:34px;width:34px;height:34px;min-height:34px}
+  .primary-nav a svg,.nav-contact svg{width:16px;height:16px}
+  .site-header .language-switch{min-width:40px;min-height:34px;padding-inline:5px}
+  .site-header .language-label{display:inline;font-size:10px}
+  .site-header .nav-contact{width:34px;height:34px;min-height:34px}
+}
+@media(max-width:360px){
+  .site-header{max-width:calc(100vw - 10px);gap:2px;padding-inline:4px}
+  .primary-nav{max-width:calc(100vw - 104px)}
+  .primary-nav a{flex-basis:31px;width:31px;height:32px;min-height:32px}
+  .site-header .language-switch{min-width:36px;padding-inline:3px}
+  .site-header .nav-contact{width:32px;height:32px;min-height:32px}
+}
+
+/* Page navigation is intentionally the persistent dock; no redundant next-page strip. */
+#main>.next-page{display:none!important}
