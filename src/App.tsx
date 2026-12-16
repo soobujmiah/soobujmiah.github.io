@@ -213,15 +213,9 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     ['০৩','এআই ও গবেষণা','লোকাল এআই ও প্রযুক্তি গবেষণা।'],
     ['০৪','ডিজিটাল পরিচালনা','দৈনন্দিন কাজের ব্যবহারিক কর্মপ্রবাহ।'],
   ];
-  const principles = lang === 'en' ? [
-    ['Grounded in real needs','Solve the actual problem.'],
-    ['Evidence before claims','Verify before making claims.'],
-    ['Privacy and reliability','Protect privacy; build to last.'],
-  ] : [
-    ['বাস্তব প্রয়োজনকে ভিত্তি','বাস্তব সমস্যা দিয়ে শুরু।'],
-    ['দাবির আগে প্রমাণ','দাবির আগে যাচাই।'],
-    ['গোপনীয়তা ও নির্ভরযোগ্যতা','গোপনীয়তা ও স্থায়িত্ব।'],
-  ];
+  const principles = lang === 'en'
+    ? ['Grounded in real needs','Evidence before claims','Privacy and reliability']
+    : ['বাস্তব প্রয়োজন','দাবির আগে প্রমাণ','গোপনীয়তা ও নির্ভরযোগ্যতা'];
   return <div className="overview-home">
     <header className="overview-topline">
       <a className="overview-mark" href={routePath('home',lang)}>SM<span>·</span></a>
@@ -241,7 +235,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       <aside className="overview-identity">
         <span className="overview-identity-index">SM / ENGINEERING</span>
         <strong>{lang==='en'?'Independent engineer':'স্বাধীন প্রকৌশলী'}</strong>
-        <p>{lang==='en'?'Software, AI, and web systems':'সফটওয়্যার, এআই ও ওয়েব সিস্টেম'}</p>
+        <p>{lang==='en'?'Software · AI · Web':'সফটওয়্যার · এআই · ওয়েব'}</p>
         <span className="overview-location">{site.site.location[lang]}</span>
       </aside>
     </section>
@@ -256,7 +250,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     </section>
     <section className="overview-section overview-principles" aria-labelledby="principles-title">
       <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I think about the work.':'কাজকে যেভাবে দেখি।'}</h2></div>
-      <div className="overview-principle-grid">{principles.map(([t,b],i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3><p>{b}</p></article>)}</div>
+      <div className="overview-principle-grid">{principles.map((t,i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3></article>)}</div>
       <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
     </section>
     <section className="overview-section overview-method" aria-labelledby="method-title">
