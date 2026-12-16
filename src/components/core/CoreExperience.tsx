@@ -91,7 +91,7 @@ export default function CoreExperience({ lang }: { lang: Lang }) {
         <h2 id="core-heading">{text.heading}</h2>
         <p>{text.intro}</p>
       </header>
-      <div className="core-stage" role="group" aria-label={lang === 'en' ? 'Interactive CORE planetary navigation' : 'ইন্টার‌্যাক্টিভ CORE গ্রহীয় নেভিগেশন'}>
+      <div className="core-stage" role="group" aria-label={lang === 'en' ? 'Interactive CORE navigation map with planetary orbits' : 'ইন্টার‌্যাক্টিভ CORE গ্রহীয় নেভিগেশন'}>
         <canvas ref={canvasRef} className="core-depth-canvas" aria-hidden="true" />
         <span className="core-depth-caption" aria-hidden="true">{lang === 'en' ? '12 SATELLITES / 3 ORBITAL PATHS' : '১২টি নোড / ৩টি কক্ষপথ'}</span>
         {[0,1,2].map(ring => {
