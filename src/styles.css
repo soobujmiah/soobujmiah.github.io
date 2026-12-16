@@ -1,6 +1,6 @@
 /* =========================================================
    Sobuj Miah — portfolio design system
-   Graphite base · lime action accent · cyan technical accent
+   Pure black base · emerald action accent · mint support accent
    ========================================================= */
 
 :root {
@@ -15,17 +15,17 @@
   --ink-soft: #cbd3dd;
   --muted: #98a2b3;
   --dim: #737d8c;
-  --lime: #cdff57;
-  --mint: #57e8ff;
-  --accent: #cdff57;
-  --accent-bg: #cdff57;
+  --lime: #00e676;
+  --mint: #b7ffd1;
+  --accent: #00e676;
+  --accent-bg: #00e676;
   --accent-ink: #0b1008;
   --accent-soft: rgba(205, 255, 87, .09);
   --mint-soft: rgba(87, 232, 255, .08);
   --icon-badge: rgba(255, 255, 255, .08); --icon-ink: var(--ink);
   --warm: #ffb38a;
   --dock-bg: rgba(11, 14, 20, .86);
-  --name-grad: linear-gradient(100deg, #cdff57 0%, #efffc1 48%, #57e8ff 100%);
+  --name-grad: linear-gradient(100deg, #00e676 0%, #b7ffd1 48%, #b7ffd1 100%);
   --card-grad: linear-gradient(165deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, .012));
   --shadow: 0 24px 70px rgba(0, 0, 0, .45);
   --shadow-soft: 0 14px 40px rgba(0, 0, 0, .28);
@@ -50,17 +50,17 @@ html[data-theme="light"] {
   --ink-soft: #2c3328;
   --muted: #56604f;
   --dim: #6f7867;
-  --lime: #4f7a00;
-  --mint: #007e8d;
-  --accent: #4f7a00;
-  --accent-bg: #cdff57;
+  --lime: #087a43;
+  --mint: #008f57;
+  --accent: #087a43;
+  --accent-bg: #00e676;
   --accent-ink: #0b1008;
   --accent-soft: rgba(79, 122, 0, .08);
   --mint-soft: rgba(0, 126, 141, .07);
   --icon-badge: rgba(10, 16, 6, .07); --icon-ink: #16210f;
   --warm: #a34d1f;
   --dock-bg: rgba(255, 255, 255, .9);
-  --name-grad: linear-gradient(100deg, #4f7a00 0%, #7fae1a 48%, #007e8d 100%);
+  --name-grad: linear-gradient(100deg, #087a43 0%, #00a85b 48%, #008f57 100%);
   --card-grad: linear-gradient(165deg, rgba(20, 30, 15, .025), rgba(20, 30, 15, .008));
   --shadow: 0 20px 60px rgba(20, 30, 15, .12);
   --shadow-soft: 0 12px 34px rgba(20, 30, 15, .08);
@@ -168,7 +168,7 @@ img, svg { display: block; max-width: 100%; }
 .button-quiet { border-color: var(--line-strong); background: var(--panel); color: var(--ink); }
 .button-quiet:hover { border-color: var(--accent); color: var(--accent); }
 html[data-theme="light"] .button-primary { color: #0b1008; }
-html[data-theme="light"] .button-primary:hover { background: #bdf23f; }
+html[data-theme="light"] .button-primary:hover { background: #00e676; }
 
 /* ---------- floating navigation ---------- */
 .site-header {
@@ -1142,7 +1142,7 @@ html[lang="bn"] .project-main p { line-height: 1.95; }
 
 /* Bottom navigation dock with a four-sided reading-progress perimeter. */
 .site-header{top:auto!important;bottom:max(12px,env(safe-area-inset-bottom))!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;isolation:isolate;--progress:0;overflow:visible}
-.site-header::before{content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;padding:1.5px;background:conic-gradient(from -90deg,#a5f7b8 calc(var(--progress)*1turn),rgba(165,247,184,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.site-header::before{content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;padding:1.5px;background:conic-gradient(from -90deg,#00e676 calc(var(--progress)*1turn),rgba(165,247,184,.12) 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .scroll-progress{display:none}
 @media(max-width:640px){.site-header{max-width:calc(100vw - 18px);min-height:50px;padding:5px 6px;gap:3px}.primary-nav{gap:1px}.primary-nav a,.nav-contact{width:32px;height:34px;min-height:34px}.language-switch{min-width:34px;min-height:34px;padding-inline:6px}.dock-separator{height:20px}}
 
