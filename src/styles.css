@@ -1248,7 +1248,7 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
   bottom: max(14px, env(safe-area-inset-bottom)) !important;
   transform: translateX(-50%) !important;
   display: grid !important;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-columns: repeat(11, minmax(0, 1fr));
   align-items: center;
   gap: clamp(2px, .4vw, 5px);
   width: min(600px, 86vw) !important;
