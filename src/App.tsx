@@ -202,17 +202,9 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
 }
 
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
-  const domains = lang === 'en' ? [
-    ['01','Software engineering','Websites, apps, and digital products.'],
-    ['02','Systems engineering','Android, Linux, tooling, and automation.'],
-    ['03','AI and research','Local AI and applied research.'],
-    ['04','Digital operations','Useful tools for everyday work.'],
-  ] : [
-    ['০১','সফটওয়্যার নির্মাণ','ওয়েব, অ্যাপ ও ডিজিটাল পণ্য।'],
-    ['০২','সিস্টেম প্রকৌশল','অ্যান্ড্রয়েড, লিনাক্স ও অটোমেশন।'],
-    ['০৩','এআই ও গবেষণা','লোকাল এআই ও প্রযুক্তি গবেষণা।'],
-    ['০৪','ডিজিটাল পরিচালনা','দৈনন্দিন কাজের ব্যবহারিক কর্মপ্রবাহ।'],
-  ];
+  const domains = lang === 'en'
+    ? [['01','Software engineering'],['02','Systems engineering'],['03','AI and research'],['04','Digital operations']]
+    : [['০১','সফটওয়্যার নির্মাণ'],['০২','সিস্টেম প্রকৌশল'],['০৩','এআই ও গবেষণা'],['০৪','ডিজিটাল পরিচালনা']];
   const principles = lang === 'en'
     ? ['Grounded in real needs','Evidence before claims','Privacy and reliability']
     : ['বাস্তব প্রয়োজন','দাবির আগে প্রমাণ','গোপনীয়তা ও নির্ভরযোগ্যতা'];
@@ -235,7 +227,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       <aside className="overview-identity">
         <span className="overview-identity-index">SM / ENGINEERING</span>
         <strong>{lang==='en'?'Independent engineer':'স্বাধীন প্রকৌশলী'}</strong>
-        <p>{lang==='en'?'Software · AI · Web':'সফটওয়্যার · এআই · ওয়েব'}</p>
         <span className="overview-location">{site.site.location[lang]}</span>
       </aside>
     </section>
@@ -245,7 +236,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
         <h2 id="domains-title">{lang==='en'?'Four connected areas. One practical approach.':'চারটি সম্পর্কিত ক্ষেত্র। একটি ব্যবহারিক দৃষ্টিভঙ্গি।'}</h2>
         <p>{lang==='en'?'Different disciplines, connected by the same goal: make technology useful, understandable, and dependable.':'ভিন্ন ভিন্ন কাজের ক্ষেত্র, কিন্তু লক্ষ্য এক—প্রযুক্তিকে কার্যকর, বোধগম্য ও নির্ভরযোগ্য করা।'}</p>
       </div>
-      <div className="overview-domain-grid">{domains.map(([n,t,b])=><article className="overview-domain-card" key={n}><span>{n}</span><h3>{t}</h3><p>{b}</p></article>)}</div>
+      <div className="overview-domain-grid">{domains.map(([n,t])=><article className="overview-domain-card" key={n}><span>{n}</span><h3>{t}</h3></article>)}</div>
       <a className="overview-text-link" href={routePath('services',lang)}>{lang==='en'?'Explore practical services':'ব্যবহারিক সেবাগুলো দেখুন'}<ArrowUpRight size={15}/></a>
     </section>
     <section className="overview-section overview-principles" aria-labelledby="principles-title">
