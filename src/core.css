@@ -293,7 +293,7 @@ a{color:inherit}button{font:inherit}
 .core-orbit--2{--orbit-size:65%;--orbit-alpha:.23;animation-direction:reverse}
 .core-orbit--3{--orbit-size:91%;--orbit-alpha:.17;border-style:dotted}
 @keyframes core-planet-orbit{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
-.core-node-position{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(var(--node-angle)) translateY(calc(var(--orbit-size) * -.5)) rotate(calc(-1 * var(--node-angle)));pointer-events:auto;z-index:5}
+.core-node-position{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(calc(var(--node-angle) + var(--node-offset, 0deg))) translateY(calc(var(--orbit-size) * -.5)) rotate(calc(-1 * (var(--node-angle) + var(--node-offset, 0deg))));pointer-events:auto;z-index:5}
 .core-node{position:relative;left:auto;top:auto;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;min-width:68px;min-height:50px;padding:6px 8px;border-radius:999px;background:rgba(2,10,5,.96);border:1px solid rgba(183,255,209,.25);box-shadow:0 8px 28px rgba(0,0,0,.55),0 0 18px rgba(0,230,118,.06);transition:border-color .25s,box-shadow .25s,background .25s}
 .core-node:hover,.core-node:focus-visible,.core-node.is-selected{border-color:var(--emerald);background:rgba(0,40,19,.98);box-shadow:0 0 0 3px rgba(0,230,118,.09),0 0 28px rgba(0,230,118,.22)}
 .core-node-index{color:var(--emerald);font:600 9px/1.2 "JetBrains Mono",monospace}
@@ -333,11 +333,9 @@ a{color:inherit}button{font:inherit}
 
 
 /* Responsive CORE: use a spatial orbit on wide screens and a readable node matrix on phones. */
-.core-orbit--1{--orbit-size:42%}
-.core-orbit--2{--orbit-size:69%}
-.core-orbit--3{--orbit-size:96%}
-.core-orbit--2 .core-node-position{--node-angle:calc(var(--node-angle) + 45deg)}
-.core-orbit--3 .core-node-position{--node-angle:calc(var(--node-angle) + 22.5deg)}
+.core-orbit--1{--orbit-size:42%;--node-offset:0deg}
+.core-orbit--2{--orbit-size:69%;--node-offset:45deg}
+.core-orbit--3{--orbit-size:96%;--node-offset:22.5deg}
 .core-node-position{width:0;height:0}
 .core-node{width:clamp(66px,9vw,86px);min-width:0;max-width:86px;min-height:48px;padding:5px 4px;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:760px){
