@@ -403,14 +403,15 @@ a{color:inherit}button{font:inherit}
 .site-header .nav-contact{width:40px;height:40px;min-height:40px}
 @media(max-width:620px){
  .site-header{width:calc(100vw - 16px) !important;max-width:calc(100vw - 16px) !important;min-height:48px;gap:3px;padding:4px 5px}
- .primary-nav a{flex-basis:36px;width:36px;height:36px;min-height:36px}
+ .primary-nav a{flex-basis:32px;width:32px;height:36px;min-height:36px;transform:none !important}
+ .primary-nav a:hover,.primary-nav a:focus-visible,.primary-nav a[aria-current="page"]{transform:none !important}
  .site-header .language-switch{min-width:36px;min-height:36px;padding-inline:4px}
  .site-header .language-label{display:inline;font-size:10px}
  .site-header .nav-contact{width:36px;height:36px;min-height:36px}
 }
 @media(max-width:360px){
  .site-header{width:calc(100vw - 12px) !important;max-width:calc(100vw - 12px) !important;gap:2px;padding-inline:4px}
- .primary-nav a{flex-basis:33px;width:33px;height:34px;min-height:34px}
+ .primary-nav a{flex-basis:32px;width:32px;height:34px;min-height:34px}
  .site-header .language-switch{min-width:32px;padding-inline:3px}
  .site-header .nav-contact{width:34px;height:34px;min-height:34px}
 }
