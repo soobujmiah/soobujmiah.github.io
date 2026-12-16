@@ -106,7 +106,7 @@ if (!sourceOnly) {
   const dist = path.join(root, 'dist');
   assert('Production output exists', fs.existsSync(path.join(dist, 'index.html')));
   if (fs.existsSync(dist)) {
-    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 8 + data.services.length + data.projects.length) && routes.length === 50, `${routes.length} direct-load routes`);
+    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 7 + data.services.length + data.projects.length) && routes.length === 48, `${routes.length} direct-load routes`);
     const routeHtml = routes.map(route => ({ route, file: path.join(dist, route.replace(/^\//, ''), 'index.html') }));
     assert('Every English and Bangla route has a static HTML entry', routeHtml.every(item => fs.existsSync(item.file)));
     const pages = routeHtml.filter(item => fs.existsSync(item.file)).map(({ route, file }) => ({ route, html: fs.readFileSync(file, 'utf8') }));
@@ -124,7 +124,7 @@ if (!sourceOnly) {
     assert('English and Bangla about routes have separate metadata and content', about.includes('About Sobuj Miah') && bnAbout.includes('সবুজ মিয়া') && about !== bnAbout);
     const experience = fs.readFileSync(path.join(dist, 'experience/index.html'), 'utf8');
     const bnExperience = fs.readFileSync(path.join(dist, 'bn/experience/index.html'), 'utf8');
-    assert('English and Bangla experience fallback includes all seven source dates', ['Apr 2026 — Present', 'Mar 2025 — Present', 'Sep 2022 — Feb 2023', '2015 — 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 8);
+    assert('English and Bangla experience fallback includes current and previous source dates', ['Apr 2026 — Present', 'Mar 2025 — Present', 'Sep 2022 — Feb 2023', '2015 — 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 8);
     const home = readDist('index.html');
     assert('Generated home defines Person, WebSite, ProfilePage, and BreadcrumbList', home.includes('"@type":"Person"') && home.includes('"@type":"WebSite"') && home.includes('"@type":"ProfilePage"') && home.includes('"@type":"BreadcrumbList"') && home.includes('"knowsAbout"') && home.includes('"hasOfferCatalog"'));
     const servicesPage = readDist('services/index.html');
