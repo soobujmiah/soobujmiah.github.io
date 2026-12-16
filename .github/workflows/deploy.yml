@@ -1,6 +1,8 @@
-name: Deploy portfolio to GitHub Pages
+name: Portfolio CI and GitHub Pages
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -9,12 +11,14 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: portfolio-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
   build:
+    name: Validate and build
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Check out source
         uses: actions/checkout@v7.0.1
@@ -23,20 +27,22 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - name: Install dependencies
+      - name: Install dependencies once
         run: npm ci
       - name: Audit dependencies
         run: npm audit --audit-level=low
-      - name: Verify portfolio
+      - name: Typecheck and source hygiene
         run: npm run check
-      - name: Build site
+      - name: Build, generate routes, and run full regression assertions
         run: npm run build
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: dist
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

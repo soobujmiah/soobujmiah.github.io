@@ -1,10 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import {
-  ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Check,
+  ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, Check,
   Code2, Cpu, Database, FlaskConical, FolderGit2, Globe2, Home, Mail, Monitor,
-  Moon, PenTool, Smartphone, Sun, UserRound, Clock3,
+  PenTool, Smartphone, UserRound, Clock3,
 } from 'lucide-react';
 import rawSite from './data/site-content.json';
+import CoreExperience from './components/core/CoreExperience';
 
 type Lang = 'en' | 'bn';
 type Localized = Record<Lang, string>;
@@ -127,118 +128,11 @@ function IconFor({ name, size = 18 }: { name: string; size?: number }) {
   return <Icon size={size} strokeWidth={1.6} aria-hidden="true" />;
 }
 
-/** Split a string into grapheme clusters so Bengali conjuncts and marks are typed whole. */
-function graphemes(value: string): string[] {
-  const Segmenter = (Intl as unknown as {
-    Segmenter?: new (locale: string, options: { granularity: string }) => { segment: (input: string) => Iterable<{ segment: string }> };
-  }).Segmenter;
-  if (!Segmenter) return Array.from(value);
-  return Array.from(new Segmenter('en', { granularity: 'grapheme' }).segment(value), part => part.segment);
-}
-
-/** Type → hold → delete → next role → repeat, for as long as the list runs. */
-function useTypewriter(roles: string[]) {
-  const list = useMemo(() => roles.filter(Boolean), [roles]);
-  const [index, setIndex] = useState(0);
-  const chars = useMemo(() => graphemes(list[index] ?? ''), [list, index]);
-  const [count, setCount] = useState(0);
-  const [deleting, setDeleting] = useState(false);
-  const [paused, setPaused] = useState(false);
-
-  useEffect(() => {
-    if (!list.length) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setCount(chars.length); setDeleting(false); setPaused(false); return; }
-    if (paused) return;
-    const total = chars.length;
-    let timer: number;
-    if (!deleting && count < total) {
-      timer = window.setTimeout(() => setCount(value => Math.min(total, value + 1)), count === 0 ? 420 : 42);
-    } else if (!deleting) {
-      timer = window.setTimeout(() => setDeleting(true), 3000);
-    } else if (count > 0) {
-      timer = window.setTimeout(() => setCount(value => Math.max(0, value - 1)), 18);
-    } else {
-      timer = window.setTimeout(() => {
-        setDeleting(false);
-        setIndex(value => (value + 1) % list.length);
-        setPaused(true);
-      }, 640);
-    }
-    return () => window.clearTimeout(timer);
-  }, [chars, count, deleting, list, paused]);
-
-  // A beat of stillness between roles, so the swap reads as a deliberate change.
-  useEffect(() => {
-    if (!paused) return;
-    const timer = window.setTimeout(() => { setPaused(false); }, 900);
-    return () => window.clearTimeout(timer);
-  }, [paused]);
-
-  return { typed: chars.slice(0, count).join(''), complete: count >= chars.length && !deleting, index };
-}
-
-/**
- * Keep the role line on one line whatever the viewport, system font scale or
- * script: the hidden ghost is laid out without wrapping, and whenever it is
- * wider than the hero column the whole line's font-size is scaled down to fit.
- */
-function useFitRoleLine(ref: { current: HTMLSpanElement | null }, text: string) {
-  useLayoutEffect(() => {
-    const line = ref.current;
-    const column = line?.parentElement;
-    if (!line || !column) return;
-    let timer = 0;
-    const fit = () => {
-      line.style.fontSize = '';
-      const base = parseFloat(getComputedStyle(line).fontSize) || 11.5;
-      const natural = line.scrollWidth;
-      const available = column.clientWidth;
-      if (natural > available && natural > 0) line.style.fontSize = `${Math.max(7, Math.floor((base * available * 10) / natural) / 10)}px`;
-    };
-    const later = () => { window.clearTimeout(timer); timer = window.setTimeout(fit, 80); };
-    fit();
-    document.fonts?.ready.then(fit, () => undefined);
-    window.addEventListener('resize', later);
-    return () => { window.removeEventListener('resize', later); window.clearTimeout(timer); };
-  }, [ref, text]);
-}
-
-/** Count a number up from zero once the element scrolls into view. */
-function useCountUp(target: number, active: boolean) {
-  const [value, setValue] = useState(0);
-  useEffect(() => {
-    if (!active) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setValue(target); return; }
-    let frame = 0;
-    const started = performance.now();
-    const duration = 900;
-    const step = (now: number) => {
-      const progress = Math.min(1, (now - started) / duration);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setValue(Math.round(target * eased));
-      if (progress < 1) frame = window.requestAnimationFrame(step);
-    };
-    frame = window.requestAnimationFrame(step);
-    return () => window.cancelAnimationFrame(frame);
-  }, [active, target]);
-  return value;
-}
-
 function Header({ lang, path }: { lang: Lang; path: string }) {
-  const [light, setLight] = useState(() => document.documentElement.dataset.theme === 'light');
   const base = path.replace(/^\/bn(?=\/|$)/, '') || '/';
-  const languagePath = lang === 'en' ? `/bn${base === '/' ? '/' : base}` : base;
+  const languagePath = lang === 'en' ? '/bn' + (base === '/' ? '/' : base) : base;
   const icons: Record<string, typeof Home> = { about: UserRound, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
   const homePath = routePath('home', lang);
-
-  const toggleTheme = () => {
-    const next = !light;
-    document.documentElement.dataset.theme = next ? 'light' : 'dark';
-    document.querySelectorAll('meta[name="theme-color"]').forEach(element => element.setAttribute('content', next ? '#f6f7f3' : '#06070a'));
-    try { localStorage.setItem('sm-theme', next ? 'light' : 'dark'); } catch { /* storage can be disabled */ }
-    setLight(next);
-  };
-
   return <header className="site-header">
     <nav id="primary-nav" className="primary-nav" aria-label={lang === 'en' ? 'Main navigation' : 'প্রধান নেভিগেশন'}>
       <a className="dock-home-link" href={homePath} aria-label={lang === 'en' ? 'Home' : 'হোম'} title={lang === 'en' ? 'Home' : 'হোম'} aria-current={path === homePath ? 'page' : undefined}>
@@ -253,7 +147,6 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
       })}
     </nav>
     <span className="dock-separator" aria-hidden="true" />
-    <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={light ? (lang === 'en' ? 'Switch to dark theme' : 'ডার্ক থিম চালু করুন') : (lang === 'en' ? 'Switch to light theme' : 'লাইট থিম চালু করুন')} title={light ? 'Dark theme' : 'Light theme'}>{light ? <Moon size={16} /> : <Sun size={16} />}</button>
     <a className="language-switch" href={languagePath} lang={lang === 'en' ? 'bn' : 'en'} aria-label={lang === 'en' ? 'View this page in Bangla' : 'এই পৃষ্ঠাটি ইংরেজিতে দেখুন'}><Globe2 size={15} aria-hidden="true" /><span className="language-label">{lang === 'en' ? 'বাংলা' : 'EN'}</span></a>
     <a className="nav-contact" href={routePath('contact', lang)} aria-label={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} title={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} aria-current={path === routePath('contact', lang) ? 'page' : undefined}><ArrowUpRight size={18} aria-hidden="true" /></a>
   </header>;
@@ -273,11 +166,6 @@ function Footer({ lang }: { lang: Lang }) {
 
 function PageHeading({ copy }: { copy: PageText }) {
   return <header className="page-heading" data-reveal><p className="eyebrow"><span />{copy.eyebrow}</p><h1>{copy.headline}</h1>{copy.lede && <p className="page-lede">{copy.lede}</p>}</header>;
-}
-
-function SectionHeading({ number, label, title, lede, id }: { number: string; label: string; title: string; lede?: string; id: string }) {
-  const [first, ...rest] = title.split(/(?<=\s)/);
-  return <header className="source-section-heading" data-reveal><p className="source-eyebrow"><span>{number}</span>{label}</p><h2 id={id}>{first}<em>{rest.join('')}</em></h2>{lede && <p>{lede}</p>}</header>;
 }
 
 function Stack({ items, label }: { items: string[]; label: string }) {
@@ -308,131 +196,27 @@ function ProjectCard({ project, lang, index }: { project: Project; lang: Lang; i
   </article>;
 }
 
-function Stat({ value, suffix = '', label }: { value: number; suffix?: string; label: string }) {
-  const ref = useRef<HTMLDivElement | null>(null);
-  const [active, setActive] = useState(false);
-  useEffect(() => {
-    const node = ref.current;
-    if (!node) return;
-    if (!('IntersectionObserver' in window)) { setActive(true); return; }
-    const observer = new IntersectionObserver(entries => {
-      if (entries.some(entry => entry.isIntersecting)) { setActive(true); observer.disconnect(); }
-    }, { threshold: 0.4 });
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
-  const shown = useCountUp(value, active);
-  return <div ref={ref}><strong data-value={value}>{shown}{suffix}</strong><span>{label}</span></div>;
-}
-
 function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['home'] }) {
-  const home = copy;
-  const about = site.pages[lang].about;
-  const contact = site.pages[lang].contact;
-  const verified = site.research[lang].verified;
-  const roles = site.site.roles[lang];
-  const { typed, complete, index } = useTypewriter(roles);
-  const roleLine = useRef<HTMLSpanElement>(null);
-  useFitRoleLine(roleLine, roles[index]);
-  const featuredServices = (home.featuredServices as string[]).map(slug => site.services.find(service => service.slug === slug)).filter((service): service is Service => Boolean(service));
-  const featuredProjects = (home.featuredProjects as string[]).map(slug => site.projects.find(project => project.slug === slug)).filter((project): project is Project => Boolean(project));
-  const focus = home.focus as string[];
-  const ticker = site.services.map(service => service.title[lang]);
-  return <div className="source-home">
-    <section className="hero source-hero" aria-labelledby="hero-title">
-      <div className="hero-inner">
-        <span className="tagline" data-reveal><span className="pulse" />{site.site.availability[lang]}</span>
-        <h1 className="source-name" id="hero-title" data-reveal><span>{lang === 'en' ? 'Sobuj ' : 'সবুজ '}</span><span className="name-accent">{lang === 'en' ? 'Miah' : 'মিয়া'}</span></h1>
-        <p className="source-role" data-reveal>
-          <span className="sr-only">{roles.join(' · ')}</span>
-          {/* The invisible ghost reserves the width of the whole sentence, so the
-              block is the same size for every frame of the type/delete cycle.
-              The visible line is laid over it, left-anchored on the prompt. */}
-          <span className="role-line" ref={roleLine} aria-hidden="true">
-            <span className="role-ghost"><b>&gt;</b>{roles[index]}</span>
-            <span className="role-live"><b>&gt;</b>{typed}<i className={complete ? 'role-caret is-idle' : 'role-caret'} /></span>
-          </span>
-        </p>
-        <p className="source-intro" data-reveal>{home.deck as string}</p>
-        <div className="hero-actions" data-reveal><a className="button button-primary" href={routePath('contact', lang)}>{lang === 'en' ? 'Discuss a project' : 'কাজ নিয়ে কথা বলুন'}<ArrowUpRight size={16} /></a><a className="button button-quiet" href={routePath('projects', lang)}>{lang === 'en' ? 'View projects' : 'প্রকল্প দেখুন'}<ArrowDown size={15} /></a></div>
-        <ul className="focus-chips" aria-label={lang === 'en' ? 'Current focus areas' : 'বর্তমান কাজের ক্ষেত্র'}>{focus.map(item => <li key={item}>{item}</li>)}</ul>
-        <div className="source-stats" data-reveal>
-          <Stat value={8} suffix="+" label={lang === 'en' ? 'Years · self-reported' : 'বছর · স্ব-প্রতিবেদিত'} />
-          <Stat value={2} label={lang === 'en' ? 'Countries worked' : 'দেশে কাজের অভিজ্ঞতা'} />
-          <Stat value={site.projects.length} label={lang === 'en' ? 'Public projects' : 'পাবলিক প্রকল্প'} />
-          <Stat value={site.site.languages.length} label={lang === 'en' ? 'Languages' : 'টি ভাষা'} />
-        </div>
-      </div>
-      <span className="scroll-hint" aria-hidden="true">{lang === 'en' ? 'SCROLL TO EXPLORE' : 'আরও দেখতে স্ক্রল করুন'}<i /></span>
-    </section>
+  const [active, setActive] = useState('work');
+  const labels = lang === 'en' ? [{id:'work',label:'Selected work',detail:'Public projects, source links and clearly stated boundaries.'},{id:'services',label:'Services',detail:'Engineering, Linux/Android, operations and digital support.'},{id:'research',label:'Research',detail:'Verified results, experimental paths and explicit limits.'},{id:'profile',label:'Profile',detail:'Independent software and AI systems engineering from Savar, Dhaka.'}] : [{id:'work',label:'নির্বাচিত কাজ',detail:'পাবলিক প্রকল্প, সোর্স লিংক এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'services',label:'সেবা',detail:'সফটওয়্যার, Linux/Android, পরিচালনা ও ডিজিটাল সহায়তা।'},{id:'research',label:'গবেষণা',detail:'যাচাইকৃত ফলাফল, পরীক্ষাধীন বিষয় এবং স্পষ্ট সীমাবদ্ধতা।'},{id:'profile',label:'পরিচিতি',detail:'সাভার, ঢাকা থেকে স্বাধীন সফটওয়্যার ও এআই সিস্টেম নির্মাণ।'}];
+  const selected = labels.find(item => item.id === active) ?? labels[0];
+  const target = active === 'services' ? routePath('services',lang) : active === 'profile' ? routePath('about',lang) : active === 'research' ? routePath('research',lang) : routePath('projects',lang);
+  return <div className="immersive-home">
+    <header className="immersive-topline"><a className="immersive-mark" href={routePath('home',lang)}>SM<span>·</span></a><span>{lang==='en'?'INDEPENDENT ENGINEER · SAVAR, DHAKA':'স্বাধীন প্রকৌশলী · সাভার, ঢাকা'}</span><span className="immersive-live"><i/>{site.site.availability[lang]}</span></header>
+    <section className="immersive-stage"><section className="immersive-copy"><p className="immersive-kicker">{lang==='en'?'SOFTWARE / ANDROID / LOCAL AI':'সফটওয়্যার / অ্যান্ড্রয়েড / লোকাল এআই'}</p><h1>{lang==='en'?'Systems':'সিস্টেম'}<br/><em>{lang==='en'?'made useful.':'কাজে লাগে।'}</em></h1><p className="immersive-deck">{copy.deck as string}</p><div className="immersive-actions"><a className="immersive-primary" href={routePath('contact',lang)}>{lang==='en'?'Start a conversation':'কথা শুরু করুন'} <ArrowUpRight size={16}/></a><a href={routePath('projects',lang)}>{lang==='en'?'Explore projects':'প্রকল্প দেখুন'} <ArrowRight size={15}/></a></div></section>
 
-    <div className="source-marquee" aria-hidden="true"><div>{[...ticker, ...ticker].map((item, index) => <span key={`${item}-${index}`}>{item}<b>◆</b></span>)}</div></div>
-
-    <section className="source-section" id="about" aria-labelledby="home-about-title">
-      <div className="source-wrap">
-        <SectionHeading number="01" label={lang === 'en' ? 'PROFILE' : 'পরিচিতি'} title={about.headline} lede={about.lede} id="home-about-title" />
-        <div className="source-about-grid">
-          <div className="source-prose" data-reveal>{(about.paragraphs as string[]).slice(0, 2).map(paragraph => <p key={paragraph}>{paragraph}</p>)}<a className="text-link" href={routePath('about', lang)}>{lang === 'en' ? 'Full profile' : 'সম্পূর্ণ পরিচিতি'}<ArrowRight size={15} /></a></div>
-          <div className="source-side" data-reveal>
-            <aside className="quick-facts"><h3>{lang === 'en' ? 'QUICK FACTS' : 'সংক্ষেপে'}</h3><dl>
-              <div><dt>{lang === 'en' ? 'Location' : 'অবস্থান'}</dt><dd>{site.site.location[lang]}</dd></div>
-              <div><dt>{lang === 'en' ? 'Timezone' : 'সময় অঞ্চল'}</dt><dd>{site.site.timezone[lang]}</dd></div>
-              <div><dt>{about.educationLabel as string}</dt><dd>{about.educationValue as string}</dd></div>
-              <div><dt>{lang === 'en' ? 'Availability' : 'কাজের সুযোগ'}</dt><dd>{about.availabilityValue as string}</dd></div>
-            </dl></aside>
-            <div className="terminal-card" aria-label={lang === 'en' ? 'Working focus and verified results' : 'কাজের ক্ষেত্র ও যাচাইকৃত ফলাফল'}>
-              <div className="terminal-bar"><i /><i /><i /><span>sobuj@portfolio: ~/work</span></div>
-              <div className="terminal-body">
-                <p><b>$</b> cat ~/focus</p>{focus.slice(0, 3).map(item => <p className="terminal-result" key={item}><b>›</b> {item}</p>)}
-                <p className="terminal-gap"><b>$</b> research --verified</p>{verified.slice(0, 3).map(item => <p className="terminal-result" key={item}><b>✓</b> {item}</p>)}
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section className="immersive-explorer"><div className="immersive-explorer-head"><span>{lang==='en'?'EXPLORE THE SYSTEM':'সিস্টেম ঘুরে দেখুন'}</span><span>0{labels.findIndex(x=>x.id===active)+1} / 04</span></div><div className="immersive-tabs" role="tablist">{labels.map((item,i)=><button key={item.id} role="tab" aria-selected={active===item.id} className={active===item.id?'is-active':''} onClick={()=>setActive(item.id)}><span>0{i+1}</span>{item.label}<ArrowUpRight size={13}/></button>)}</div><div className="immersive-detail" role="tabpanel"><p>{selected.detail}</p><a href={target}>{lang==='en'?'Open section':'বিভাগ খুলুন'} <ArrowUpRight size={14}/></a></div></section>
     </section>
-
-    <section className="source-section source-section-alt" id="services" aria-labelledby="home-services-title">
-      <div className="source-wrap">
-        <SectionHeading number="02" label={lang === 'en' ? 'SERVICES' : 'সেবা'} title={home.servicesTitle as string} lede={home.servicesIntro as string} id="home-services-title" />
-        <ul className="home-index-list">{featuredServices.map((service, index) => <li key={service.slug} data-reveal>
-          <a href={routePath('service', lang, service.slug)}><span className="index-number">{String(index + 1).padStart(2, '0')}</span><span className="index-body"><b>{service.title[lang]}</b><em>{service.summary[lang]}</em></span><ArrowUpRight size={17} aria-hidden="true" /></a>
-        </li>)}</ul>
-        <a className="section-link" href={routePath('services', lang)}>{lang === 'en' ? 'All services' : 'সব সেবা দেখুন'}<ArrowUpRight size={14} /></a>
-      </div>
-    </section>
-
-    <section className="source-section source-section-alt" id="work" aria-labelledby="home-projects-title">
-      <div className="source-wrap">
-        <SectionHeading number="03" label={lang === 'en' ? 'SELECTED WORK' : 'নির্বাচিত কাজ'} title={home.selectedTitle as string} lede={home.selectedIntro as string} id="home-projects-title" />
-        <ul className="home-index-list home-index-projects">{featuredProjects.slice(0, 3).map((project, index) => <li key={project.slug} data-reveal>
-          <a href={routePath('project', lang, project.slug)}><span className="index-number">{String(index + 1).padStart(2, '0')}</span><span className="index-body"><b>{project.name}</b><em>{project.category[lang]} · {project.state[lang]}</em></span><ArrowUpRight size={17} aria-hidden="true" /></a>
-        </li>)}</ul>
-        <a className="section-link" href={routePath('projects', lang)}>{lang === 'en' ? 'All projects' : 'সব প্রকল্প'}<ArrowUpRight size={14} /></a>
-      </div>
-    </section>
-
-    <section className="source-section" id="process" aria-labelledby="home-process-title">
-      <div className="source-wrap">
-        <SectionHeading number="04" label={home.processEyebrow as string} title={home.processTitle as string} lede={home.processLede as string} id="home-process-title" />
-        <div className="process-grid">{site.site.process.map((step, index) => <article className="process-step" key={step.title.en} data-reveal>
-          <span className="process-number">{String(index + 1).padStart(2, '0')}</span>
-          <h3>{step.title[lang]}</h3><p>{step.body[lang]}</p>
-        </article>)}</div>
-      </div>
-    </section>
-
-    <section className="source-section source-contact" id="contact" aria-labelledby="home-contact-title">
-      <div className="source-wrap"><SectionHeading number="05" label={lang === 'en' ? 'CONTACT' : 'যোগাযোগ'} title={contact.headline} lede={contact.lede} id="home-contact-title" />
-        <div className="contact-buttons" data-reveal>{directChannels(lang, true).map(item => <a
-          key={item.icon} className="contact-button" href={item.href} title={`${item.label}: ${item.value}`} aria-label={`${item.label}: ${item.value}`}
-          {...(item.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-        ><SocialIcon name={item.icon} /><span>{item.label}</span><ArrowUpRight size={14} /></a>)}</div>
-      </div>
-    </section>
+    <CoreExperience lang={lang} />
+    <section className="home-catalog" aria-label={lang==='en'?'Projects and services':'প্রকল্প ও সেবা'}>
+<div className="home-catalog-heading"><div><p className="immersive-kicker">{lang==='en'?'SELECTED DIRECTORY':'নির্বাচিত তালিকা'}</p><h2>{lang==='en'?'Built work. Practical services.':'নির্মিত কাজ। ব্যবহারিক সেবা।'}</h2></div><p>{lang==='en'?'A clearer route into the projects and capabilities behind the work.':'প্রকল্প ও কাজের সক্ষমতাগুলো আলাদাভাবে দেখার সহজ পথ।'}</p></div>
+<div className="home-catalog-grid">
+<section className="catalog-panel catalog-projects"><div className="catalog-panel-head"><span className="catalog-index">01 / PROJECTS</span><a href={routePath('projects',lang)}>{lang==='en'?'All projects':'সব প্রকল্প'} <ArrowUpRight size={14}/></a></div><div className="catalog-project-list">{site.projects.map((p,i)=><a className="catalog-project" key={p.slug} href={routePath('project',lang,p.slug)}><span className="catalog-project-number">{String(i+1).padStart(2,'0')}</span><span className="catalog-project-copy"><b>{p.name}</b><small>{p.category[lang]}</small></span><ArrowUpRight className="catalog-arrow" size={17}/></a>)}</div></section>
+<section className="catalog-panel catalog-services"><div className="catalog-panel-head"><span className="catalog-index">02 / SERVICES</span><a href={routePath('services',lang)}>{lang==='en'?'All services':'সব সেবা'} <ArrowUpRight size={14}/></a></div><div className="catalog-service-list">{site.services.map((s,i)=><a className="catalog-service" key={s.slug} href={routePath('service',lang,s.slug)}><span className="catalog-service-number">{String(i+1).padStart(2,'0')}</span><span>{s.title[lang]}</span><ArrowUpRight className="catalog-arrow" size={15}/></a>)}</div></section>
+</div></section>
+    <footer className="immersive-footer"><span>© {new Date().getFullYear()} {lang==='en'?'Sobuj Miah':'সবুজ মিয়া'}</span><a href={routePath('evidence',lang)}>{lang==='en'?'Claims & limits':'দাবি ও সীমাবদ্ধতা'} <ArrowUpRight size={13}/></a></footer>
   </div>;
 }
-
 function AboutPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['about'] }) {
   const c = copy;
   return <div className="page-wrap"><PageHeading copy={c} />
@@ -549,7 +333,7 @@ function EvidencePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang
   const releaseLabel = (code: string) => (code === '@none' ? text('releaseNone') : code === '@prerelease' ? text('releasePre') : code);
   const licenseLabel = (code: string) => (code === 'custom' ? text('licenseCustom') : code === 'none' ? text('licenseNone') : code);
   const columns = ['colLicense', 'colLanguage', 'colCreated', 'colPushed', 'colRelease'];
-  return <div className="page-wrap"><PageHeading copy={copy} />
+  return <div className="page-wrap evidence-page"><PageHeading copy={copy} />
     <p className="evidence-note" data-reveal>{text('note')}</p>
     <section className="evidence-how" data-reveal><h2>{text('howTitle')}</h2><ol>{(copy.how as string[]).map(item => <li key={item}>{item}</li>)}</ol></section>
 
@@ -666,9 +450,9 @@ let arrivedFromNext = false;
  */
 const END_SLACK = 4;          // viewport bottom this close to the document end counts as "at the end"
 const LEAVE_DISTANCE = 240;   // a restored page re-arms only after the reader climbs this far up
-const WHEEL_DISTANCE = 520;   // wheel travel past the end that opens the next page
-const PULL_DISTANCE = 90;     // upward drag on the band that opens the next page
-const SETTLE_MS = 900;        // grace after a load or a history restore
+const WHEEL_DISTANCE = 96;   // wheel travel past the end that opens the next page
+const PULL_DISTANCE = 68;     // upward drag on the band that opens the next page
+const SETTLE_MS = 420;        // grace after a load or a history restore
 
 /**
  * Bottom-of-page "continue" band. Scrolling past the end of a page — or
@@ -681,121 +465,98 @@ const SETTLE_MS = 900;        // grace after a load or a history restore
  * reader has climbed LEAVE_DISTANCE away from the end and come back. A tap on
  * the band always works, because a tap cannot happen by accident.
  */
-function NextPage({ lang, kind }: { lang: Lang; kind: Kind }) {
-  const next = nextPageFor(kind, lang);
-  const href = next?.href;
-  const [pull, setPull] = useState(0);
-  const [cold, setCold] = useState(false);
-  const startY = useRef(0);
+/**
+ * Invisible end-of-page scroll bridge. There is deliberately no CTA or band:
+ * a deliberate wheel continuation or upward swipe at the document end opens
+ * the next top-level route. Ordinary scrolling remains native everywhere else.
+ */
+function PageScrollFlow({ lang, kind }: { lang: Lang; kind: Kind }) {
+  const next = useMemo(() => nextPageFor(kind, lang), [kind, lang]);
+  const startY = useRef(Number.NaN);
+  const drag = useRef(0);
   const navigating = useRef(false);
-  const hotRef = useRef<() => boolean>(() => false);
-
-  const navigate = () => {
-    if (!href || navigating.current) return;
-    navigating.current = true;
-    window.location.assign(href);
-  };
 
   useEffect(() => {
-    if (!href) return;
+    if (!next) return;
     const doc = document.documentElement;
-    const pageHeight = () => doc.scrollHeight;
-    const atEnd = () => window.scrollY + window.innerHeight >= pageHeight() - END_SLACK;
-    const away = () => window.scrollY + window.innerHeight < pageHeight() - LEAVE_DISTANCE;
-    const shortPage = () => pageHeight() - window.innerHeight < LEAVE_DISTANCE;
-    const navigationType = () => {
-      const entries = typeof performance.getEntriesByType === 'function' ? performance.getEntriesByType('navigation') : [];
+    const atEnd = () => window.scrollY + window.innerHeight >= doc.scrollHeight - END_SLACK;
+    const away = () => window.scrollY + window.innerHeight < doc.scrollHeight - LEAVE_DISTANCE;
+    const shortPage = () => doc.scrollHeight - window.innerHeight < LEAVE_DISTANCE;
+    const navType = () => {
+      const entries = performance.getEntriesByType('navigation');
       return (entries[0] as PerformanceNavigationTiming | undefined)?.type;
     };
-
-    // "Ready" means the reader has earned the overscroll: a fresh load is ready
-    // at once; a history restore or a scroll-back arrival — both of which land
-    // on this band — only once the reader has climbed away from the end.
-    let ready = !(navigationType() === 'back_forward' || arrivedFromNext) || away();
-    let accumulated = 0;
-    let lastY = window.scrollY;
+    let ready = !(navType() === 'back_forward' || arrivedFromNext) || away();
+    let wheelDistance = 0;
+    let lastWheelAt = 0;
     let settleUntil = performance.now() + SETTLE_MS;
     let idle: number | undefined;
-    const hot = () => ready && (shortPage() || atEnd());
-    hotRef.current = hot;
-
+    const go = () => {
+      if (navigating.current) return;
+      navigating.current = true;
+      window.location.assign(next.href);
+    };
     const onScroll = () => {
-      const y = window.scrollY;
-      // Ignore the scroll a restore itself performs (animated or not).
-      if (performance.now() >= settleUntil && (away() || (shortPage() && y < lastY - 4))) ready = true;
-      lastY = y;
-      setCold(!ready);
+      if (performance.now() >= settleUntil && away()) ready = true;
     };
-
-    // bfcache restores a frozen page: listeners, refs and all. Without this
-    // reset the band would still be armed from the previous visit.
-    const onPageShow = (event: PageTransitionEvent) => {
-      const restored = event.persisted || navigationType() === 'back_forward';
-      ready = !restored || away();
-      accumulated = 0;
-      lastY = window.scrollY;
-      settleUntil = performance.now() + SETTLE_MS;
-      navigating.current = false;
-      setCold(!ready);
-    };
-
     const onWheel = (event: WheelEvent) => {
-      if (shortPage() && event.deltaY < 0) ready = true; // climbing back up on a page that cannot scroll
-      if (navigating.current || !hot() || performance.now() < settleUntil || event.deltaY <= 0) {
-        accumulated = 0;
+      const now = performance.now();
+      if (now - lastWheelAt > 280) wheelDistance = 0;
+      lastWheelAt = now;
+      if (shortPage() && event.deltaY < 0) ready = true;
+      if (!ready || navigating.current || !atEnd() || now < settleUntil || event.deltaY <= 0) {
+        wheelDistance = 0;
         return;
       }
-      accumulated += event.deltaY;
+      wheelDistance += event.deltaY;
       window.clearTimeout(idle);
-      idle = window.setTimeout(() => { accumulated = 0; }, 900);
-      if (accumulated >= WHEEL_DISTANCE) { accumulated = 0; ready = false; navigate(); }
+      idle = window.setTimeout(() => { wheelDistance = 0; }, 500);
+      if (wheelDistance >= WHEEL_DISTANCE) go();
     };
-
-    setCold(!ready);
+    const isInteractive = (target: EventTarget | null) =>
+      (target as Element | null)?.closest?.('.site-header, a, button, input, textarea, select, [contenteditable="true"]') != null;
+    const onTouchStart = (event: TouchEvent) => {
+      const remaining = doc.scrollHeight - (window.scrollY + window.innerHeight);
+      startY.current = ready && remaining <= 110 && !isInteractive(event.target)
+        ? event.touches[0]?.clientY ?? Number.NaN
+        : Number.NaN;
+      drag.current = 0;
+    };
+    const onTouchMove = (event: TouchEvent) => {
+      if (Number.isNaN(startY.current)) return;
+      drag.current = Math.max(0, startY.current - (event.touches[0]?.clientY ?? startY.current));
+    };
+    const onTouchEnd = () => {
+      const shouldAdvance = ready && atEnd() && drag.current >= PULL_DISTANCE && performance.now() >= settleUntil;
+      startY.current = Number.NaN;
+      drag.current = 0;
+      if (shouldAdvance) go();
+    };
+    const onPageShow = (event: PageTransitionEvent) => {
+      const restored = event.persisted || navType() === 'back_forward';
+      ready = !restored || away();
+      wheelDistance = 0;
+      navigating.current = false;
+      settleUntil = performance.now() + SETTLE_MS;
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('wheel', onWheel, { passive: true });
+    window.addEventListener('touchstart', onTouchStart, { passive: true });
+    window.addEventListener('touchmove', onTouchMove, { passive: true });
+    window.addEventListener('touchend', onTouchEnd, { passive: true });
     window.addEventListener('pageshow', onPageShow);
     return () => {
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('touchstart', onTouchStart);
+      window.removeEventListener('touchmove', onTouchMove);
+      window.removeEventListener('touchend', onTouchEnd);
       window.removeEventListener('pageshow', onPageShow);
       window.clearTimeout(idle);
-      hotRef.current = () => false;
     };
-  }, [href]);
+  }, [next]);
 
-  if (!next || !href) return null;
-
-  return <a
-    className="next-page"
-    href={next.href}
-    aria-label={`${lang === 'en' ? 'Next page' : 'পরবর্তী পৃষ্ঠা'}: ${next.label}`}
-    onTouchStart={event => { startY.current = event.touches[0]?.clientY ?? 0; }}
-    onTouchMove={event => {
-      const y = event.touches[0]?.clientY ?? 0;
-      if (!hotRef.current()) return; // cold band: no pull feedback, no navigation
-      setPull(Math.max(0, Math.min(120, startY.current - y)));
-    }}
-    onTouchEnd={event => {
-      const go = pull >= PULL_DISTANCE && hotRef.current();
-      setPull(0);
-      if (!go) return;
-      event.preventDefault(); // the synthesised tap would push a second history entry
-      navigate();
-    }}
-  >
-    <span className="next-page-inner" data-reveal>
-      <span className="next-page-step">{lang === 'en' ? 'NEXT' : 'পরবর্তী'} · {next.step}</span>
-      <span className="next-page-body">
-        <b>{next.title}</b>
-        <em>{cold
-          ? (lang === 'en' ? 'Scroll up to keep reading' : 'পড়া চালিয়ে যেতে উপরে স্ক্রল করুন')
-          : (lang === 'en' ? 'Keep scrolling or tap to continue' : 'স্ক্রল করুন বা ট্যাপ করুন')}</em>
-      </span>
-      <span className="next-page-arrow"><ArrowRight size={22} aria-hidden="true" /></span>
-      <span className="next-page-pull" style={{ transform: `scaleX(${Math.min(1, pull / PULL_DISTANCE)})` }} aria-hidden="true" />
-    </span>
-  </a>;
+  return null;
 }
 
 function prevPageFor(kind: Kind, lang: Lang) {
@@ -847,13 +608,13 @@ function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
     };
     const onWheel = (event: WheelEvent) => {
       const now = performance.now();
-      if (now - lastWheelAt > 400) accumulated = 0; // a fresh turn, not the tail of the previous one
+      if (now - lastWheelAt > 260) accumulated = 0; // a fresh turn, not the tail of the previous one
       lastWheelAt = now;
       if (!atTop() || event.deltaY >= 0 || now < settleUntil) { accumulated = 0; setPull(0); return; }
       accumulated += -event.deltaY;
       setPull(Math.min(1, accumulated / WHEEL_DISTANCE));
       window.clearTimeout(idle);
-      idle = window.setTimeout(() => { accumulated = 0; setPull(0); }, 900);
+      idle = window.setTimeout(() => { accumulated = 0; setPull(0); }, 520);
       if (accumulated >= WHEEL_DISTANCE) { accumulated = 0; setPull(0); go(); }
     };
     const onControl = (target: EventTarget | null) =>
@@ -896,10 +657,10 @@ function ScrollBack({ lang, kind }: { lang: Lang; kind: Kind }) {
   }, [prev]);
 
   if (!prev) return null;
-  return <div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
+  return <><div className="back-hint" style={{ '--pull': pull } as CSSProperties} aria-hidden="true">
     <i className="back-hint-line" />
     <span className="back-hint-pill"><ArrowLeft size={14} />{prev.label}</span>
-  </div>;
+  </div></>;
 }
 
 function App() {
@@ -990,7 +751,7 @@ function App() {
       frame = 0;
       const limit = document.documentElement.scrollHeight - window.innerHeight;
       const progress = limit > 0 ? Math.min(1, Math.max(0, window.scrollY / limit)) : 0;
-      bar.style.setProperty('--progress', progress.toFixed(4));
+      bar.style.setProperty('--progress', progress.toFixed(4)); document.querySelector<HTMLElement>('.site-header')?.style.setProperty('--progress', progress.toFixed(4));
     };
     const onScroll = () => { if (!frame) frame = window.requestAnimationFrame(update); };
     update();
@@ -1016,7 +777,7 @@ function App() {
   else if (kind === 'contact') content = <div className="page-shell"><ContactPage lang={lang} copy={locale.contact} /></div>;
   else content = <div className="page-shell"><NotFound lang={lang} /></div>;
 
-  return <><a className="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'মূল কনটেন্টে যান'}</a><span className="scroll-progress" aria-hidden="true" /><Header lang={lang} path={route.path} /><main id="main">{content}<NextPage lang={lang} kind={kind} /></main><ScrollBack lang={lang} kind={kind} /><Footer lang={lang} /></>;
+  return <><a className="skip-link" href="#main">{lang === 'en' ? 'Skip to content' : 'মূল কনটেন্টে যান'}</a><span className="scroll-progress" aria-hidden="true" /><Header lang={lang} path={route.path} /><main id="main">{content}</main><PageScrollFlow lang={lang} kind={kind} />{kind !== 'home' && <><ScrollBack lang={lang} kind={kind} /><Footer lang={lang} /></>}</>;
 }
 
 export default App;
