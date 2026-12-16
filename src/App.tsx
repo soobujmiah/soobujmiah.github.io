@@ -351,7 +351,9 @@ function EvidencePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang
   const text = (key: string) => copy[key] as string;
   return <div className="page-wrap evidence-page"><PageHeading copy={copy} />
     <p className="evidence-note" data-reveal>{text('note')}</p>
-    <section className="evidence-how" data-reveal><h2>{text('howTitle')}</h2><ol>{(copy.how as string[]).map(item => <li key={item}>{item}</li>)}</ol></section>\n\n    <div className="evidence-list">{site.projects.map((project, index) => <article className="evidence-entry" key={project.slug} data-reveal>
+    <section className="evidence-how" data-reveal><h2>{text('howTitle')}</h2><ol>{(copy.how as string[]).map(item => <li key={item}>{item}</li>)}</ol></section>
+
+    <div className="evidence-list">{site.projects.map((project, index) => <article className="evidence-entry" key={project.slug} data-reveal>
       <div className="evidence-entry-head"><span>{String(index + 1).padStart(2, '0')} · {project.category[lang]}</span><span>{project.state[lang]}</span></div>
       <h2>{project.name}</h2>
       <div className="evidence-cols">
