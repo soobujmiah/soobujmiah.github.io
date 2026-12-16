@@ -333,7 +333,7 @@ function EvidencePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang
   const releaseLabel = (code: string) => (code === '@none' ? text('releaseNone') : code === '@prerelease' ? text('releasePre') : code);
   const licenseLabel = (code: string) => (code === 'custom' ? text('licenseCustom') : code === 'none' ? text('licenseNone') : code);
   const columns = ['colLicense', 'colLanguage', 'colCreated', 'colPushed', 'colRelease'];
-  return <div className="page-wrap"><PageHeading copy={copy} />
+  return <div className="page-wrap evidence-page"><PageHeading copy={copy} />
     <p className="evidence-note" data-reveal>{text('note')}</p>
     <section className="evidence-how" data-reveal><h2>{text('howTitle')}</h2><ol>{(copy.how as string[]).map(item => <li key={item}>{item}</li>)}</ol></section>
 
