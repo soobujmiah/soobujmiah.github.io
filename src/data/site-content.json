@@ -376,61 +376,23 @@
   "pages": {
     "en": {
       "home": {
-        "title": "Sobuj Miah — Software, Linux on Android & AI Systems Engineer",
-        "description": "Independent software and AI systems engineer in Savar, Dhaka, Bangladesh. Websites, custom software, Linux on Android with Termux, local AI, and operations support.",
+        "title": "Sobuj Miah — Independent Software & AI Systems Engineer",
+        "description": "Independent software and AI systems engineer in Savar, Dhaka. Building practical software, web applications, Android and Linux systems, and local AI workflows guided by evidence, privacy, and reliability.",
         "keywords": [
           "Sobuj Miah",
-          "software engineer Dhaka",
-          "Linux on Android",
-          "Termux",
-          "Debian",
-          "local AI Android",
-          "web developer Bangladesh",
-          "office administration Savar",
-          "Sobuj Miah portfolio",
-          "software engineer Savar Dhaka",
-          "Linux on Android portfolio",
-          "Termux projects",
-          "local AI projects",
-          "bilingual portfolio"
+          "independent software engineer",
+          "AI systems engineer Bangladesh",
+          "web developer Savar",
+          "software development Bangladesh",
+          "Android Linux systems",
+          "local AI engineering",
+          "digital systems portfolio"
         ],
-        "eyebrow": "INDEPENDENT ENGINEER · SAVAR, DHAKA",
-        "headline": "Operations, made reliable. Systems, made useful.",
-        "deck": "I bring office operations and hands-on engineering together: practical software, Linux on Android with Termux, local AI, and digital support grounded in real work.",
-        "identity": "Independent Software & AI Systems Engineer · Web Developer · Operations Support",
-        "primary": "Explore the work",
-        "secondary": "View services",
-        "visualLabel": "A working systems bench",
-        "visualCaption": "SOFTWARE · ANDROID · OPERATIONS",
-        "selectedTitle": "Selected work",
-        "selectedIntro": "Public projects with clear evidence and honest boundaries.",
-        "servicesTitle": "Practical services",
-        "servicesIntro": "Technical and operational support shaped around the work that needs doing.",
-        "aboutTitle": "Two sides of useful work",
-        "aboutIntro": "My background spans office and site operations, alongside self-directed engineering across Linux, Android, local AI, and software tools.",
-        "contactTitle": "Have a real problem to solve?",
-        "contactIntro": "Tell me what is getting in the way. We can work out a practical next step.",
-        "featuredServices": [
-          "software-development",
-          "linux-systems",
-          "office-administration"
-        ],
-        "featuredProjects": [
-          "ternux",
-          "lai",
-          "adt"
-        ],
-        "focus": [
-          "Termux",
-          "Debian",
-          "ARM64",
-          "llama.cpp",
-          "Flutter",
-          "Web"
-        ],
-        "processEyebrow": "HOW IT GOES",
-        "processTitle": "Clear scope. Visible progress. Nothing hidden.",
-        "processLede": "A short, written brief is enough to start. Every step below is something you can see and check."
+        "eyebrow": "INDEPENDENT SOFTWARE & AI SYSTEMS ENGINEER · SAVAR, DHAKA",
+        "headline": "Engineering practical systems for real-world use.",
+        "deck": "I design and build software, web applications, Android and Linux systems, and local AI workflows. My work connects hands-on engineering with the practical needs of people and organisations.",
+        "primary": "Start a conversation",
+        "secondary": "Explore the systems"
       },
       "about": {
         "title": "About Sobuj Miah — Software Engineer & Office Administrator",
@@ -667,63 +629,42 @@
           "Treat experimental paths as experiments, not shipped features.",
           "Check the license and the last-push date in the table below before depending on a project."
         ]
+      },
+      "systems": {
+        "title": "Systems — Sobuj Miah",
+        "description": "Explore the engineering principles, technical foundations, and connected work behind Sobuj Miah's software and AI systems.",
+        "keywords": [
+          "systems engineering",
+          "software architecture",
+          "Android Linux systems",
+          "local AI systems",
+          "engineering ecosystem"
+        ],
+        "eyebrow": "SYSTEMS · ENGINEERING ECOSYSTEM",
+        "headline": "How the parts connect.",
+        "lede": "A map of the foundations, tools, and public work that make up the wider engineering ecosystem.",
+        "summary": "The CORE map is an overview of relationships and working areas—not a second project catalogue. Select a node to understand its role, then follow its link for the full subject."
       }
     },
     "bn": {
       "home": {
-        "title": "সবুজ মিয়া — সফটওয়্যার ও ওয়েব ডেভেলপার, Android Linux ও লোকাল AI",
-        "description": "সবুজ মিয়া (Sobuj Miah), সাভার, ঢাকা: সফটওয়্যার ও ওয়েব ডেভেলপার। Termux দিয়ে Android-এ Linux ও Debian, Ternux ও লোকাল AI প্রকল্প, কাস্টম সফটওয়্যার এবং ওয়েবসাইট ডেভেলপমেন্ট।",
+        "title": "সবুজ মিয়া — স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী",
+        "description": "সাভার, ঢাকার স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম নির্মাতা সবুজ মিয়া। ব্যবহারিক সফটওয়্যার, ওয়েব অ্যাপ্লিকেশন, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম এবং লোকাল এআই নিয়ে কাজ করেন।",
         "keywords": [
           "সবুজ মিয়া",
-          "Sobuj Miah",
-          "সফটওয়্যার ডেভেলপার বাংলাদেশ",
-          "ওয়েব ডেভেলপার ঢাকা",
-          "ওয়েবসাইট তৈরি",
-          "অ্যান্ড্রয়েডে লিনাক্স",
-          "Termux Debian",
-          "টার্মাক্স ডেস্কটপ",
-          "Ternux",
-          "লোকাল এআই অ্যান্ড্রয়েড",
-          "llama.cpp",
-          "সাভার ঢাকা"
+          "সফটওয়্যার প্রকৌশলী বাংলাদেশ",
+          "এআই সিস্টেম নির্মাতা",
+          "ওয়েব ডেভেলপার সাভার",
+          "সফটওয়্যার ডেভেলপমেন্ট",
+          "অ্যান্ড্রয়েড লিনাক্স",
+          "লোকাল এআই",
+          "ডিজিটাল সিস্টেম"
         ],
-        "eyebrow": "স্বতন্ত্র প্রকৌশলী · সাভার, ঢাকা",
-        "headline": "পরিচালনায় নির্ভরযোগ্যতা। সিস্টেমে কাজের সমাধান।",
-        "deck": "ওয়েবসাইট ও কাস্টম সফটওয়্যার তৈরি করি; Android ফোনে Termux দিয়ে Linux ও Debian workstation, লোকাল এআই এবং ব্যবহারিক ডিজিটাল সিস্টেম নিয়ে কাজ করি।",
-        "identity": "স্বতন্ত্র সফটওয়্যার নির্মাতা · ওয়েব ডেভেলপার · Android ও Linux সিস্টেম",
-        "primary": "কাজগুলো দেখুন",
-        "secondary": "সেবাগুলো দেখুন",
-        "visualLabel": "কাজের উপযোগী সিস্টেম বেঞ্চ",
-        "visualCaption": "সফটওয়্যার · অ্যান্ড্রয়েড · পরিচালনা",
-        "selectedTitle": "বাছাই করা কাজ",
-        "selectedIntro": "প্রতিটি প্রকল্পে তথ্যসূত্র ও কাজের সীমা স্পষ্ট রাখা হয়েছে।",
-        "servicesTitle": "ব্যবহারিক সেবা",
-        "servicesIntro": "যে কাজটি করতে হবে, তার ভিত্তিতে প্রযুক্তি ও পরিচালনার সহায়তা।",
-        "aboutTitle": "ব্যবহারিক কাজের দুই দিক",
-        "aboutIntro": "অফিস ও সাইট পরিচালনার পাশাপাশি লিনাক্স, অ্যান্ড্রয়েড, লোকাল এআই এবং সফটওয়্যার টুলে নিজে হাতে কাজ করেছি।",
-        "contactTitle": "বাস্তব কোনো সমস্যার সমাধান দরকার?",
-        "contactIntro": "কোন কাজটি আটকে আছে বলুন। আমরা বাস্তবসম্মত পরবর্তী ধাপ ঠিক করতে পারি।",
-        "featuredServices": [
-          "software-development",
-          "linux-systems",
-          "office-administration"
-        ],
-        "featuredProjects": [
-          "ternux",
-          "lai",
-          "adt"
-        ],
-        "focus": [
-          "Termux",
-          "Debian",
-          "ARM64",
-          "llama.cpp",
-          "Flutter",
-          "Web"
-        ],
-        "processEyebrow": "কীভাবে এগোয়",
-        "processTitle": "স্পষ্ট সীমা। দৃশ্যমান অগ্রগতি। কিছুই লুকানো নয়।",
-        "processLede": "শুরু করতে একটা ছোট লেখা ব্রিফই যথেষ্ট। নিচের প্রতিটা ধাপ আপনি দেখতে ও যাচাই করতে পারবেন।"
+        "eyebrow": "স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী · সাভার, ঢাকা",
+        "headline": "বাস্তব জীবনের কাজে লাগে—এমন সিস্টেম নির্মাণ।",
+        "deck": "সফটওয়্যার, ওয়েব অ্যাপ্লিকেশন, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম এবং লোকাল এআই কর্মপ্রবাহ তৈরি করি। ব্যবহারিক প্রয়োজনের সঙ্গে হাতে-কলমে প্রকৌশলকে যুক্ত করাই আমার কাজের ভিত্তি।",
+        "primary": "কাজ নিয়ে কথা বলুন",
+        "secondary": "সিস্টেমের পরিচয় দেখুন"
       },
       "about": {
         "title": "সবুজ মিয়া সম্পর্কে — স্বশিক্ষিত সফটওয়্যার নির্মাতা ও ওয়েব ডেভেলপার",
@@ -944,6 +885,21 @@
           "পরীক্ষামূলক পথকে পরীক্ষা হিসেবে দেখুন, চালু feature হিসেবে নয়।",
           "কোনো প্রকল্পের উপর নির্ভর করার আগে নিচের ছকে লাইসেন্স ও শেষ push-এর তারিখ দেখে নিন।"
         ]
+      },
+      "systems": {
+        "title": "সিস্টেম — সবুজ মিয়া",
+        "description": "সবুজ মিয়ার সফটওয়্যার ও এআই সিস্টেমের প্রযুক্তিগত ভিত্তি, প্রকৌশল নীতি এবং পারস্পরিক সম্পর্কের পরিচয়।",
+        "keywords": [
+          "সিস্টেম প্রকৌশল",
+          "সফটওয়্যার স্থাপত্য",
+          "অ্যান্ড্রয়েড লিনাক্স সিস্টেম",
+          "লোকাল এআই সিস্টেম",
+          "প্রযুক্তিগত ইকোসিস্টেম"
+        ],
+        "eyebrow": "সিস্টেম · প্রকৌশল ইকোসিস্টেম",
+        "headline": "বিভিন্ন অংশের পারস্পরিক সম্পর্ক।",
+        "lede": "প্রযুক্তিগত ভিত্তি, নির্মাণের উপকরণ এবং প্রকাশ্য কাজের একটি সামগ্রিক মানচিত্র।",
+        "summary": "CORE মানচিত্রটি বিভিন্ন কাজের ক্ষেত্র ও তাদের সম্পর্ক বোঝায়; এটি প্রকল্পের দ্বিতীয় তালিকা নয়। কোনো নোড নির্বাচন করে তার ভূমিকা বুঝুন, তারপর বিস্তারিত বিষয়ের পৃষ্ঠায় যান।"
       }
     }
   },
