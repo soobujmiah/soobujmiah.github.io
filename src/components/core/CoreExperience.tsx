@@ -5,7 +5,7 @@ type Lang = 'en' | 'bn';
 type Ring = 'inner' | 'middle' | 'outer';
 type CoreNode = {
   id: string; label: string; ring: Ring; description: string;
-  chapter: string; points: string[]; href: string;
+  chapter?: string; points: string[]; href: string;
 };
 
 const nodes: Record<Lang, CoreNode[]> = {
