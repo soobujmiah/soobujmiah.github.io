@@ -90,7 +90,7 @@ assert('Services are grouped and carry search keywords', data.serviceGroups.leng
 assert('Bilingual FAQ covers the services page', ['en', 'bn'].every(lang => data.pages[lang].services.faq?.length === 11 && data.pages[lang].services.faq.every(item => item.question && item.answer)));
 assert('Contact page includes a message brief and response expectation', ['en', 'bn'].every(lang => data.pages[lang].contact.brief?.length === 3 && data.pages[lang].contact.responseValue));
 assert('Evidence page includes verification steps', ['en', 'bn'].every(lang => data.pages[lang].evidence.how?.length >= 3));
-assert('Homepage uses concise bilingual overview copy and routes visitors to Systems and Contact', ['en', 'bn'].every(lang => data.pages[lang].home.headline && data.pages[lang].home.deck && data.pages[lang].home.primary && data.pages[lang].home.secondary) && !data.pages.en.home.featuredProjects && !data.pages.bn.home.featuredProjects);
+assert('Homepage uses concise bilingual overview copy and routes visitors to Projects and Contact', ['en', 'bn'].every(lang => data.pages[lang].home.headline && data.pages[lang].home.deck && data.pages[lang].home.primary && data.pages[lang].home.secondary) && !data.pages.en.home.featuredProjects && !data.pages.bn.home.featuredProjects);
 assert('Every profile page has a keyword set', ['en', 'bn'].every(lang => Object.values(data.pages[lang]).every(page => page.keywords?.length >= 5)));
 assert('Social preview, manifest, and icon assets exist', ['public/og.png', 'public/icon.svg', 'public/icon-192.png', 'public/icon-512.png', 'public/apple-touch-icon.png', 'public/site.webmanifest'].every(file => fs.existsSync(path.join(root, file))));
 assert('HTML head includes social image alt text and manifest', read('index.html').includes('og:image:alt') && read('index.html').includes('twitter:image:alt') && read('index.html').includes('site.webmanifest') && read('index.html').includes('apple-touch-icon'));
@@ -124,7 +124,7 @@ if (!sourceOnly) {
     assert('English and Bangla about routes have separate metadata and content', about.includes('About Sobuj Miah') && bnAbout.includes('সবুজ মিয়া') && about !== bnAbout);
     const experience = fs.readFileSync(path.join(dist, 'experience/index.html'), 'utf8');
     const bnExperience = fs.readFileSync(path.join(dist, 'bn/experience/index.html'), 'utf8');
-    assert('English and Bangla experience fallback includes all seven source dates', ['Mar 2025 — Present', 'Sep 2022 — Feb 2023', '2015 — 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 7);
+    assert('English and Bangla experience fallback includes all seven source dates', ['Apr 2026 — Present', 'Mar 2025 — Present', 'Sep 2022 — Feb 2023', '2015 — 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 8);
     const home = readDist('index.html');
     assert('Generated home defines Person, WebSite, ProfilePage, and BreadcrumbList', home.includes('"@type":"Person"') && home.includes('"@type":"WebSite"') && home.includes('"@type":"ProfilePage"') && home.includes('"@type":"BreadcrumbList"') && home.includes('"knowsAbout"') && home.includes('"hasOfferCatalog"'));
     const servicesPage = readDist('services/index.html');
