@@ -1,1 +1,2331 @@
-{"site":{"name":"Sobuj Miah","alternateName":"সবুজ মিয়া","url":"https://soobujmiah.github.io","email":"soobujmiah@gmail.com","phone":"+880 1617 040846","phoneHref":"+8801617040846","location":{"en":"Savar, Dhaka, Bangladesh","bn":"সাভার, ঢাকা, বাংলাদেশ"},"timezone":{"en":"GMT+6 · flexible hours","bn":"GMT+6 · নমনীয় সময়"},"availability":{"en":"Open to freelance and remote work","bn":"ফ্রিল্যান্স ও রিমোট কাজের জন্য উন্মুক্ত"},"description":{"en":"Independent software and AI systems engineer, web developer, and office administrator in Savar, Dhaka, Bangladesh. Builds websites and custom software, sets up Linux on Android with Termux, and supports dependable office and digital operations.","bn":"সবুজ মিয়া (Sobuj Miah) সাভার, ঢাকার একজন স্বশিক্ষিত সফটওয়্যার ও এআই সিস্টেম নির্মাতা এবং ওয়েব ডেভেলপার। ওয়েবসাইট ও কাস্টম সফটওয়্যার তৈরি, Android ফোনে Termux দিয়ে Linux ও Debian ওয়ার্কস্টেশন, llama.cpp-ভিত্তিক লোকাল এআই এবং ডিজিটাল ও অফিস পরিচালনার ব্যবহারিক কাজ করেন।"},"keywords":{"en":["Sobuj Miah","software engineer Dhaka","web developer Bangladesh","Linux on Android","Termux","Debian","Termux:X11","local AI Android","llama.cpp","Android developer Bangladesh","office administration Savar","freelance software developer","ARM64 developer","Termux Linux desktop","Termux proot-distro","llama.cpp Termux","local LLM Android","offline AI Android","on-device inference","GGUF quantization","Android app developer Dhaka","Flutter developer Bangladesh","AI systems engineer","technical SEO","schema markup","Core Web Vitals","bilingual website Bengali","GitHub Pages deployment","Debian on Android","freelance engineer Bangladesh","remote software contractor","Savar Dhaka"],"bn":["সবুজ মিয়া","Sobuj Miah","সবুজ মিয়া পোর্টফোলিও","সফটওয়্যার ডেভেলপার বাংলাদেশ","সফটওয়্যার ইঞ্জিনিয়ার বাংলাদেশ","সফটওয়্যার ডেভেলপার ঢাকা","ওয়েব ডেভেলপার বাংলাদেশ","ওয়েবসাইট তৈরি বাংলাদেশ","ওয়েবসাইট ডেভেলপমেন্ট ঢাকা","কাস্টম সফটওয়্যার তৈরি","অ্যান্ড্রয়েডে লিনাক্স","মোবাইলে লিনাক্স","অ্যান্ড্রয়েডে ডেবিয়ান","টার্মাক্স","Termux Linux","Termux Debian","টার্মাক্স ডেস্কটপ","Termux:X11","Xfce Android","PRoot Debian","রুট ছাড়া অ্যান্ড্রয়েডে লিনাক্স","অ্যান্ড্রয়েড লিনাক্স ডেস্কটপ","ARM64 Linux","লোকাল এআই","অফলাইন এআই অ্যান্ড্রয়েড","অ্যান্ড্রয়েডে লোকাল এআই","অ্যান্ড্রয়েডে এলএলএম","llama.cpp Android","llama.cpp Termux","GGUF মডেল","বাংলা এআই","অন-ডিভাইস এআই","অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট","ফ্লাটার ডেভেলপার বাংলাদেশ","Flutter Android","এআরএম৬৪ টুলচেইন","AOSP toolchain","অফিস প্রশাসন সাভার","ডেটা এন্ট্রি ঢাকা","কম্পিউটার সহায়তা","লিনাক্স সেটআপ সেবা","টার্মাক্স সেটআপ","এসইও সেবা বাংলাদেশ","রিমোট সফটওয়্যার কাজ","সাভার ঢাকা বাংলাদেশ"]},"languages":[{"en":"Bangla","bn":"বাংলা","levelEn":"Native","levelBn":"মাতৃভাষা"},{"en":"English","bn":"ইংরেজি","levelEn":"Fluent","levelBn":"সাবলীল"},{"en":"Hindi","bn":"হিন্দি","levelEn":"Fluent conversational","levelBn":"কথোপকথনে সাবলীল"},{"en":"Urdu","bn":"উর্দু","levelEn":"Fluent conversational","levelBn":"কথোপকথনে সাবলীল"},{"en":"Arabic","bn":"আরবি","levelEn":"Conversational","levelBn":"কথোপকথন পর্যায়ে"}],"social":[{"id":"social","label":{"en":"Social","bn":"সোশ্যাল"},"items":[{"label":"X","href":"https://x.com/soobujmiah","icon":"x"},{"label":"Instagram","href":"https://instagram.com/soobujmiah","icon":"instagram"},{"label":"Threads","href":"https://threads.net/@soobujmiah","icon":"threads"},{"label":"Facebook","href":"https://facebook.com/soobujmiah","icon":"facebook"},{"label":"YouTube","href":"https://youtube.com/@soobujmiah","icon":"youtube"},{"label":"LinkedIn","href":"https://linkedin.com/in/soobujmiah","icon":"linkedin"}]},{"id":"messaging","label":{"en":"Messaging","bn":"মেসেজিং"},"items":[{"label":"Telegram","href":"https://t.me/soobujmiah","icon":"telegram"},{"label":"WhatsApp","href":"https://wa.me/8801617040846","icon":"whatsapp"}]},{"id":"code","label":{"en":"Code & writing","bn":"কোড ও লেখা"},"items":[{"label":"GitHub","href":"https://github.com/soobujmiah","icon":"github"},{"label":"Dev.to","href":"https://dev.to/soobujmiah","icon":"devdotto"},{"label":"Medium","href":"https://medium.com/@soobujmiah","icon":"medium"},{"label":"Hashnode","href":"https://hashnode.com/@soobujmiah","icon":"hashnode"},{"label":"Stack Overflow","href":"https://stackoverflow.com/users/33137111/soobujmiah","icon":"stackoverflow"},{"label":"Hugging Face","href":"https://huggingface.co/soobujmiah","icon":"huggingface"}]},{"id":"profiles","label":{"en":"Profiles & publishing","bn":"প্রোফাইল ও প্রকাশনা"},"items":[{"label":"About.me","href":"https://about.me/soobujmiah","icon":"aboutme"},{"label":"PeerList","href":"https://peerlist.io/soobujmiah","icon":"peerlist"},{"label":"WordPress","href":"https://soobujmiah.wordpress.com","icon":"wordpress"},{"label":"Product Hunt","href":"https://www.producthunt.com/@soobujmiah","icon":"producthunt"}]},{"id":"support","label":{"en":"Support & identity","bn":"সহায়তা ও পরিচিতি"},"items":[{"label":"Buy Me a Coffee","href":"https://buymeacoffee.com/soobujmiah","icon":"buymeacoffee"},{"label":"Patreon","href":"https://www.patreon.com/soobujmiah","icon":"patreon"},{"label":"Gravatar","href":"https://gravatar.com/soobujmiah","icon":"gravatar"}]}],"roles":{"en":["Software & AI systems engineer","Termux & Linux on Android specialist","On-device local AI with llama.cpp","Flutter, web & Android developer, Dhaka","Office operations & business technology"],"bn":["সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী","অ্যান্ড্রয়েডে লিনাক্স ও টার্মাক্স বিশেষজ্ঞ","llama.cpp দিয়ে অন-ডিভাইস লোকাল এআই","ফ্লাটার, ওয়েব ও অ্যান্ড্রয়েড ডেভেলপার","অফিস পরিচালনা ও ব্যবসায়িক প্রযুক্তি"]},"process":[{"title":{"en":"Scope in writing","bn":"লেখা স্কোপ"},"body":{"en":"We agree what is in and what is out before any work starts, including what the result will not do.","bn":"কাজ শুরুর আগেই ঠিক হয় কী থাকবে আর কী থাকবে না — ফলাফল কী করবে না, সেটাও।"}},{"title":{"en":"Checkpoints you can open","bn":"খোলা চেকপয়েন্ট"},"body":{"en":"Work arrives in small, testable pieces rather than one reveal at the end.","bn":"কাজ একবারে নয়, ছোট ছোট পরীক্ষাযোগ্য ধাপে আসে।"}},{"title":{"en":"Handover with notes","bn":"নোটসহ হ্যান্ডওভার"},"body":{"en":"You get the source, the setup steps, and the known limits in plain language.","bn":"সোর্স, সেটআপ ধাপ আর জানা সীমাবদ্ধতা — সব সহজ ভাষায়।"}}]},"serviceGroups":[{"id":"engineering","title":{"en":"Engineering","bn":"ইঞ্জিনিয়ারিং"},"lede":{"en":"Software, Linux, Android, and local AI work built around a clear technical problem.","bn":"সফটওয়্যার, Linux, Android ও লোকাল AI কাজ—স্পষ্ট প্রযুক্তিগত সমস্যাকে কেন্দ্র করে।"}},{"id":"operations","title":{"en":"Operations","bn":"পরিচালনা"},"lede":{"en":"Computer, Android, business, and office support that keeps daily work reliable.","bn":"কম্পিউটার, Android, ব্যবসা ও অফিস সহায়তা—দৈনন্দিন কাজ নির্ভরযোগ্য রাখে।"}},{"id":"growth","title":{"en":"Growth","bn":"প্রবৃদ্ধি"},"lede":{"en":"Design, search, and publishing support that makes the work easier to find.","bn":"ডিজাইন, search ও publishing সহায়তা—কাজটি সহজে খুঁজে পাওয়া যায়।"}}],"pages":{"en":{"home":{"title":"Sobuj Miah — Independent Software & AI Systems Engineer","description":"Independent software and AI systems engineer in Savar, Dhaka. Building practical software, web applications, Android and Linux systems, and local AI workflows guided by evidence, privacy, and reliability.","keywords":["Sobuj Miah","independent software engineer","AI systems engineer Bangladesh","web developer Savar","software development Bangladesh","Android Linux systems","local AI engineering","digital systems portfolio"],"eyebrow":"INDEPENDENT SOFTWARE & AI SYSTEMS ENGINEER · SAVAR, DHAKA","headline":"Engineering practical systems for real-world use.","deck":"I build software, web apps, Android and Linux systems, and local AI workflows for practical use.","primary":"Start a conversation","secondary":"Explore the systems"},"about":{"title":"About Sobuj Miah — Software Engineer & Office Administrator","description":"Self-taught software and Linux systems engineer, web developer, and office administrator in Savar, Dhaka. Building Android and Linux tools, websites, and local AI workflows.","keywords":["Sobuj Miah","about Sobuj Miah","software engineer Bangladesh","self-taught engineer","office administrator Dhaka","Linux on Android","self-taught software engineer","Savar Dhaka engineer","autodidact programmer Bangladesh","office administrator and developer"],"eyebrow":"ABOUT · OPERATIONS MEET ENGINEERING","headline":"Operations discipline. Engineering curiosity.","lede":"Someone who can keep the back office moving—and build the tools that make the work clearer.","paragraphs":["I’m Sobuj Miah, an office administrator and self-taught systems builder based in Savar, Dhaka. My professional work has taken me from industrial project sites in Saudi Arabia to the daily administration of an education organisation in Bangladesh.","On project sites, I worked across fire watch, progress reporting, electrical work, and coordination. Accuracy mattered: information had to be collected carefully, checked, and reported clearly.","That same approach now guides my administrative and digital operations work: keep records organised, follow through on details, and improve the workflow where a practical tool can help.","Alongside that work, I have taught myself Linux, Android, and software engineering by building and documenting real systems with an Android phone as my main workstation. I keep measured results separate from experiments and plans."],"principleTitle":"How I work","principle":"Document the work. Verify before reporting. Own the outcome.","factsTitle":"At a glance","educationLabel":"Education","educationValue":"Self-educated","availabilityLabel":"Availability","availabilityValue":"Open to freelance and remote work","experienceLabel":"Experience","experienceValue":"8+ years, self-reported","languagesTitle":"Languages","capabilitiesTitle":"A wide, practical toolkit.","capabilitiesEyebrow":"CAPABILITIES"},"services":{"title":"Services — Software, Linux on Android, Web & Operations","description":"Website development, custom software, Linux on Android and Termux setup, local AI, computer support, SEO, and office administration in Dhaka, Bangladesh.","keywords":["software services Dhaka","website development Bangladesh","Linux on Android setup","Termux setup","local AI setup","computer support Dhaka","SEO services Bangladesh","office administration","hire Linux on Android help","Termux setup service","local AI setup service","freelance developer Dhaka"],"eyebrow":"SERVICES · PRACTICAL SUPPORT","headline":"What can I take off your plate?","lede":"Choose a service to see the work it covers. Scope and deliverables are agreed around your actual workflow.","detailLabel":"Service details","deliverablesLabel":"Typical work","contactLabel":"Discuss this service","backLabel":"All services","faqTitle":"Common questions","faqIntro":"Short answers about scope, platforms, and how a project starts.","faq":[{"question":"Do you set up Linux on Android?","answer":"Yes. I help plan and troubleshoot Termux and Linux-on-Android environments, including Debian, Xfce, Termux:X11, and device-specific graphics paths. I check what the device actually supports before promising a result."},{"question":"Can you build a website for a small business?","answer":"Yes. I plan and build focused, responsive websites with clear content structure, search metadata, and GitHub Pages deployment where it fits."},{"question":"Do you work with clients outside Dhaka?","answer":"Yes. Remote work is available across Bangladesh and internationally. Most projects start with a short call or a written brief."},{"question":"How do you scope a project?","answer":"We agree on the problem, the deliverables, the timeline, and what is out of scope before work starts. Changes are agreed in writing."},{"question":"What is your experience with local AI?","answer":"I build CPU-first local inference setups with llama.cpp and GGUF models on Android and Linux. GPU and NPU paths are only claimed when they have been validated on the specific device."},{"question":"Do you guarantee search rankings?","answer":"No. I handle technical and editorial SEO basics, but rankings depend on competition, content, and search engine decisions."}]},"experience":{"title":"Experience — Office Administration, Coordination & Technical Work","description":"Professional experience in office administration, coordination, electrical work, progress reporting, fire safety, and email marketing in Bangladesh and Saudi Arabia.","keywords":["Sobuj Miah experience","office administrator Dhaka","site coordinator Saudi Arabia","progress reporter","electrician Saudi Arabia","email marketing","office administrator experience","site coordinator experience","electrician experience Saudi Arabia","email marketing experience"],"eyebrow":"EXPERIENCE · BANGLADESH & SAUDI ARABIA","headline":"Eight years of work across two countries.","lede":"From industrial sites to day-to-day office operations, with accuracy and follow-through at the centre.","experienceNote":"Dates reflect my self-reported work history.","summary":"7 roles · 2 countries · 2015 — present"},"projects":{"title":"Projects — Linux on Android, Termux, AI & Software","description":"Public projects by Sobuj Miah: Ternux for Linux on Android with Termux, ADT for ARM64 Android toolchains, LAI for local AI, GGEN, and Songjog.","keywords":["Sobuj Miah projects","Ternux","Linux on Android","Termux Debian","ADT ARM64","LAI local AI","GGEN Flutter","Songjog","Ternux project","ADT toolchain","Songjog app","open source projects Bangladesh"],"eyebrow":"PROJECTS · SOURCE-LINKED","headline":"Built to solve actual constraints.","lede":"A selection of public projects across Android, ARM64 Linux, AI, software tooling, and practical digital work.","repoLabel":"Open repository","statusLabel":"Project boundary","detailsLabel":"Project details","stackLabel":"Stack","highlightsLabel":"What it does","evidenceLabel":"Engineering evidence","overviewLabel":"Overview","roleLabel":"Role","stateLabel":"Status","repoLabelShort":"GitHub"},"research":{"title":"Research & Experiments — Linux on Android, Local AI & ARM64","description":"Engineering research by Sobuj Miah: verified Linux on Android, ARM64 toolchain, and local AI results, plus experimental and unclaimed paths.","keywords":["Linux on Android research","Termux graphics","ARM64 toolchain","llama.cpp Android","local AI research","Vulkan Android","Termux graphics research","ARM64 toolchain research","local AI benchmark Android","Linux on Android experiments"],"eyebrow":"RESEARCH · EVIDENCE BEFORE CLAIMS","headline":"Experiments, with the boundaries in view.","lede":"I document what worked, what failed, and what still needs proof. Experimental paths are not presented as shipped capabilities.","verifiedTitle":"Verified in project evidence","experimentalTitle":"Experimental or still in qualification","plannedTitle":"Not claimed as working","lastReviewed":"Last reviewed November 2026","researchNote":"A result counts as verified only when the device, software build, and test conditions are recorded. Everything else stays labelled as an experiment."},"contact":{"title":"Contact Sobuj Miah — Software, Linux & Operations","description":"Contact Sobuj Miah in Savar, Dhaka for software development, Linux on Android setup, local AI, websites, computer support, or office administration.","keywords":["contact Sobuj Miah","hire software developer Dhaka","freelance engineer Bangladesh","Linux on Android help","website developer contact","Linux on Android consultant","remote developer Bangladesh"],"eyebrow":"CONTACT · SAVAR, DHAKA","headline":"Let’s make the next step practical.","lede":"Share the task, the constraints, and the outcome you need. I’m open to freelance and remote work.","emailLabel":"Email","phoneLabel":"Phone / WhatsApp","telegramLabel":"Telegram","briefTitle":"What to include in a message","brief":["The outcome you need, in plain words.","Your timeline and a rough budget range.","Any device, platform, or workflow constraints."],"responseLabel":"Response time","responseValue":"Usually within one working day (GMT+6)."},"evidence":{"title":"Claims, Evidence & Limits — Sobuj Miah","description":"Public sources, project evidence, and clear claim limits for Sobuj Miah’s portfolio, work history, and service offers.","keywords":["Sobuj Miah evidence","portfolio claims","project sources","Ternux evidence","ADT evidence","LAI evidence","verified results","evidence page"],"eyebrow":"EVIDENCE · SOURCES AND SCOPE","headline":"What the public evidence supports.","lede":"Project descriptions are linked to their public source. Read the supporting detail alongside each project’s current status and limits.","note":"Project evidence is drawn from public repositories and documented project records; it is not an independent audit. Work history is self-reported, and service descriptions are offers rather than completed client outcomes.","limitLabel":"SCOPE / LIMIT","sourceLabel":"Open public source","researchLink":"See verified, experimental, and unclaimed work","factsTitle":"Public repositories at a glance","factsNote":"License, primary language, dates and releases were read from the GitHub API on 24 November 2026. Everything else on this page comes from each project’s own documentation.","colProject":"Project","colLicense":"License","colLanguage":"Language","colCreated":"Created","colPushed":"Last push","colRelease":"Release","licenseCustom":"Custom (see LICENSE)","licenseNone":"None declared — public to read, not licensed for reuse","releaseNone":"no tagged release","releasePre":"pre-release only","claimLabel":"CLAIM","evidenceLabel":"EVIDENCE","liveLabel":"Live site","howTitle":"How to verify a claim","how":["Open the repository linked on each project page.","Compare the claim with the README and the recorded device conditions.","Treat experimental paths as experiments, not shipped features.","Check the license and the last-push date in the table below before depending on a project."]},"systems":{"title":"Systems — Sobuj Miah","description":"Explore the engineering principles, technical foundations, and connected work behind Sobuj Miah's software and AI systems.","keywords":["systems engineering","software architecture","Android Linux systems","local AI systems","engineering ecosystem"],"eyebrow":"SYSTEMS · ENGINEERING ECOSYSTEM","headline":"How the parts connect.","lede":"Explore the foundations, tools, and public work in this engineering ecosystem.","summary":"The CORE map shows how the work connects. Select a node to explore its role and follow its link for details."}},"bn":{"home":{"title":"সবুজ মিয়া — স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী","description":"সাভার, ঢাকার স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম নির্মাতা সবুজ মিয়া। ব্যবহারিক সফটওয়্যার, ওয়েব অ্যাপ্লিকেশন, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম এবং লোকাল এআই নিয়ে কাজ করেন।","keywords":["সবুজ মিয়া","সফটওয়্যার প্রকৌশলী বাংলাদেশ","এআই সিস্টেম নির্মাতা","ওয়েব ডেভেলপার সাভার","সফটওয়্যার ডেভেলপমেন্ট","অ্যান্ড্রয়েড লিনাক্স","লোকাল এআই","ডিজিটাল সিস্টেম"],"eyebrow":"স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী · সাভার, ঢাকা","headline":"বাস্তব জীবনের কাজে লাগে—এমন সিস্টেম নির্মাণ।","deck":"ব্যবহারিক প্রয়োজনে সফটওয়্যার, ওয়েব অ্যাপ, অ্যান্ড্রয়েড-লিনাক্স সিস্টেম ও লোকাল এআই কর্মপ্রবাহ তৈরি করি।","primary":"কাজ নিয়ে কথা বলুন","secondary":"সিস্টেমের পরিচয় দেখুন"},"about":{"title":"সবুজ মিয়া সম্পর্কে — স্বশিক্ষিত সফটওয়্যার নির্মাতা ও ওয়েব ডেভেলপার","description":"সবুজ মিয়া (Sobuj Miah) সাভার, ঢাকার একজন স্বশিক্ষিত সফটওয়্যার নির্মাতা ও ওয়েব ডেভেলপার। Android, Termux, Linux, লোকাল এআই এবং অফিস পরিচালনার বাস্তব কাজ ও প্রকল্পের পরিচিতি।","keywords":["সবুজ মিয়া পরিচিতি","Sobuj Miah profile","স্বশিক্ষিত সফটওয়্যার ডেভেলপার","ওয়েব ডেভেলপার বাংলাদেশ","অ্যান্ড্রয়েডে লিনাক্স","Termux","লোকাল এআই","সাভার ঢাকা"],"eyebrow":"পরিচিতি · পরিচালনা ও প্রকৌশল","headline":"পরিচালনার শৃঙ্খলা। প্রকৌশলের কৌতূহল।","lede":"দাপ্তরিক কাজ সামলানোর পাশাপাশি কাজকে সহজ করে এমন টুলও তৈরি করি।","paragraphs":["আমি সবুজ মিয়া—ঢাকার সাভারে বসবাসকারী একজন অফিস প্রশাসক ও স্বশিক্ষিত সিস্টেম নির্মাতা। সৌদি আরবের শিল্প প্রকল্পের সাইট থেকে বাংলাদেশের একটি শিক্ষা প্রতিষ্ঠানের দৈনন্দিন প্রশাসনিক কাজ—দুই ধরনের পরিবেশেই কাজ করেছি।","প্রকল্প সাইটে অগ্নিনিরাপত্তা পর্যবেক্ষণ, অগ্রগতি প্রতিবেদন, বৈদ্যুতিক কাজ ও সমন্বয়ের দায়িত্ব ছিল। নির্ভুলতা জরুরি ছিল: তথ্য যত্ন করে সংগ্রহ, যাচাই এবং পরিষ্কারভাবে জানাতে হতো।","একই পদ্ধতি এখন আমার প্রশাসনিক ও ডিজিটাল পরিচালনার কাজে অনুসরণ করি: নথি গুছিয়ে রাখা, কাজের খুঁটিনাটি শেষ করা, আর ব্যবহারিক টুলে workflow সহজ করা।","এর পাশাপাশি অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করে বাস্তব সিস্টেম তৈরি ও নথিবদ্ধ করতে করতে লিনাক্স, অ্যান্ড্রয়েড ও সফটওয়্যার প্রকৌশল শিখেছি। মাপা ফলাফলকে পরীক্ষা-নিরীক্ষা ও ভবিষ্যৎ পরিকল্পনা থেকে আলাদা রাখি।"],"principleTitle":"কাজের নীতি","principle":"কাজ নথিবদ্ধ করি। রিপোর্টের আগে যাচাই করি। ফলাফলের দায় নিই।","factsTitle":"সংক্ষেপে","educationLabel":"শিক্ষা","educationValue":"স্বশিক্ষিত","availabilityLabel":"কাজের সুযোগ","availabilityValue":"ফ্রিল্যান্স ও রিমোট কাজের জন্য উন্মুক্ত","experienceLabel":"অভিজ্ঞতা","experienceValue":"৮ বছরের বেশি, স্ব-প্রতিবেদিত","languagesTitle":"ভাষা","capabilitiesTitle":"ব্যবহারিক দক্ষতার বিস্তৃত পরিসর।","capabilitiesEyebrow":"দক্ষতা"},"services":{"title":"সফটওয়্যার, ওয়েবসাইট ও Linux সেটআপ সেবা — সবুজ মিয়া","description":"বাংলাদেশে ওয়েবসাইট তৈরি, কাস্টম সফটওয়্যার, Android-এ Termux ও Linux সেটআপ, লোকাল এআই, কম্পিউটার সহায়তা, এসইও এবং অফিস পরিচালনার ব্যবহারিক সেবা।","keywords":["ওয়েবসাইট তৈরি বাংলাদেশ","ওয়েব ডেভেলপমেন্ট ঢাকা","কাস্টম সফটওয়্যার ডেভেলপমেন্ট","Termux Linux সেটআপ","অ্যান্ড্রয়েডে Debian সেটআপ","লোকাল এআই সেটআপ","কম্পিউটার সার্ভিস","টেকনিক্যাল এসইও","অফিস প্রশাসন সেবা"],"eyebrow":"সেবা · ব্যবহারিক সহায়তা","headline":"কোন কাজের দায়িত্ব আমি নিতে পারি?","lede":"কাজের ধরন জানতে প্রতিটি সেবা দেখুন। আপনার workflow অনুযায়ী পরিধি ও deliverable ঠিক হবে।","detailLabel":"সেবার বিবরণ","deliverablesLabel":"যে কাজগুলো করা যায়","contactLabel":"এই সেবা নিয়ে কথা বলুন","backLabel":"সব সেবা","faqTitle":"সাধারণ প্রশ্ন","faqIntro":"scope, platform এবং কাজ কীভাবে শুরু হয়—সংক্ষিপ্ত উত্তর।","faq":[{"question":"আপনি কি Android-এ Linux setup করে দেন?","answer":"হ্যাঁ। Termux ও Linux-on-Android environment—Debian, Xfce, Termux:X11 এবং ডিভাইসভিত্তিক graphics path—পরিকল্পনা ও troubleshooting করি। ফলাফলের আগে ডিভাইস আসলে কী সমর্থন করে তা যাচাই করি।"},{"question":"ছোট ব্যবসার জন্য ওয়েবসাইট বানাবেন?","answer":"হ্যাঁ। স্পষ্ট content structure, responsive layout, search metadata এবং প্রযোজ্য হলে GitHub Pages deployment-সহ লক্ষ্যভিত্তিক ওয়েবসাইট পরিকল্পনা ও তৈরি করি।"},{"question":"ঢাকার বাইরের client-এর সঙ্গে কাজ করেন?","answer":"হ্যাঁ। বাংলাদেশ ও বিদেশে remote কাজ করি। বেশিরভাগ কাজ একটি সংক্ষিপ্ত call বা লিখিত brief দিয়ে শুরু হয়।"},{"question":"প্রকল্পের scope কীভাবে ঠিক হয়?","answer":"কাজ শুরুর আগে সমস্যা, deliverable, সময়সীমা এবং কোন কাজ scope-এর বাইরে তা নির্ধারণ করি। পরিবর্তন লিখিতভাবে নিশ্চিত হয়।"},{"question":"লোকাল AI-তে আপনার অভিজ্ঞতা কী?","answer":"Android ও Linux-এ llama.cpp ও GGUF model দিয়ে CPU-first local inference setup করি। GPU ও NPU path নির্দিষ্ট ডিভাইসে যাচাই না হলে দাবি করি না।"},{"question":"search ranking-এর নিশ্চয়তা দেবেন?","answer":"না। technical ও editorial SEO-এর মৌলিক বিষয়গুলো দেখি; ranking প্রতিযোগিতা, content এবং search engine-এর সিদ্ধান্তের ওপর নির্ভর করে।"}]},"experience":{"title":"কাজের অভিজ্ঞতা — অফিস প্রশাসন, সমন্বয় ও প্রযুক্তিগত কাজ","description":"সবুজ মিয়ার বাংলাদেশ ও সৌদি আরবে অফিস প্রশাসন, সাইট সমন্বয়, অগ্রগতি প্রতিবেদন, বৈদ্যুতিক কাজ, অগ্নিনিরাপত্তা এবং ডিজিটাল পরিচালনার অভিজ্ঞতা।","keywords":["সবুজ মিয়ার অভিজ্ঞতা","অফিস প্রশাসক ঢাকা","সাইট সমন্বয়কারী সৌদি আরব","অগ্রগতি প্রতিবেদক","ইলেকট্রিশিয়ান সৌদি আরব","ইমেইল মার্কেটিং","অফিস প্রশাসকের অভিজ্ঞতা","সাইট সমন্বয়কারীর অভিজ্ঞতা","সৌদি আরবে কাজের অভিজ্ঞতা"],"eyebrow":"অভিজ্ঞতা · বাংলাদেশ ও সৌদি আরব","headline":"দুই দেশে আট বছরের কাজের অভিজ্ঞতা।","lede":"শিল্প প্রকল্প সাইট থেকে দৈনন্দিন অফিস পরিচালনা—কাজের কেন্দ্রে নির্ভুলতা ও follow-through।","experienceNote":"তারিখগুলো আমার দেওয়া কাজের ইতিহাস অনুযায়ী।","summary":"৭টি দায়িত্ব · ২টি দেশ · ২০১৫ — বর্তমান"},"projects":{"title":"প্রযুক্তি প্রকল্প — Ternux, LAI, ADT ও Android সফটওয়্যার","description":"সবুজ মিয়ার তৈরি ও নথিবদ্ধ প্রযুক্তি প্রকল্প: Termux-এ Android Linux workstation Ternux, llama.cpp-ভিত্তিক লোকাল AI-এর LAI, ARM64 toolchain ADT এবং অন্যান্য সফটওয়্যার।","keywords":["Ternux প্রকল্প","Android Linux workstation","Termux Debian","LAI লোকাল এআই","ADT ARM64 toolchain","GGEN Flutter","Songjog ব্যবসার হিসাব অ্যাপ","সবুজ মিয়ার GitHub প্রকল্প"],"eyebrow":"প্রকল্প · সোর্স-লিংকসহ","headline":"বাস্তব সীমাবদ্ধতা মেটাতে তৈরি।","lede":"অ্যান্ড্রয়েড, ARM64 লিনাক্স, এআই, সফটওয়্যার টুল এবং ব্যবহারিক ডিজিটাল কাজের কয়েকটি পাবলিক প্রকল্প।","repoLabel":"Repository দেখুন","statusLabel":"প্রকল্পের সীমা","detailsLabel":"প্রকল্পের বিবরণ","stackLabel":"Stack","highlightsLabel":"যা করে","evidenceLabel":"প্রকৌশলগত প্রমাণ","overviewLabel":"সংক্ষিপ্ত বিবরণ","roleLabel":"দায়িত্ব","stateLabel":"অবস্থা","repoLabelShort":"GitHub"},"research":{"title":"প্রযুক্তি গবেষণা ও পরীক্ষা — Android Linux, Termux ও লোকাল AI","description":"Android ফোনে Linux desktop, Termux graphics, ARM64 toolchain, llama.cpp ও লোকাল এআই নিয়ে সবুজ মিয়ার বাস্তব পরীক্ষা, যাচাইকৃত ফল এবং সীমাবদ্ধতা।","keywords":["অ্যান্ড্রয়েডে লিনাক্স গবেষণা","Termux graphics","Android Vulkan","ARM64 Linux toolchain","llama.cpp Android","লোকাল এআই পরীক্ষা"],"eyebrow":"গবেষণা · দাবির আগে প্রমাণ","headline":"সীমা স্পষ্ট রেখে পরীক্ষা করি।","lede":"কী কাজ করেছে, কোথায় ব্যর্থ হয়েছে, আর কী এখনো প্রমাণ করা বাকি—সব নথিবদ্ধ করি। পরীক্ষামূলক পথকে তৈরি পণ্য বলে দেখাই না।","verifiedTitle":"প্রকল্পে যাচাই করা","experimentalTitle":"পরীক্ষামূলক বা যাচাই চলছে","plannedTitle":"কাজ করছে বলে দাবি করা হয় না","lastReviewed":"শেষ পর্যালোচনা নভেম্বর ২০২৬","researchNote":"কোনো ফলাফল তখনই যাচাইকৃত গণ্য হয় যখন ডিভাইস, software build ও test condition লিপিবদ্ধ থাকে। বাকি সব পরীক্ষা হিসেবে চিহ্নিত থাকে।"},"contact":{"title":"সবুজ মিয়ার সঙ্গে যোগাযোগ — সফটওয়্যার ও ওয়েব ডেভেলপমেন্ট","description":"ওয়েবসাইট তৈরি, কাস্টম সফটওয়্যার, Android-এ Linux ও Termux সেটআপ, লোকাল AI বা ডিজিটাল সহায়তার কাজ নিয়ে সাভার, ঢাকার সবুজ মিয়ার সঙ্গে যোগাযোগ করুন।","keywords":["সবুজ মিয়া যোগাযোগ","ওয়েব ডেভেলপার নিয়োগ","সফটওয়্যার ডেভেলপার বাংলাদেশ","ওয়েবসাইট তৈরি ঢাকা","Termux Linux সহায়তা","Android Linux setup"],"eyebrow":"যোগাযোগ · সাভার, ঢাকা","headline":"পরবর্তী ধাপটা বাস্তবসম্মত করি।","lede":"কাজটি, সীমাবদ্ধতা এবং আপনার দরকারি ফলাফলটি জানান। ফ্রিল্যান্স ও রিমোট কাজের জন্য আমি উন্মুক্ত।","emailLabel":"ইমেইল","phoneLabel":"ফোন / হোয়াটসঅ্যাপ","telegramLabel":"টেলিগ্রাম","briefTitle":"বার্তায় কী লিখবেন","brief":["আপনার দরকারি ফলাফল—সহজ ভাষায়।","আপনার সময়সীমা ও বাজেটের ধারণা।","ডিভাইস, platform বা workflow-এর সীমাবদ্ধতা।"],"responseLabel":"সাড়ার সময়","responseValue":"সাধারণত এক কর্মদিবসের মধ্যে (GMT+6)।"},"evidence":{"title":"দাবি, প্রমাণ ও সীমাবদ্ধতা — সবুজ মিয়া","description":"সবুজ মিয়ার পোর্টফোলিওর দাবির পাশে পাবলিক সোর্স, প্রকল্পের প্রমাণ এবং কাজের ইতিহাস ও সেবার সীমা।","keywords":["সবুজ মিয়ার প্রমাণ","পোর্টফোলিওর দাবি","প্রকল্পের সোর্স","Ternux প্রমাণ","ADT প্রমাণ","LAI প্রমাণ","যাচাইকৃত ফলাফল"],"eyebrow":"প্রমাণ · সোর্স ও কাজের পরিধি","headline":"পাবলিক প্রমাণে যা সমর্থিত।","lede":"প্রকল্পের বিবরণের সঙ্গে পাবলিক সোর্স যুক্ত আছে। প্রতিটি প্রকল্পের বর্তমান অবস্থা ও সীমার সঙ্গে প্রমাণ মিলিয়ে দেখুন।","note":"প্রকল্পের প্রমাণ পাবলিক repository ও নথিবদ্ধ প্রকল্পের তথ্য থেকে নেওয়া; এটি স্বাধীন audit নয়। কাজের ইতিহাস স্ব-প্রতিবেদিত, আর সেবার বিবরণ ভবিষ্যৎ কাজের প্রস্তাব—সম্পন্ন client outcome নয়।","limitLabel":"পরিধি / সীমা","sourceLabel":"পাবলিক সোর্স দেখুন","researchLink":"যাচাইকৃত, পরীক্ষামূলক ও অদাবিকৃত কাজ দেখুন","factsTitle":"এক নজরে পাবলিক রিপোজিটরি","factsNote":"লাইসেন্স, মূল ভাষা, তারিখ ও রিলিজ GitHub API থেকে ২৪ নভেম্বর ২০২৬-এ পড়া হয়েছে। এই পৃষ্ঠার বাকি সব তথ্য প্রতিটি প্রকল্পের নিজস্ব ডকুমেন্টেশন থেকে।","colProject":"প্রকল্প","colLicense":"লাইসেন্স","colLanguage":"ভাষা","colCreated":"শুরু","colPushed":"শেষ push","colRelease":"রিলিজ","licenseCustom":"কাস্টম (LICENSE দেখুন)","licenseNone":"ঘোষিত নয় — পড়ার জন্য পাবলিক, পুনর্ব্যবহারের লাইসেন্স নেই","releaseNone":"কোনো ট্যাগ করা রিলিজ নেই","releasePre":"শুধু প্রি-রিলিজ","claimLabel":"দাবি","evidenceLabel":"প্রমাণ","liveLabel":"লাইভ সাইট","howTitle":"কীভাবে দাবি যাচাই করবেন","how":["প্রতিটি প্রকল্পের পৃষ্ঠায় দেওয়া repository খুলুন।","দাবির সঙ্গে README এবং লিপিবদ্ধ ডিভাইসের শর্ত মিলিয়ে দেখুন।","পরীক্ষামূলক পথকে পরীক্ষা হিসেবে দেখুন, চালু feature হিসেবে নয়।","কোনো প্রকল্পের উপর নির্ভর করার আগে নিচের ছকে লাইসেন্স ও শেষ push-এর তারিখ দেখে নিন।"]},"systems":{"title":"সিস্টেম — সবুজ মিয়া","description":"সবুজ মিয়ার সফটওয়্যার ও এআই সিস্টেমের প্রযুক্তিগত ভিত্তি, প্রকৌশল নীতি এবং পারস্পরিক সম্পর্কের পরিচয়।","keywords":["সিস্টেম প্রকৌশল","সফটওয়্যার স্থাপত্য","অ্যান্ড্রয়েড লিনাক্স সিস্টেম","লোকাল এআই সিস্টেম","প্রযুক্তিগত ইকোসিস্টেম"],"eyebrow":"সিস্টেম · প্রকৌশল ইকোসিস্টেম","headline":"বিভিন্ন অংশের পারস্পরিক সম্পর্ক।","lede":"প্রকৌশল ইকোসিস্টেমের ভিত্তি, উপকরণ ও প্রকাশ্য কাজের সম্পর্ক দেখুন।","summary":"CORE মানচিত্রে কাজগুলোর সম্পর্ক দেখানো হয়েছে। কোনো নোড নির্বাচন করে তার ভূমিকা ও বিস্তারিত জানুন।"}}},"services":[{"slug":"web-development","icon":"web","group":"engineering","title":{"en":"Website Development","bn":"ওয়েবসাইট ডেভেলপমেন্ট"},"summary":{"en":"Fast, responsive websites that explain the work and make the next step clear.","bn":"দ্রুত, responsive ওয়েবসাইট—যা কাজটি পরিষ্কারভাবে তুলে ধরে এবং পরবর্তী পদক্ষেপ সহজ করে।"},"detail":{"en":"Plan and build a focused website for a person, service, or small organisation. Work can include content structure, responsive layouts, accessible interactions, search metadata, and GitHub Pages deployment.","bn":"ব্যক্তি, সেবা বা ছোট প্রতিষ্ঠানের জন্য লক্ষ্যভিত্তিক ওয়েবসাইট পরিকল্পনা ও তৈরি। কাজের মধ্যে content structure, responsive layout, accessible interaction, search metadata এবং GitHub Pages deployment থাকতে পারে।"},"keywords":["website development Dhaka","responsive website","portfolio website","GitHub Pages","SEO metadata","static site","website development Bangladesh","GitHub Pages hosting","portfolio website design","landing page","technical SEO audit","Core Web Vitals","bilingual website","ওয়েবসাইট তৈরি","ওয়েবসাইট ডেভেলপমেন্ট বাংলাদেশ","বাংলা ওয়েবসাইট","ওয়েব ডিজাইন ঢাকা"],"deliverables":{"en":["Page and navigation structure","Responsive implementation","Page titles, descriptions, and social metadata","Build and deployment guidance"],"bn":["পেজ ও navigation structure","Responsive implementation","পেজের title, description ও social metadata","Build ও deployment নির্দেশনা"]},"metaTitle":{"bn":"ওয়েবসাইট তৈরি ও ডেভেলপমেন্ট — বাংলাদেশ"},"metaDescription":{"bn":"বাংলাদেশে ব্যক্তি, সেবা ও ছোট প্রতিষ্ঠানের জন্য responsive ওয়েবসাইট তৈরি। পরিষ্কার content, mobile-friendly design, বাংলা ও ইংরেজি পেজ, search metadata এবং deployment—প্রয়োজন অনুযায়ী।"}},{"slug":"software-development","icon":"software","group":"engineering","title":{"en":"Custom Software Development","bn":"কাস্টম সফটওয়্যার ডেভেলপমেন্ট"},"summary":{"en":"Small, purpose-built software and workflow tools around a clearly defined need.","bn":"স্পষ্ট প্রয়োজনকে কেন্দ্র করে ছোট, নির্দিষ্ট সফটওয়্যার ও workflow tool।"},"detail":{"en":"Shape a problem into a practical software feature, prototype, or internal tool. Requirements, supported platforms, data boundaries, and what is not included are made explicit before implementation.","bn":"সমস্যাকে ব্যবহারিক software feature, prototype বা internal tool-এ রূপ দেওয়া। implementation-এর আগে requirement, supported platform, data boundary এবং কোন কাজ scope-এর বাইরে তা স্পষ্ট করা হয়।"},"keywords":["custom software Bangladesh","workflow tool","prototype","internal tool","workflow automation","prototype to production","Flutter app development","desktop application","CLI tool development","কাস্টম সফটওয়্যার","সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ","Android app development","Flutter developer"],"deliverables":{"en":["Requirements and feature scope","Prototype or focused implementation","Source and operating instructions","Checks for the agreed workflow"],"bn":["Requirement ও feature scope","Prototype বা লক্ষ্যভিত্তিক implementation","Source code ও ব্যবহার নির্দেশনা","নির্ধারিত workflow-এর check"]},"metaTitle":{"bn":"কাস্টম সফটওয়্যার ডেভেলপমেন্ট — সবুজ মিয়া"},"metaDescription":{"bn":"নির্দিষ্ট সমস্যা সমাধানের জন্য ছোট সফটওয়্যার, workflow tool, prototype ও Android বা desktop application তৈরি। কাজ শুরুর আগে requirement, platform ও deliverable নির্ধারণ করা হয়।"}},{"slug":"computer-support","icon":"computer","group":"operations","title":{"en":"Computer Support","bn":"কম্পিউটার সহায়তা"},"summary":{"en":"Practical diagnosis and setup help for everyday computer and office workflows.","bn":"দৈনন্দিন কম্পিউটার ও অফিস workflow-এর ব্যবহারিক diagnosis এবং setup সহায়তা।"},"detail":{"en":"Troubleshoot common operating-system, software, file-management, and office-application problems. The work starts from observed symptoms and ends with clear notes on what was changed and how to verify it.","bn":"সাধারণ operating-system, software, file management এবং office application-এর সমস্যা খুঁজে সমাধান করা। লক্ষণ পর্যবেক্ষণ দিয়ে কাজ শুরু হয়; কী বদলানো হয়েছে এবং কীভাবে যাচাই করবেন—তা লিখে শেষ হয়।"},"keywords":["computer support Dhaka","PC troubleshooting","office computer setup","virus removal","hardware upgrade","Windows and Linux support","printer and network setup","কম্পিউটার সার্ভিস সাভার","কম্পিউটার সমস্যা সমাধান","Windows Linux support"],"deliverables":{"en":["Issue triage and reproduction notes","Setup or configuration assistance","File and office workflow guidance","Clear handover notes"],"bn":["সমস্যা বাছাই ও পুনরায় দেখার নোট","Setup বা configuration সহায়তা","ফাইল ও অফিস workflow নির্দেশনা","পরিষ্কার handover note"]},"metaTitle":{"bn":"কম্পিউটার সমস্যা সমাধান ও সেটআপ — সাভার, ঢাকা"},"metaDescription":{"bn":"Windows ও Linux কম্পিউটার, software, file management এবং office application-এর সাধারণ সমস্যা নির্ণয় ও ব্যবহারিক setup সহায়তা।"}},{"slug":"android-support","icon":"android","group":"operations","title":{"en":"Android Support","bn":"অ্যান্ড্রয়েড সহায়তা"},"summary":{"en":"Device, app, and mobile-workflow troubleshooting with clear limits and consent.","bn":"স্পষ্ট সীমা ও সম্মতিসহ ডিভাইস, অ্যাপ এবং mobile workflow-এর সমস্যা সমাধান।"},"detail":{"en":"Help diagnose Android application and device-workflow issues, organise files and settings for a task, or assess a phone-based development setup. Any device change is discussed first and kept within the agreed scope.","bn":"অ্যান্ড্রয়েড অ্যাপ ও device workflow-এর সমস্যা diagnosis, কাজের জন্য ফাইল ও setting গুছানো, অথবা ফোনভিত্তিক development setup পর্যালোচনায় সহায়তা। ডিভাইসে পরিবর্তনের আগে আলোচনা হয় এবং তা নির্ধারিত scope-এ সীমিত থাকে।"},"keywords":["Android support","phone troubleshooting","Android setup","Android storage cleanup","Termux installation help","developer mode setup","mobile Linux setup","Android ফোন সেটআপ","অ্যান্ড্রয়েড সমস্যা সমাধান","Termux setup help","Android developer setup"],"deliverables":{"en":["Scoped troubleshooting","App and workflow setup notes","Compatibility findings","A repeatable checklist"],"bn":["নির্ধারিত সীমায় troubleshooting","অ্যাপ ও workflow setup note","সামঞ্জস্যের ফলাফল","পুনরায় ব্যবহারযোগ্য checklist"]},"metaTitle":{"bn":"Android ফোন ও অ্যাপ সেটআপ সহায়তা — বাংলাদেশ"},"metaDescription":{"bn":"Android ফোন, application, storage, developer settings এবং mobile workflow-এর সমস্যা নির্ণয় ও setup সহায়তা; পরিবর্তনের আগে কাজের সীমা নিশ্চিত করা হয়।"}},{"slug":"business-technology","icon":"business","group":"operations","title":{"en":"Business Technology","bn":"ব্যবসায়িক প্রযুক্তি"},"summary":{"en":"Connect a real office workflow to the right tools, records, and handover process.","bn":"বাস্তব অফিস workflow-কে উপযুক্ত tool, record ও handover পদ্ধতির সঙ্গে যুক্ত করা।"},"detail":{"en":"Review a recurring business task and find a manageable way to organise it with available digital tools. The aim is reliable follow-through and understandable records—not adding technology for its own sake.","bn":"বারবার করা ব্যবসায়িক কাজ পর্যালোচনা করে বিদ্যমান digital tool দিয়ে কীভাবে গুছিয়ে নেওয়া যায় তা খোঁজা। লক্ষ্য নির্ভরযোগ্য follow-through ও বোঝার মতো record—শুধু প্রযুক্তি যোগ করা নয়।"},"keywords":["business technology","office workflow","digital records","document digitisation","small business automation","Google Workspace setup","spreadsheet systems","ব্যবসায়িক প্রযুক্তি","অফিস workflow","ডিজিটাল রেকর্ড","ছোট ব্যবসার automation"],"deliverables":{"en":["Workflow map and friction points","Tool and record structure","Simple automation where appropriate","Staff-facing instructions"],"bn":["Workflow map ও বাধার জায়গা","Tool ও record structure","প্রযোজ্য হলে সহজ automation","ব্যবহারকারীর জন্য নির্দেশনা"]},"metaTitle":{"bn":"ব্যবসায়িক প্রযুক্তি ও ডিজিটাল ওয়ার্কফ্লো"},"metaDescription":{"bn":"ছোট ব্যবসা ও অফিসের নথি, spreadsheet, digital record এবং দৈনন্দিন কাজকে উপযুক্ত software tool দিয়ে গুছিয়ে নেওয়ার সহায়তা।"}},{"slug":"graphics-design","icon":"design","group":"growth","title":{"en":"Graphics Design","bn":"গ্রাফিক্স ডিজাইন"},"summary":{"en":"Clear promotional graphics built for a specific audience and channel.","bn":"নির্দিষ্ট দর্শক ও প্রচারমাধ্যমের জন্য পরিষ্কার promotional graphic।"},"detail":{"en":"Create practical social and promotional graphics with a clear message, consistent layout, and delivery sizes suited to the selected channel. Visual assets and copy are reviewed together so the final material is ready to use.","bn":"স্পষ্ট বার্তা, সঙ্গত layout এবং বেছে নেওয়া channel অনুযায়ী মাপসহ ব্যবহারিক social ও promotional graphic তৈরি। চূড়ান্ত উপকরণ ব্যবহারের উপযোগী করতে visual asset ও copy একসঙ্গে পর্যালোচনা করা হয়।"},"keywords":["graphics design Bangladesh","social media graphics","promotional design","brand identity","poster design","thumbnail design","vector logo","গ্রাফিক্স ডিজাইন বাংলাদেশ","সোশ্যাল মিডিয়া পোস্ট ডিজাইন","পোস্টার ডিজাইন","প্রচারমূলক ডিজাইন"],"deliverables":{"en":["Campaign or post graphics","Channel-ready exports","Reusable layout variants","Basic visual consistency notes"],"bn":["Campaign বা post graphic","Channel-উপযোগী export","পুনরায় ব্যবহারযোগ্য layout variant","মৌলিক visual consistency note"]},"metaTitle":{"bn":"সামাজিক মাধ্যম ও প্রচারের গ্রাফিক্স ডিজাইন"},"metaDescription":{"bn":"সামাজিক মাধ্যম, পোস্টার, প্রচার এবং অনলাইন প্রকাশনার জন্য পরিষ্কার layout ও নির্দিষ্ট বার্তাভিত্তিক গ্রাফিক্স তৈরি।"}},{"slug":"office-administration","icon":"office","group":"operations","title":{"en":"Office Administration","bn":"অফিস প্রশাসন"},"summary":{"en":"Reliable back-office support for records, documents, registration, and coordination.","bn":"Record, document, registration ও সমন্বয়ে নির্ভরযোগ্য দাপ্তরিক সহায়তা।"},"detail":{"en":"Support recurring administrative work such as document processing, filing, registration records, inbox follow-up, scheduling, and coordination. Access and handling stay limited to the records and tools required for the agreed task.","bn":"Document processing, filing, registration record, inbox follow-up, scheduling এবং coordination-এর মতো নিয়মিত প্রশাসনিক কাজে সহায়তা। access ও তথ্যের ব্যবহার নির্ধারিত কাজের প্রয়োজনীয় record ও tool-এ সীমিত থাকে।"},"keywords":["office administrator","document processing","records management Dhaka","office coordination","filing system","email correspondence","meeting scheduling","অফিস প্রশাসন সাভার","ডকুমেন্ট ম্যানেজমেন্ট","অফিস সমন্বয়","রেকর্ড সংরক্ষণ"],"deliverables":{"en":["Document preparation and filing","Registration and record updates","Inbox and schedule follow-up","Coordination and status summaries"],"bn":["Document প্রস্তুতি ও filing","Registration ও record update","Inbox ও schedule follow-up","সমন্বয় ও কাজের অবস্থা সংক্ষেপ"]},"metaTitle":{"bn":"অফিস প্রশাসন ও ডকুমেন্ট পরিচালনা"},"metaDescription":{"bn":"ফাইল, নথি, registration record, scheduling, inbox follow-up এবং অফিস সমন্বয়ের নিয়মিত কাজে নির্ভরযোগ্য প্রশাসনিক সহায়তা।"}},{"slug":"data-entry","icon":"data","group":"operations","title":{"en":"Data Entry & Data Work","bn":"ডেটা এন্ট্রি ও ডেটা-সংক্রান্ত কাজ"},"summary":{"en":"Careful entry, cleanup, digitisation, and structured records with checks.","bn":"যাচাইসহ সতর্ক data entry, পরিষ্কারকরণ, digitisation ও structured record।"},"detail":{"en":"Enter or convert information into a clear structure, clean inconsistencies without hiding source values, and check a sample or full set according to the agreed requirements. Reporting experience informs a verify-before-submit workflow.","bn":"তথ্যকে পরিষ্কার structure-এ আনা, মূল তথ্য আড়াল না করে অসঙ্গতি পরিষ্কার করা, এবং নির্ধারিত শর্ত অনুযায়ী sample বা পুরো dataset যাচাই করা। অগ্রগতি প্রতিবেদনের অভিজ্ঞতা থেকে submit-এর আগে যাচাইয়ের পদ্ধতি অনুসরণ করি।"},"keywords":["data entry","data cleanup","spreadsheet","digitisation","Excel data entry","data formatting","CRM data entry","Bangla and English typing","ডেটা এন্ট্রি বাংলাদেশ","বাংলা ইংরেজি টাইপিং","ডেটা পরিষ্কার","স্প্রেডশিট কাজ"],"deliverables":{"en":["Structured spreadsheet or records","Data cleanup and format conversion","Validation notes and exceptions","Progress reporting"],"bn":["গুছানো spreadsheet বা record","Data cleanup ও format conversion","যাচাইয়ের নোট ও ব্যতিক্রম","অগ্রগতি প্রতিবেদন"]},"metaTitle":{"bn":"ডেটা এন্ট্রি, Excel ও তথ্য গুছানোর কাজ"},"metaDescription":{"bn":"বাংলা ও ইংরেজি ডেটা এন্ট্রি, spreadsheet formatting, তথ্য পরিষ্কার, digitisation এবং জমা দেওয়ার আগে record যাচাই।"}},{"slug":"digital-marketing","icon":"marketing","group":"growth","title":{"en":"SEO & Digital Operations","bn":"এসইও ও ডিজিটাল পরিচালনা"},"summary":{"en":"Search-friendly content updates and steady social or email operations.","bn":"Search-উপযোগী content update এবং নিয়মিত social বা email পরিচালনা।"},"detail":{"en":"Maintain website content, page metadata, and social or email publishing workflows. SEO work focuses on technical and editorial basics; search positions and traffic outcomes are not guaranteed.","bn":"ওয়েবসাইটের content, page metadata এবং social বা email publishing workflow গুছিয়ে রাখা। SEO-তে technical ও editorial-এর মৌলিক বিষয়গুলো দেখা হয়; search ranking বা traffic-এর নিশ্চয়তা দেওয়া হয় না।"},"keywords":["SEO Dhaka","digital marketing","email marketing","social media management","keyword research","on-page SEO","local SEO Bangladesh","content optimisation","বাংলা SEO","টেকনিক্যাল SEO বাংলাদেশ","ওয়েবসাইট SEO","ডিজিটাল কনটেন্ট","অন-পেজ SEO"],"deliverables":{"en":["Page title and description review","Content updates and publishing checklist","Social page and group support","Email list and campaign coordination"],"bn":["Page title ও description পর্যালোচনা","Content update ও publishing checklist","Social page ও group সহায়তা","Email list ও campaign coordination"]},"metaTitle":{"bn":"টেকনিক্যাল SEO ও ডিজিটাল কনটেন্ট পরিচালনা"},"metaDescription":{"bn":"ওয়েবসাইটের page title, description, বাংলা কনটেন্ট, internal link এবং social বা email publishing workflow গুছিয়ে দেওয়া। সার্চ র‍্যাঙ্কিংয়ের নিশ্চয়তা দেওয়া হয় না।"}},{"slug":"linux-systems","icon":"linux","group":"engineering","title":{"en":"Linux & Android Workstation Setup","bn":"লিনাক্স ও অ্যান্ড্রয়েড ওয়ার্কস্টেশন সেটআপ"},"summary":{"en":"Linux environments and phone-based workstations configured for a defined device and task.","bn":"নির্দিষ্ট ডিভাইস ও কাজ অনুযায়ী Linux environment এবং ফোনভিত্তিক workstation setup।"},"detail":{"en":"Plan or troubleshoot Termux and Linux-on-Android environments, desktop sessions, developer tools, and graphics compatibility. Capabilities depend on the device and software stack; installation and graphics results are checked rather than assumed.","bn":"Termux ও Android-এ Linux environment, desktop session, developer tool এবং graphics compatibility পরিকল্পনা বা troubleshooting। সক্ষমতা ডিভাইস ও software stack-এর ওপর নির্ভরশীল; installation ও graphics ফল অনুমান না করে যাচাই করা হয়।"},"keywords":["Linux on Android","Termux","Debian","Termux:X11","PRoot","Linux workstation","proot-distro","ARM64 Linux","Linux desktop setup","open source tooling","shell scripting","অ্যান্ড্রয়েডে লিনাক্স সেটআপ","Termux Linux setup","Termux Debian setup","Android Linux desktop","PRoot Debian"],"deliverables":{"en":["Device and requirement assessment","Scoped setup or repair plan","Repeatable commands and diagnostics","Verified compatibility notes"],"bn":["ডিভাইস ও requirement মূল্যায়ন","নির্ধারিত setup বা repair plan","পুনরায় চালানোর command ও diagnostic","যাচাইকৃত compatibility note"]},"metaTitle":{"bn":"Android-এ Linux ও Termux সেটআপ সেবা"},"metaDescription":{"bn":"Android ফোনে Termux, Debian, PRoot, Xfce desktop ও Termux:X11 setup এবং troubleshooting। graphics ও hardware support ডিভাইস অনুযায়ী পরীক্ষা করা হয়।"}},{"slug":"local-ai","icon":"ai","group":"engineering","title":{"en":"Local AI & LLM Setup","bn":"লোকাল এআই ও এলএলএম সেটআপ"},"summary":{"en":"Private, device-local AI experiments with hardware limits documented up front.","bn":"হার্ডওয়্যারের সীমা আগে নথিবদ্ধ করে ব্যক্তিগত, device-local AI পরীক্ষা।"},"detail":{"en":"Assess a local inference use case, choose an appropriate model and runtime, and configure a CPU-first baseline where practical. GPU and NPU paths require device-specific validation and are never presented as working without evidence.","bn":"লোকাল inference-এর ব্যবহার যাচাই, উপযুক্ত model ও runtime নির্বাচন, এবং সম্ভব হলে CPU-first baseline configure করা। GPU ও NPU path ডিভাইসভিত্তিক যাচাই দাবি করে; প্রমাণ ছাড়া এগুলোকে সচল বলা হয় না।"},"keywords":["local AI","llama.cpp","GGUF","Android local LLM","private AI","offline AI","on-device inference","local model quantization","AI automation","open source models","অ্যান্ড্রয়েডে লোকাল এআই","অফলাইন AI setup","llama.cpp setup","GGUF model Android","লোকাল LLM","বাংলা AI"],"deliverables":{"en":["Use-case and device assessment","Model and runtime shortlist","Local setup and test notes","Known limits and fallback path"],"bn":["ব্যবহার ও ডিভাইস মূল্যায়ন","Model ও runtime shortlist","Local setup ও test note","পরিচিত সীমা ও fallback পদ্ধতি"]},"metaTitle":{"bn":"Android-এ লোকাল AI ও LLM সেটআপ"},"metaDescription":{"bn":"Android বা Linux ডিভাইসে llama.cpp, GGUF model এবং offline local AI inference setup। CPU baseline যাচাই করা হয়; GPU ও NPU support আলাদা পরীক্ষার বিষয়।"}}],"experience":[{"role":{"en":"Office Administrator","bn":"অফিস প্রশাসক"},"organisation":"Rabeya Education Family","location":{"en":"Savar, Dhaka","bn":"সাভার, ঢাকা"},"work":{"en":["Oversee daily administrative operations.","Maintain student registration records and office documents.","Coordinate social pages, groups, and routine communication.","Support website SEO and content updates; prepare promotional graphics and video."],"bn":["দৈনন্দিন প্রশাসনিক কাজ তদারকি।","শিক্ষার্থী registration record ও অফিসের document সংরক্ষণ।","Social page, group ও নিয়মিত যোগাযোগ সমন্বয়।","ওয়েবসাইটের SEO ও content update-এ সহায়তা; প্রচারমূলক graphic ও video তৈরি।"]},"period":"Mar 2025 — Present"},{"role":{"en":"Computer Operator","bn":"কম্পিউটার অপারেটর"},"organisation":"Monika Enterprise","location":{"en":"Savar, Dhaka","bn":"সাভার, ঢাকা"},"work":{"en":["Handled online activities and digital presence.","Processed office documents and maintained filing."],"bn":["Online activity ও digital presence পরিচালনা।","অফিসের document প্রক্রিয়াকরণ ও filing বজায় রাখা।"]},"period":"Sep 2022 — Feb 2023"},{"role":{"en":"Coordinator","bn":"সমন্বয়কারী"},"organisation":"Abdullah Trading Pvt Ltd","location":{"en":"Jubail, Saudi Arabia","bn":"জুবাইল, সৌদি আরব"},"work":{"en":["Coordinated site operations, logistics, and team communication."],"bn":["সাইটের পরিচালনা, logistics ও দলের যোগাযোগ সমন্বয়।"]},"period":"2021 — 2022"},{"role":{"en":"Electrician","bn":"ইলেকট্রিশিয়ান"},"organisation":"Saudi Electricity Company & Khaled Juffali Company","location":{"en":"Jeddah, Saudi Arabia","bn":"জেদ্দা, সৌদি আরব"},"work":{"en":["Worked on electrical installation and maintenance in industrial and residential settings."],"bn":["শিল্প ও আবাসিক পরিবেশে বৈদ্যুতিক installation ও maintenance-এর কাজ।"]},"period":"2020 — 2021"},{"role":{"en":"Progress Reporter","bn":"অগ্রগতি প্রতিবেদক"},"organisation":"Fadhli Gas Plant Project · PCMC","location":{"en":"Saudi Arabia","bn":"সৌদি আরব"},"work":{"en":["Collected daily progress information from the site.","Digitised field information into structured records.","Checked and submitted reports to project management."],"bn":["সাইট থেকে দৈনিক কাজের অগ্রগতির তথ্য সংগ্রহ।","মাঠের তথ্য digitise করে structured record তৈরি।","যাচাই করে project management-এ প্রতিবেদন জমা।"]},"period":"2018 — 2020"},{"role":{"en":"Fire Watcher","bn":"ফায়ার ওয়াচার"},"organisation":"Fadhli Gas Plant Project · Saudi Aramco","location":{"en":"Saudi Arabia","bn":"সৌদি আরব"},"work":{"en":["Monitored work areas and equipment for fire hazards.","Maintained fire-prevention watch in high-risk work environments."],"bn":["কাজের এলাকা ও যন্ত্রপাতিতে অগ্নিঝুঁকি পর্যবেক্ষণ।","উচ্চ ঝুঁকির কর্মপরিবেশে আগুন প্রতিরোধে নজরদারি।"]},"period":"2017 — 2018"},{"role":{"en":"Email Marketing Specialist","bn":"ইমেইল মার্কেটিং বিশেষজ্ঞ"},"organisation":"Freelance","location":{"en":"Independent / Remote","bn":"স্বাধীন / রিমোট"},"work":{"en":["Prepared targeted email campaigns and managed subscriber lists.","Developed digital-marketing skills through structured self-study."],"bn":["লক্ষ্যভিত্তিক email campaign তৈরি ও subscriber list পরিচালনা।","পরিকল্পিতভাবে নিজে শিখে digital-marketing দক্ষতা গড়ে তোলা।"]},"period":"2015 — 2017"}],"skills":[{"title":{"en":"Administration & Operations","bn":"প্রশাসন ও পরিচালনা"},"items":{"en":["Office administration","Document processing","Records and filing","Data entry","Progress reporting","Online registration","Logistics coordination","Team communication"],"bn":["অফিস প্রশাসন","Document processing","Record ও filing","Data entry","অগ্রগতি প্রতিবেদন","Online registration","Logistics সমন্বয়","দলের যোগাযোগ"]}},{"title":{"en":"Computer & Office","bn":"কম্পিউটার ও অফিস"},"items":{"en":["Microsoft Office","Google Workspace","File management","Windows","macOS","Android","iOS","OS troubleshooting"],"bn":["Microsoft Office","Google Workspace","File management","Windows","macOS","Android","iOS","OS troubleshooting"]}},{"title":{"en":"Digital & Marketing","bn":"ডিজিটাল ও মার্কেটিং"},"items":{"en":["Social media management","Facebook pages and groups","Website SEO","Content updates","Email marketing","List management","Graphics design","Video creation"],"bn":["Social media পরিচালনা","Facebook page ও group","Website SEO","Content update","Email marketing","List management","Graphics design","Video তৈরি"]}},{"title":{"en":"Linux & Systems","bn":"লিনাক্স ও সিস্টেম"},"items":{"en":["Linux administration","Debian","Shell scripting","Termux","PRoot and Termux:X11","Xfce","D-Bus","PulseAudio","GPU configuration","Zink / VirGL","Freedreno / Turnip"],"bn":["Linux administration","Debian","Shell scripting","Termux","PRoot ও Termux:X11","Xfce","D-Bus","PulseAudio","GPU configuration","Zink / VirGL","Freedreno / Turnip"]}},{"title":{"en":"AI & Development","bn":"এআই ও ডেভেলপমেন্ট"},"items":{"en":["llama.cpp","Local LLMs","Vulkan backend experiments","GGUF models","Git and GitHub","Kotlin","Python","HTML and CSS"],"bn":["llama.cpp","Local LLM","Vulkan backend পরীক্ষা","GGUF model","Git ও GitHub","Kotlin","Python","HTML ও CSS"]}},{"title":{"en":"Technical Work","bn":"কারিগরি কাজ"},"items":{"en":["Electrical installation","Equipment maintenance","Duct and AC fitting","Fire-safety monitoring","Site coordination","Technical documentation"],"bn":["বৈদ্যুতিক installation","যন্ত্রপাতি maintenance","Duct ও AC fitting","অগ্নিনিরাপত্তা পর্যবেক্ষণ","Site coordination","Technical documentation"]}}],"projects":[{"slug":"ternux","name":"Ternux","category":{"en":"Android · Linux","bn":"অ্যান্ড্রয়েড · লিনাক্স"},"role":{"en":"Creator & maintainer","bn":"নির্মাতা ও রক্ষণাবেক্ষক"},"metaTitle":{"en":"Ternux — Debian Linux Desktop on Android with Termux","bn":"Ternux — Termux দিয়ে Android-এ Debian Linux Desktop"},"metaDescription":{"en":"Ternux is a no-root Debian and Xfce Linux desktop for Android phones, installed through Termux and PRoot. Modular Bash installer with doctor, repair, and benchmark tools.","bn":"Ternux হলো Android ফোনে root ছাড়া Termux ও PRoot দিয়ে Debian Linux এবং Xfce desktop চালানোর ওয়ার্কস্টেশন। এতে installer, system check, repair ও benchmark টুল রয়েছে।"},"keywords":["Linux on Android","Termux Debian","Termux desktop","Xfce Android","Termux:X11","no root Linux","Debian on Android","Xfce on Android","proot-distro Debian","Linux desktop Android no root","ARM64 Debian","Termux X11","VNC Android","chroot Android","mobile Linux workstation","XFCE Android","অ্যান্ড্রয়েডে লিনাক্স","Termux Linux desktop","Android-এ Debian","PRoot Debian","root ছাড়া Linux Android","মোবাইলে Linux workstation"],"summary":{"en":"A no-root Debian and Xfce Linux desktop that runs on an Android phone through Termux and PRoot.","bn":"Termux ও PRoot দিয়ে Android ফোনে root ছাড়া Debian Linux ও Xfce desktop চালানোর ওয়ার্কস্টেশন।"},"overview":{"en":"Ternux turns an Android phone into a practical Linux workstation without rooting the device. It installs a Debian environment inside Termux, layers an Xfce desktop on top, and wires up Termux:X11, audio, and graphics acceleration for the device in hand. The installer is modular: it checks the environment first, repairs common breaks, and leaves the desktop reproducible from a clean Termux session.","bn":"Ternux একটি Android ফোনকে root না করেই ব্যবহারিক Linux workstation-এ রূপ দেয়। এটি Termux-এর ভেতরে Debian environment ইনস্টল করে, তার ওপর Xfce desktop বসায়, এবং হাতের ডিভাইসের জন্য Termux:X11, audio ও graphics acceleration সংযোগ করে। Installer টি মডিউলার: প্রথমে environment যাচাই করে, সাধারণ সমস্যা মেরামত করে, এবং desktop-কে একটি পরিষ্কার Termux session থেকে পুনরায় তৈরি করার উপায় রাখে।"},"highlights":{"en":["No-root Debian and Xfce desktop inside Termux and PRoot.","Modular Bash installer with doctor, repair, and benchmark commands.","Termux:X11, D-Bus, and PulseAudio wired into one launch path.","Device-qualified Vulkan desktop rendering through Zink/Turnip on supported Adreno hardware."],"bn":["Termux ও PRoot-এর ভেতরে no-root Debian ও Xfce desktop।","Doctor, repair ও benchmark command-সহ মডিউলার Bash installer।","একই launch path-এ Termux:X11, D-Bus ও PulseAudio।","সমর্থিত Adreno hardware-এ Zink/Turnip দিয়ে ডিভাইস-যাচাইকৃত Vulkan desktop rendering।"]},"stack":["Bash","Termux","PRoot","Debian","Xfce","Termux:X11","PulseAudio","D-Bus","Mesa","Zink","Turnip","Vulkan","ARM64"],"state":{"en":"Public source","bn":"পাবলিক সোর্স"},"boundary":{"en":"Graphics paths depend on the device. Zink/Turnip results apply to supported Adreno hardware; VirGL is a compatibility route, not a universal guarantee.","bn":"Graphics path ডিভাইসভেদে আলাদা। Zink/Turnip ফল supported Adreno hardware-এ প্রযোজ্য; VirGL compatibility route, সর্বজনীন নিশ্চয়তা নয়।"},"evidence":{"en":"Modular Bash installer with doctor, repair, and benchmark tools; Vulkan desktop rendering on Android has been measured on the reference device.","bn":"মডিউলার Bash installer-এ doctor, repair ও benchmark টুল রয়েছে; Android-এ Vulkan desktop rendering রেফারেন্স ডিভাইসে মেপে যাচাই করা হয়েছে।"},"repo":{"license":"Apache-2.0","language":"Shell","created":"2026-08-13","pushed":"2026-11-24","release":"v1.4.0"},"url":"https://github.com/soobujmiah/ternux","website":"https://soobujmiah.github.io/ternux/"},{"slug":"adt","name":"ADT","category":{"en":"ARM64 · Android tooling","bn":"ARM64 · Android tooling"},"role":{"en":"Creator & maintainer","bn":"নির্মাতা ও রক্ষণাবেক্ষক"},"metaTitle":{"en":"ADT — Linux ARM64 Android Toolchain from AOSP","bn":"ADT — AOSP থেকে তৈরি Linux ARM64 Android Toolchain"},"metaDescription":{"en":"ADT builds Linux ARM64 Android toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.","bn":"ADT হলো AOSP source থেকে তৈরি Linux ARM64 Android development toolchain। বাস্তব ডিভাইসে build-to-install workflow এবং checksum-যাচাইকৃত offline artifact দিয়ে এর কাজ পরীক্ষা করা হয়।"},"keywords":["ADT","Android toolchain","ARM64 Linux","AOSP","glibc","Android development","AOSP build","ARM64 cross compile","glibc Android","custom toolchain","bionic vs glibc","musl Android","Linux ARM64 toolchain","Android NDK alternative","cross compilation Android","ARM64 Android toolchain","AOSP toolchain","Linux ARM64","অ্যান্ড্রয়েড ডেভেলপমেন্ট টুলচেইন","glibc ARM64","cross compile Android"],"summary":{"en":"An Android development toolchain for Linux ARM64, built from AOSP source and validated on real hardware.","bn":"AOSP source থেকে তৈরি Linux ARM64 Android development toolchain; বাস্তব ডিভাইসে build workflow যাচাই করা।"},"overview":{"en":"ADT builds the parts of the Android toolchain that run on Linux ARM64 from AOSP source, then proves the build on a real device. The goal is a reproducible path from source to a working native build, not a rebranded SDK bundle. Artifacts are checksum-verified so an offline install can be trusted.","bn":"ADT AOSP source থেকে Linux ARM64-এ চলা Android toolchain-এর অংশগুলো তৈরি করে, তারপর বাস্তব ডিভাইসে build প্রমাণ করে। লক্ষ্য একটি rebranded SDK bundle নয়—source থেকে কার্যকর native build পর্যন্ত পুনরাবৃত্তিযোগ্য পথ তৈরি করা। Artifact-এ checksum verification থাকায় offline install-কে বিশ্বাস করা যায়।"},"highlights":{"en":["ARM64 Linux toolchains built from AOSP source.","Native build-to-install pipeline validated on real hardware.","Checksum-verified offline artifacts.","Clear target boundary: Linux ARM64 with glibc, not Android/Bionic."],"bn":["AOSP source থেকে তৈরি ARM64 Linux toolchain।","বাস্তব hardware-এ যাচাই করা native build-to-install pipeline।","Checksum-verified offline artifact।","স্পষ্ট লক্ষ্য: glibc-সহ Linux ARM64, Android/Bionic নয়।"]},"stack":["AOSP","Clang","LLVM","ARM64","glibc","Bash","Android"],"state":{"en":"Public source","bn":"পাবলিক সোর্স"},"boundary":{"en":"The target is Linux ARM64 with glibc; this is not a native Android/Bionic SDK bundle.","bn":"লক্ষ্য Linux ARM64 ও glibc; এটি native Android/Bionic SDK bundle নয়।"},"evidence":{"en":"Builds ARM64 Linux toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.","bn":"AOSP source থেকে ARM64 Linux toolchain তৈরি করে বাস্তব ডিভাইসে build থেকে install পর্যন্ত যাচাই করে; offline artifact-এ checksum verification থাকে।"},"repo":{"license":"Apache-2.0","language":"Shell","created":"2026-08-31","pushed":"2026-10-16","release":"v37.0.0"},"url":"https://github.com/soobujmiah/adt","website":"https://soobujmiah.github.io/adt/"},{"slug":"lai","name":"LAI","category":{"en":"Android · Local AI","bn":"অ্যান্ড্রয়েড · লোকাল এআই"},"role":{"en":"Creator & maintainer","bn":"নির্মাতা ও রক্ষণাবেক্ষক"},"metaTitle":{"en":"LAI — Bangla-First Local AI on Android with llama.cpp","bn":"LAI — llama.cpp দিয়ে Android-এ বাংলা-প্রথম লোকাল AI"},"metaDescription":{"en":"LAI is a Bangla-first local AI and consent-driven Android automation runtime using arm64 llama.cpp CPU inference, with GPU paths gated behind evidence.","bn":"LAI হলো Android-এ চালানোর জন্য বাংলা-প্রথম local AI runtime। llama.cpp ও GGUF model দিয়ে CPU inference-কে যাচাইকৃত ভিত্তি হিসেবে ব্যবহার করে; GPU বা NPU সমর্থন আলাদাভাবে প্রমাণসাপেক্ষ।"},"keywords":["local AI Android","llama.cpp Android","GGUF","local LLM","Android automation","offline AI","llama.cpp Termux","GGUF quantization","on-device LLM","offline chatbot Android","private AI Android","local inference Android","Bangla LLM","AI automation Termux","Android AI without internet","Android local AI","অ্যান্ড্রয়েডে লোকাল এআই","অফলাইন এআই","GGUF model","বাংলা AI","লোকাল LLM"],"summary":{"en":"A Bangla-first local AI and consent-driven Android automation runtime with arm64 llama.cpp CPU inference.","bn":"Android ফোনে llama.cpp ও GGUF model দিয়ে বাংলা-প্রথম লোকাল AI চালানোর প্রকল্প।"},"overview":{"en":"LAI explores what a useful local AI assistant can do on a phone. It runs quantized GGUF models through llama.cpp on arm64 Android, keeps the CPU path as the verified baseline, and gates device automation behind explicit consent. The Adreno Vulkan path is deliberately fail-closed after a driver crash, so the honest baseline stays the default.","bn":"LAI দেখে একটি ফোনে কার্যকর লোকাল AI assistant কী করতে পারে। এটি arm64 Android-এ llama.cpp দিয়ে quantized GGUF model চালায়, CPU path-কে যাচাইকৃত baseline হিসেবে রাখে, এবং device automation-কে স্পষ্ট সম্মতির পেছনে রাখে। Driver crash-এর পর Adreno Vulkan path ইচ্ছাকৃতভাবে fail-closed রাখা হয়েছে, তাই সঠিক baseline-ই ডিফল্ট থাকে।"},"highlights":{"en":["Bangla-first local AI prompts and responses.","arm64 llama.cpp CPU inference as the verified baseline.","Consent-driven Android automation.","Adreno Vulkan inference fail-closed after a diagnosed driver crash."],"bn":["বাংলা-প্রথম লোকাল AI prompt ও response।","যাচাইকৃত baseline হিসেবে arm64 llama.cpp CPU inference।","সম্মতিনির্ভর Android automation।","Driver crash শনাক্ত হওয়ার পর Adreno Vulkan inference fail-closed।"]},"stack":["llama.cpp","GGUF","C/C++","Android","Termux","Vulkan","Bash"],"state":{"en":"Public source","bn":"পাবলিক সোর্স"},"boundary":{"en":"Adreno Vulkan inference is deliberately fail-closed after a driver crash; CPU is the verified baseline. NPU execution is not claimed.","bn":"Driver crash-এর পরে Adreno Vulkan inference fail-closed রাখা হয়েছে; CPU যাচাইকৃত baseline। NPU execution দাবি করা হয় না।"},"evidence":{"en":"Runs local llama.cpp CPU inference and consent-driven Android automation; GPU inference remains gated after a diagnosed driver crash.","bn":"স্থানীয় llama.cpp CPU inference ও সম্মতিভিত্তিক Android automation চালায়; driver crash শনাক্ত হওয়ার পর GPU inference এখনো বন্ধ রাখা হয়েছে।"},"repo":{"license":"Apache-2.0","language":"Kotlin","created":"2026-08-16","pushed":"2026-11-22","release":"catalog-v1"},"url":"https://github.com/soobujmiah/lai"},{"slug":"ggen","name":"GGEN","category":{"en":"Flutter · Creative tools","bn":"Flutter · সৃজনশীল tool"},"role":{"en":"Creator & maintainer","bn":"নির্মাতা ও রক্ষণাবেক্ষক"},"metaTitle":{"en":"GGEN — Android Vector & Document Studio in Flutter","bn":"GGEN — Flutter-এ Android Vector ও Document Editor"},"metaDescription":{"en":"GGEN is an Android-first vector and document studio built with Flutter, with page geometry, layered canvas, linked text flow, and transactional file persistence.","bn":"GGEN হলো Flutter দিয়ে তৈরি Android-first vector ও document editor। Layered canvas, page layout, linked text flow এবং editable document workflow নিয়ে কাজ করে।"},"keywords":["GGEN","Flutter Android","vector editor","document studio","linked text flow","Flutter","Flutter desktop","Flutter Android app","vector graphics editor","Bangla typography","document editor Android","Dart","open source Flutter app","Bangla document editor","Android vector editor","Flutter app Bangladesh","ভেক্টর ডিজাইন অ্যাপ","ডকুমেন্ট এডিটর Android"],"summary":{"en":"An Android-first vector and document studio with page geometry, layered canvas, and linked text flow.","bn":"Flutter-ভিত্তিক Android vector ও document editor; layered canvas ও editable text layout-সহ।"},"overview":{"en":"GGEN is a Flutter-based creative and document studio built for phones first. It combines page geometry, a layered canvas, and linked text flow so a layout stays editable instead of flattening into an image. File persistence is transactional, which keeps a document from corrupting when a write is interrupted.","bn":"GGEN ফোন-প্রথমভাবে তৈরি Flutter-based creative ও document studio। এটি page geometry, layered canvas ও linked text flow মিলিয়ে layout-কে image-এ ফ্ল্যাটেন না করে editable রাখে। File persistence transactional, তাই write মাঝপথে বন্ধ হলেও document নষ্ট হয় না।"},"highlights":{"en":["Android-first vector and document editing in Flutter.","Page geometry and a layered canvas.","Linked text flow that stays editable.","Deterministic text layout and transactional file persistence."],"bn":["Flutter-এ Android-প্রথম vector ও document editing।","Page geometry ও layered canvas।","Editable থাকা linked text flow।","Deterministic text layout ও transactional file persistence।"]},"stack":["Flutter","Dart","Android","Skia"],"state":{"en":"Public source","bn":"পাবলিক সোর্স"},"boundary":{"en":"The public Apache-2.0 source is active development; protected RGEN assets and production integrations are not represented as public features.","bn":"Public Apache-2.0 source-এ উন্নয়ন চলছে; protected RGEN asset ও production integration-কে public feature বলা হয় না।"},"evidence":{"en":"Flutter/Dart creative and document studio with deterministic text layout and transactional file persistence.","bn":"Flutter/Dart-এ তৈরি creative ও document studio; এতে নির্ধারিত নিয়মে text layout এবং transactional file persistence আছে।"},"repo":{"license":"Apache-2.0","language":"Dart","created":"2026-08-19","pushed":"2026-09-29","release":"@none"},"url":"https://github.com/soobujmiah/ggen"},{"slug":"songjog","name":"Songjog","category":{"en":"Android · Business operations","bn":"অ্যান্ড্রয়েড · ব্যবসা পরিচালনা"},"role":{"en":"Creator & maintainer","bn":"নির্মাতা ও রক্ষণাবেক্ষক"},"metaTitle":{"en":"Songjog — Bangla-First Android Business Ledger","bn":"Songjog — ছোট ব্যবসার বাংলা হিসাব ও লেজার অ্যাপ"},"metaDescription":{"en":"Songjog is a Bangla-first Android business ledger with local SQLite records, auditable corrections, and device-validated exports for shops and service businesses.","bn":"Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম Android হিসাব ও ledger app। Local SQLite record, যাচাইযোগ্য correction এবং export workflow রয়েছে।"},"keywords":["Songjog","business ledger","Android app","SQLite","Bangla app","shop management","shop management app Bangladesh","Bangla business app","SQLite Android","small business ledger","POS Android","invoice app Bangla","দোকান হিসাব অ্যাপ","বাংলা ব্যবসায়িক অ্যাপ","দোকানের হিসাব অ্যাপ","বাংলা ব্যবসার হিসাব","Android ledger app","ছোট ব্যবসার হিসাব","দোকান ম্যানেজমেন্ট অ্যাপ","Songjog app"],"summary":{"en":"A Bangla-first Android business ledger and daily operations app for shops and service businesses.","bn":"ছোট দোকান ও সেবা ব্যবসার দৈনন্দিন হিসাব রাখার বাংলা-প্রথম Android ledger app।"},"overview":{"en":"Songjog is a Bangla-first ledger for small shops and service businesses. It keeps daily records in local SQLite, makes corrections auditable, and validates export and diagnostics on the device. The public source covers the Owner Edition; staff, customer, education, and healthcare workflows are future work, not shipped features.","bn":"Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম ledger। এটি দৈনন্দিন record local SQLite-এ রাখে, correction-কে audit করা যায় এমন করে, এবং export ও diagnostics ডিভাইসে যাচাই করে। পাবলিক সোর্সে Owner Edition-এর কথা বলা হয়েছে; staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow ভবিষ্যতের কাজ, চালু feature নয়।"},"highlights":{"en":["Bangla-first ledger and daily operations flows.","Local SQLite records with auditable corrections.","Device-validated export and diagnostics.","Owner Edition is the public scope; other workflows are future work."],"bn":["বাংলা-প্রথম ledger ও দৈনন্দিন পরিচালনার কাজ।","Audit করা যায় এমন correction-সহ local SQLite record।","ডিভাইসে যাচাই করা export ও diagnostics।","পাবলিক scope Owner Edition; অন্য workflow ভবিষ্যতের কাজ।"]},"stack":["Android","SQLite","Bangla UI","Local-first"],"state":{"en":"Public source","bn":"পাবলিক সোর্স"},"boundary":{"en":"The public source describes the Owner Edition; future staff, customer, education, and healthcare workflows are not presented as shipped features.","bn":"Public source-এ Owner Edition-এর কথা বলা হয়েছে; ভবিষ্যতের staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow-কে চালু feature বলা হয় না।"},"evidence":{"en":"Bangla-first business operations app with local SQLite records, auditable corrections, and device-validated export and diagnostics.","bn":"বাংলা-প্রথম business operations app; local SQLite record, audit করা যায় এমন correction, এবং ডিভাইসে যাচাই করা export ও diagnostics রয়েছে।"},"repo":{"license":"none","language":"Dart","created":"2026-08-25","pushed":"2026-09-29","release":"@none"},"url":"https://github.com/soobujmiah/songjog"}],"research":{"en":{"verified":["llama.cpp CPU inference on arm64 Android","Linux ARM64 Android toolchain builds validated on real hardware","Termux Linux desktop graphics through device-qualified ZINK/Turnip routes","Bangla and English software and document workflows"],"experimental":["Adreno Vulkan AI inference, kept disabled after a driver crash","Qualcomm Hexagon / QNN inference paths, still requiring physical-device qualification","VirGL graphics compatibility across different Android devices"],"notClaimed":["Universal Android GPU acceleration","Successful NPU inference without device evidence","Performance figures without the matching device and test conditions"]},"bn":{"verified":["arm64 Android-এ llama.cpp CPU inference","Real hardware-এ যাচাই করা Linux ARM64 Android toolchain build","Device-qualified ZINK/Turnip path দিয়ে Termux Linux desktop graphics","বাংলা ও ইংরেজি software এবং document workflow"],"experimental":["Driver crash-এর পরে বন্ধ রাখা Adreno Vulkan AI inference","Physical-device qualification বাকি থাকা Qualcomm Hexagon / QNN inference","বিভিন্ন Android device-এ VirGL graphics compatibility"],"notClaimed":["সব Android device-এ GPU acceleration","Device evidence ছাড়া সফল NPU inference","নির্দিষ্ট device ও test condition ছাড়া performance figure"]}}}
+{
+  "site": {
+    "name": "Sobuj Miah",
+    "alternateName": "সবুজ মিয়া",
+    "url": "https://soobujmiah.github.io",
+    "email": "soobujmiah@gmail.com",
+    "phone": "+880 1617 040846",
+    "phoneHref": "+8801617040846",
+    "location": {
+      "en": "Savar, Dhaka, Bangladesh",
+      "bn": "সাভার, ঢাকা, বাংলাদেশ"
+    },
+    "timezone": {
+      "en": "GMT+6 · flexible hours",
+      "bn": "GMT+6 · নমনীয় সময়"
+    },
+    "availability": {
+      "en": "Open to freelance and remote work",
+      "bn": "ফ্রিল্যান্স ও রিমোট কাজের জন্য উন্মুক্ত"
+    },
+    "description": {
+      "en": "Independent software and AI systems engineer, web developer, and office administrator in Savar, Dhaka, Bangladesh. Builds websites and custom software, sets up Linux on Android with Termux, and supports dependable office and digital operations.",
+      "bn": "সবুজ মিয়া (Sobuj Miah) সাভার, ঢাকার একজন স্বশিক্ষিত সফটওয়্যার ও এআই সিস্টেম নির্মাতা এবং ওয়েব ডেভেলপার। ওয়েবসাইট ও কাস্টম সফটওয়্যার তৈরি, Android ফোনে Termux দিয়ে Linux ও Debian ওয়ার্কস্টেশন, llama.cpp-ভিত্তিক লোকাল এআই এবং ডিজিটাল ও অফিস পরিচালনার ব্যবহারিক কাজ করেন।"
+    },
+    "keywords": {
+      "en": [
+        "Sobuj Miah",
+        "software engineer Dhaka",
+        "web developer Bangladesh",
+        "Linux on Android",
+        "Termux",
+        "Debian",
+        "Termux:X11",
+        "local AI Android",
+        "llama.cpp",
+        "Android developer Bangladesh",
+        "office administration Savar",
+        "freelance software developer",
+        "ARM64 developer",
+        "Termux Linux desktop",
+        "Termux proot-distro",
+        "llama.cpp Termux",
+        "local LLM Android",
+        "offline AI Android",
+        "on-device inference",
+        "GGUF quantization",
+        "Android app developer Dhaka",
+        "Flutter developer Bangladesh",
+        "AI systems engineer",
+        "technical SEO",
+        "schema markup",
+        "Core Web Vitals",
+        "bilingual website Bengali",
+        "GitHub Pages deployment",
+        "Debian on Android",
+        "freelance engineer Bangladesh",
+        "remote software contractor",
+        "Savar Dhaka"
+      ],
+      "bn": [
+        "সবুজ মিয়া",
+        "Sobuj Miah",
+        "সবুজ মিয়া পোর্টফোলিও",
+        "সফটওয়্যার ডেভেলপার বাংলাদেশ",
+        "সফটওয়্যার ইঞ্জিনিয়ার বাংলাদেশ",
+        "সফটওয়্যার ডেভেলপার ঢাকা",
+        "ওয়েব ডেভেলপার বাংলাদেশ",
+        "ওয়েবসাইট তৈরি বাংলাদেশ",
+        "ওয়েবসাইট ডেভেলপমেন্ট ঢাকা",
+        "কাস্টম সফটওয়্যার তৈরি",
+        "অ্যান্ড্রয়েডে লিনাক্স",
+        "মোবাইলে লিনাক্স",
+        "অ্যান্ড্রয়েডে ডেবিয়ান",
+        "টার্মাক্স",
+        "Termux Linux",
+        "Termux Debian",
+        "টার্মাক্স ডেস্কটপ",
+        "Termux:X11",
+        "Xfce Android",
+        "PRoot Debian",
+        "রুট ছাড়া অ্যান্ড্রয়েডে লিনাক্স",
+        "অ্যান্ড্রয়েড লিনাক্স ডেস্কটপ",
+        "ARM64 Linux",
+        "লোকাল এআই",
+        "অফলাইন এআই অ্যান্ড্রয়েড",
+        "অ্যান্ড্রয়েডে লোকাল এআই",
+        "অ্যান্ড্রয়েডে এলএলএম",
+        "llama.cpp Android",
+        "llama.cpp Termux",
+        "GGUF মডেল",
+        "বাংলা এআই",
+        "অন-ডিভাইস এআই",
+        "অ্যান্ড্রয়েড অ্যাপ ডেভেলপমেন্ট",
+        "ফ্লাটার ডেভেলপার বাংলাদেশ",
+        "Flutter Android",
+        "এআরএম৬৪ টুলচেইন",
+        "AOSP toolchain",
+        "অফিস প্রশাসন সাভার",
+        "ডেটা এন্ট্রি ঢাকা",
+        "কম্পিউটার সহায়তা",
+        "লিনাক্স সেটআপ সেবা",
+        "টার্মাক্স সেটআপ",
+        "এসইও সেবা বাংলাদেশ",
+        "রিমোট সফটওয়্যার কাজ",
+        "সাভার ঢাকা বাংলাদেশ"
+      ]
+    },
+    "languages": [
+      {
+        "en": "Bangla",
+        "bn": "বাংলা",
+        "levelEn": "Native",
+        "levelBn": "মাতৃভাষা"
+      },
+      {
+        "en": "English",
+        "bn": "ইংরেজি",
+        "levelEn": "Fluent",
+        "levelBn": "সাবলীল"
+      },
+      {
+        "en": "Hindi",
+        "bn": "হিন্দি",
+        "levelEn": "Fluent conversational",
+        "levelBn": "কথোপকথনে সাবলীল"
+      },
+      {
+        "en": "Urdu",
+        "bn": "উর্দু",
+        "levelEn": "Fluent conversational",
+        "levelBn": "কথোপকথনে সাবলীল"
+      },
+      {
+        "en": "Arabic",
+        "bn": "আরবি",
+        "levelEn": "Conversational",
+        "levelBn": "কথোপকথন পর্যায়ে"
+      }
+    ],
+    "social": [
+      {
+        "id": "social",
+        "label": {
+          "en": "Social",
+          "bn": "সোশ্যাল"
+        },
+        "items": [
+          {
+            "label": "X",
+            "href": "https://x.com/soobujmiah",
+            "icon": "x"
+          },
+          {
+            "label": "Instagram",
+            "href": "https://instagram.com/soobujmiah",
+            "icon": "instagram"
+          },
+          {
+            "label": "Threads",
+            "href": "https://threads.net/@soobujmiah",
+            "icon": "threads"
+          },
+          {
+            "label": "Facebook",
+            "href": "https://facebook.com/soobujmiah",
+            "icon": "facebook"
+          },
+          {
+            "label": "YouTube",
+            "href": "https://youtube.com/@soobujmiah",
+            "icon": "youtube"
+          },
+          {
+            "label": "LinkedIn",
+            "href": "https://linkedin.com/in/soobujmiah",
+            "icon": "linkedin"
+          }
+        ]
+      },
+      {
+        "id": "messaging",
+        "label": {
+          "en": "Messaging",
+          "bn": "মেসেজিং"
+        },
+        "items": [
+          {
+            "label": "Telegram",
+            "href": "https://t.me/soobujmiah",
+            "icon": "telegram"
+          },
+          {
+            "label": "WhatsApp",
+            "href": "https://wa.me/8801617040846",
+            "icon": "whatsapp"
+          }
+        ]
+      },
+      {
+        "id": "code",
+        "label": {
+          "en": "Code & writing",
+          "bn": "কোড ও লেখা"
+        },
+        "items": [
+          {
+            "label": "GitHub",
+            "href": "https://github.com/soobujmiah",
+            "icon": "github"
+          },
+          {
+            "label": "Dev.to",
+            "href": "https://dev.to/soobujmiah",
+            "icon": "devdotto"
+          },
+          {
+            "label": "Medium",
+            "href": "https://medium.com/@soobujmiah",
+            "icon": "medium"
+          },
+          {
+            "label": "Hashnode",
+            "href": "https://hashnode.com/@soobujmiah",
+            "icon": "hashnode"
+          },
+          {
+            "label": "Stack Overflow",
+            "href": "https://stackoverflow.com/users/33137111/soobujmiah",
+            "icon": "stackoverflow"
+          },
+          {
+            "label": "Hugging Face",
+            "href": "https://huggingface.co/soobujmiah",
+            "icon": "huggingface"
+          }
+        ]
+      },
+      {
+        "id": "profiles",
+        "label": {
+          "en": "Profiles & publishing",
+          "bn": "প্রোফাইল ও প্রকাশনা"
+        },
+        "items": [
+          {
+            "label": "About.me",
+            "href": "https://about.me/soobujmiah",
+            "icon": "aboutme"
+          },
+          {
+            "label": "PeerList",
+            "href": "https://peerlist.io/soobujmiah",
+            "icon": "peerlist"
+          },
+          {
+            "label": "WordPress",
+            "href": "https://soobujmiah.wordpress.com",
+            "icon": "wordpress"
+          },
+          {
+            "label": "Product Hunt",
+            "href": "https://www.producthunt.com/@soobujmiah",
+            "icon": "producthunt"
+          }
+        ]
+      },
+      {
+        "id": "support",
+        "label": {
+          "en": "Support & identity",
+          "bn": "সহায়তা ও পরিচিতি"
+        },
+        "items": [
+          {
+            "label": "Buy Me a Coffee",
+            "href": "https://buymeacoffee.com/soobujmiah",
+            "icon": "buymeacoffee"
+          },
+          {
+            "label": "Patreon",
+            "href": "https://www.patreon.com/soobujmiah",
+            "icon": "patreon"
+          },
+          {
+            "label": "Gravatar",
+            "href": "https://gravatar.com/soobujmiah",
+            "icon": "gravatar"
+          }
+        ]
+      }
+    ],
+    "roles": {
+      "en": [
+        "Software & AI systems engineer",
+        "Termux & Linux on Android specialist",
+        "On-device local AI with llama.cpp",
+        "Flutter, web & Android developer, Dhaka",
+        "Office operations & business technology"
+      ],
+      "bn": [
+        "সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী",
+        "অ্যান্ড্রয়েডে লিনাক্স ও টার্মাক্স বিশেষজ্ঞ",
+        "llama.cpp দিয়ে অন-ডিভাইস লোকাল এআই",
+        "ফ্লাটার, ওয়েব ও অ্যান্ড্রয়েড ডেভেলপার",
+        "অফিস পরিচালনা ও ব্যবসায়িক প্রযুক্তি"
+      ]
+    },
+    "process": [
+      {
+        "title": {
+          "en": "Scope in writing",
+          "bn": "লেখা স্কোপ"
+        },
+        "body": {
+          "en": "We agree what is in and what is out before any work starts, including what the result will not do.",
+          "bn": "কাজ শুরুর আগেই ঠিক হয় কী থাকবে আর কী থাকবে না — ফলাফল কী করবে না, সেটাও।"
+        }
+      },
+      {
+        "title": {
+          "en": "Checkpoints you can open",
+          "bn": "খোলা চেকপয়েন্ট"
+        },
+        "body": {
+          "en": "Work arrives in small, testable pieces rather than one reveal at the end.",
+          "bn": "কাজ একবারে নয়, ছোট ছোট পরীক্ষাযোগ্য ধাপে আসে।"
+        }
+      },
+      {
+        "title": {
+          "en": "Handover with notes",
+          "bn": "নোটসহ হ্যান্ডওভার"
+        },
+        "body": {
+          "en": "You get the source, the setup steps, and the known limits in plain language.",
+          "bn": "সোর্স, সেটআপ ধাপ আর জানা সীমাবদ্ধতা — সব সহজ ভাষায়।"
+        }
+      }
+    ]
+  },
+  "serviceGroups": [
+    {
+      "id": "engineering",
+      "title": {
+        "en": "Engineering",
+        "bn": "ইঞ্জিনিয়ারিং"
+      },
+      "lede": {
+        "en": "Software, Linux, Android, and local AI work built around a clear technical problem.",
+        "bn": "সফটওয়্যার, Linux, Android ও লোকাল AI কাজ—স্পষ্ট প্রযুক্তিগত সমস্যাকে কেন্দ্র করে।"
+      }
+    },
+    {
+      "id": "operations",
+      "title": {
+        "en": "Operations",
+        "bn": "পরিচালনা"
+      },
+      "lede": {
+        "en": "Computer, Android, business, and office support that keeps daily work reliable.",
+        "bn": "কম্পিউটার, Android, ব্যবসা ও অফিস সহায়তা—দৈনন্দিন কাজ নির্ভরযোগ্য রাখে।"
+      }
+    },
+    {
+      "id": "growth",
+      "title": {
+        "en": "Growth",
+        "bn": "প্রবৃদ্ধি"
+      },
+      "lede": {
+        "en": "Design, search, and publishing support that makes the work easier to find.",
+        "bn": "ডিজাইন, search ও publishing সহায়তা—কাজটি সহজে খুঁজে পাওয়া যায়।"
+      }
+    }
+  ],
+  "pages": {
+    "en": {
+      "home": {
+        "title": "Sobuj Miah — Independent Software & AI Systems Engineer",
+        "description": "Independent software and AI systems engineer in Savar, Dhaka. Building practical software, web applications, Android and Linux systems, and local AI workflows guided by evidence, privacy, and reliability.",
+        "keywords": [
+          "Sobuj Miah",
+          "independent software engineer",
+          "AI systems engineer Bangladesh",
+          "web developer Savar",
+          "software development Bangladesh",
+          "Android Linux systems",
+          "local AI engineering",
+          "digital systems portfolio"
+        ],
+        "eyebrow": "INDEPENDENT SOFTWARE & AI SYSTEMS ENGINEER · SAVAR, DHAKA",
+        "headline": "Engineering practical systems for real-world use.",
+        "deck": "I build software, web apps, Android and Linux systems, and local AI workflows for practical use.",
+        "primary": "Start a conversation",
+        "secondary": "Explore projects"
+      },
+      "about": {
+        "title": "About Sobuj Miah — Software Engineer & Office Administrator",
+        "description": "Self-taught software and Linux systems engineer, web developer, and office administrator in Savar, Dhaka. Building Android and Linux tools, websites, and local AI workflows.",
+        "keywords": [
+          "Sobuj Miah",
+          "about Sobuj Miah",
+          "software engineer Bangladesh",
+          "self-taught engineer",
+          "office administrator Dhaka",
+          "Linux on Android",
+          "self-taught software engineer",
+          "Savar Dhaka engineer",
+          "autodidact programmer Bangladesh",
+          "office administrator and developer"
+        ],
+        "eyebrow": "ABOUT · OPERATIONS MEET ENGINEERING",
+        "headline": "Operations discipline. Engineering curiosity.",
+        "lede": "Someone who can keep the back office moving—and build the tools that make the work clearer.",
+        "paragraphs": [
+          "I’m Sobuj Miah, an office administrator and self-taught systems builder based in Savar, Dhaka. My professional work has taken me from industrial project sites in Saudi Arabia to the daily administration of an education organisation in Bangladesh.",
+          "On project sites, I worked across fire watch, progress reporting, electrical work, and coordination. Accuracy mattered: information had to be collected carefully, checked, and reported clearly.",
+          "That same approach now guides my administrative and digital operations work: keep records organised, follow through on details, and improve the workflow where a practical tool can help.",
+          "Alongside that work, I have taught myself Linux, Android, and software engineering by building and documenting real systems with an Android phone as my main workstation. I keep measured results separate from experiments and plans."
+        ],
+        "principleTitle": "How I work",
+        "principle": "Document the work. Verify before reporting. Own the outcome.",
+        "factsTitle": "At a glance",
+        "educationLabel": "Education",
+        "educationValue": "Self-educated",
+        "availabilityLabel": "Availability",
+        "availabilityValue": "Open to freelance and remote work",
+        "experienceLabel": "Experience",
+        "experienceValue": "9+ years, self-reported",
+        "languagesTitle": "Languages",
+        "capabilitiesTitle": "A wide, practical toolkit.",
+        "capabilitiesEyebrow": "CAPABILITIES"
+      },
+      "services": {
+        "title": "Services — Software, Linux on Android, Web & Operations",
+        "description": "Website development, custom software, Linux on Android and Termux setup, local AI, computer support, SEO, and office administration in Dhaka, Bangladesh.",
+        "keywords": [
+          "software services Dhaka",
+          "website development Bangladesh",
+          "Linux on Android setup",
+          "Termux setup",
+          "local AI setup",
+          "computer support Dhaka",
+          "SEO services Bangladesh",
+          "office administration",
+          "hire Linux on Android help",
+          "Termux setup service",
+          "local AI setup service",
+          "freelance developer Dhaka"
+        ],
+        "eyebrow": "SERVICES · PRACTICAL SUPPORT",
+        "headline": "What can I take off your plate?",
+        "lede": "Choose a service to see the work it covers. Scope and deliverables are agreed around your actual workflow.",
+        "detailLabel": "Service details",
+        "deliverablesLabel": "Typical work",
+        "contactLabel": "Discuss this service",
+        "backLabel": "All services",
+        "faqTitle": "Common questions",
+        "faqIntro": "Short answers about scope, platforms, and how a project starts.",
+        "faq": [
+          {
+            "question": "Do you set up Linux on Android?",
+            "answer": "Yes. I help plan and troubleshoot Termux and Linux-on-Android environments, including Debian, Xfce, Termux:X11, and device-specific graphics paths. I check what the device actually supports before promising a result."
+          },
+          {
+            "question": "Can you build a website for a small business?",
+            "answer": "Yes. I plan and build focused, responsive websites with clear content structure, search metadata, and GitHub Pages deployment where it fits."
+          },
+          {
+            "question": "Do you work with clients outside Dhaka?",
+            "answer": "Yes. Remote work is available across Bangladesh and internationally. Most projects start with a short call or a written brief."
+          },
+          {
+            "question": "How do you scope a project?",
+            "answer": "We agree on the problem, the deliverables, the timeline, and what is out of scope before work starts. Changes are agreed in writing."
+          },
+          {
+            "question": "What is your experience with local AI?",
+            "answer": "I build CPU-first local inference setups with llama.cpp and GGUF models on Android and Linux. GPU and NPU paths are only claimed when they have been validated on the specific device."
+          },
+          {
+            "question": "Do you guarantee search rankings?",
+            "answer": "No. I handle technical and editorial SEO basics, but rankings depend on competition, content, and search engine decisions."
+          },
+          {
+            "question": "Can you build Android apps or custom software?",
+            "answer": "Yes. I work on Android and Flutter applications, web applications, and focused custom tools. The platform, deliverables, and constraints are agreed before development starts."
+          },
+          {
+            "question": "Can you improve or troubleshoot an existing project?",
+            "answer": "Yes. I can review an existing codebase, reproduce reported issues, identify practical fixes, and document the changes. The scope depends on the available source code and access."
+          },
+          {
+            "question": "Do you provide the source code and handover notes?",
+            "answer": "For commissioned development, the agreed handover can include source code, setup instructions, deployment notes, and known limitations. Ownership and third-party licence terms are agreed in the project scope."
+          },
+          {
+            "question": "Can you test a solution on a specific Android device?",
+            "answer": "I can assess the device and test supported paths when the hardware and software are available. Results are reported for the tested device; they are not treated as universal compatibility guarantees."
+          },
+          {
+            "question": "Can you deploy and maintain a website?",
+            "answer": "Yes. Deployment can include GitHub Pages or another agreed hosting platform, domain and metadata checks, and a practical handover. Ongoing maintenance is scoped separately."
+          }
+        ]
+      },
+      "experience": {
+        "title": "Experience — Software Development, Engineering & Digital Operations",
+        "description": "Self-reported work history across software development, Linux and Android systems, office administration, coordination, industrial operations, and digital services in Bangladesh and Saudi Arabia.",
+        "keywords": [
+          "Sobuj Miah experience",
+          "office administrator Dhaka",
+          "site coordinator Saudi Arabia",
+          "progress reporter",
+          "electrician Saudi Arabia",
+          "email marketing",
+          "office administrator experience",
+          "site coordinator experience",
+          "electrician experience Saudi Arabia",
+          "email marketing experience",
+          "Independent Developer",
+          "Pro-Jukti Info Tech",
+          "software developer experience",
+          "Android and Linux engineering",
+          "digital operations"
+        ],
+        "eyebrow": "EXPERIENCE · BANGLADESH & SAUDI ARABIA",
+        "headline": "9+ years of work across two countries.",
+        "lede": "From industrial sites to day-to-day office operations, with accuracy and follow-through at the centre.",
+        "experienceNote": "Dates reflect my self-reported work history.",
+        "summary": "8 roles · 2 countries · 2015 — present"
+      },
+      "projects": {
+        "title": "Projects — Linux on Android, Termux, AI & Software",
+        "description": "Public projects by Sobuj Miah: Ternux for Linux on Android with Termux, ADT for ARM64 Android toolchains, LAI for local AI, GGEN, and Songjog.",
+        "keywords": [
+          "Sobuj Miah projects",
+          "Ternux",
+          "Linux on Android",
+          "Termux Debian",
+          "ADT ARM64",
+          "LAI local AI",
+          "GGEN Flutter",
+          "Songjog",
+          "Ternux project",
+          "ADT toolchain",
+          "Songjog app",
+          "open source projects Bangladesh"
+        ],
+        "eyebrow": "PROJECTS · SOURCE-LINKED",
+        "headline": "Built to solve actual constraints.",
+        "lede": "A selection of public projects across Android, ARM64 Linux, AI, software tooling, and practical digital work.",
+        "repoLabel": "Open repository",
+        "statusLabel": "Project boundary",
+        "detailsLabel": "Project details",
+        "stackLabel": "Stack",
+        "highlightsLabel": "What it does",
+        "evidenceLabel": "Engineering evidence",
+        "overviewLabel": "Overview",
+        "roleLabel": "Role",
+        "stateLabel": "Status",
+        "repoLabelShort": "GitHub"
+      },
+      "research": {
+        "title": "Research & Experiments — Linux on Android, Local AI & ARM64",
+        "description": "Engineering research by Sobuj Miah: verified Linux on Android, ARM64 toolchain, and local AI results, plus experimental and unclaimed paths.",
+        "keywords": [
+          "Linux on Android research",
+          "Termux graphics",
+          "ARM64 toolchain",
+          "llama.cpp Android",
+          "local AI research",
+          "Vulkan Android",
+          "Termux graphics research",
+          "ARM64 toolchain research",
+          "local AI benchmark Android",
+          "Linux on Android experiments"
+        ],
+        "eyebrow": "RESEARCH · EVIDENCE BEFORE CLAIMS",
+        "headline": "Experiments, with the boundaries in view.",
+        "lede": "I document what worked, what failed, and what still needs proof. Experimental paths are not presented as shipped capabilities.",
+        "verifiedTitle": "Verified in project evidence",
+        "experimentalTitle": "Experimental or still in qualification",
+        "plannedTitle": "Not claimed as working",
+        "lastReviewed": "Last reviewed November 2026",
+        "researchNote": "A result counts as verified only when the device, software build, and test conditions are recorded. Everything else stays labelled as an experiment."
+      },
+      "contact": {
+        "title": "Contact Sobuj Miah — Software, Linux & Operations",
+        "description": "Contact Sobuj Miah in Savar, Dhaka for software development, Linux on Android setup, local AI, websites, computer support, or office administration.",
+        "keywords": [
+          "contact Sobuj Miah",
+          "hire software developer Dhaka",
+          "freelance engineer Bangladesh",
+          "Linux on Android help",
+          "website developer contact",
+          "Linux on Android consultant",
+          "remote developer Bangladesh"
+        ],
+        "eyebrow": "CONTACT · SAVAR, DHAKA",
+        "headline": "Let’s make the next step practical.",
+        "lede": "Share the task, the constraints, and the outcome you need. I’m open to freelance and remote work.",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone / WhatsApp",
+        "telegramLabel": "Telegram",
+        "briefTitle": "What to include in a message",
+        "brief": [
+          "The outcome you need, in plain words.",
+          "Your timeline and a rough budget range.",
+          "Any device, platform, or workflow constraints."
+        ],
+        "responseLabel": "Response time",
+        "responseValue": "Usually within one working day (GMT+6)."
+      },
+      "evidence": {
+        "title": "Claims, Evidence & Limits — Sobuj Miah",
+        "description": "Public sources, project evidence, and clear claim limits for Sobuj Miah’s portfolio, work history, and service offers.",
+        "keywords": [
+          "Sobuj Miah evidence",
+          "portfolio claims",
+          "project sources",
+          "Ternux evidence",
+          "ADT evidence",
+          "LAI evidence",
+          "verified results",
+          "evidence page"
+        ],
+        "eyebrow": "EVIDENCE · SOURCES AND SCOPE",
+        "headline": "What the public evidence supports.",
+        "lede": "Project descriptions are linked to their public source. Read the supporting detail alongside each project’s current status and limits.",
+        "note": "Project evidence is drawn from public repositories and documented project records; it is not an independent audit. Work history is self-reported, and service descriptions are offers rather than completed client outcomes.",
+        "limitLabel": "SCOPE / LIMIT",
+        "sourceLabel": "Open public source",
+        "researchLink": "See verified, experimental, and unclaimed work",
+        "claimLabel": "CLAIM",
+        "evidenceLabel": "EVIDENCE",
+        "howTitle": "How to verify a claim",
+        "how": [
+          "Open the repository and supporting report linked beside each project claim.",
+          "Compare the claim with the dated test record, device, model, and conditions.",
+          "Treat pre-releases and experimental paths as such; do not infer stable support.",
+          "Check the stated limits before applying a result to another device or workload."
+        ]
+      }
+    },
+    "bn": {
+      "home": {
+        "title": "সবুজ মিয়া — স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী",
+        "description": "সাভার, ঢাকার স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম নির্মাতা সবুজ মিয়া। ব্যবহারিক সফটওয়্যার, ওয়েব অ্যাপ্লিকেশন, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম এবং লোকাল এআই নিয়ে কাজ করেন।",
+        "keywords": [
+          "সবুজ মিয়া",
+          "সফটওয়্যার প্রকৌশলী বাংলাদেশ",
+          "এআই সিস্টেম নির্মাতা",
+          "ওয়েব ডেভেলপার সাভার",
+          "সফটওয়্যার ডেভেলপমেন্ট",
+          "অ্যান্ড্রয়েড লিনাক্স",
+          "লোকাল এআই",
+          "ডিজিটাল সিস্টেম"
+        ],
+        "eyebrow": "স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী · সাভার, ঢাকা",
+        "headline": "বাস্তব জীবনের কাজে লাগে—এমন সিস্টেম নির্মাণ।",
+        "deck": "ব্যবহারিক প্রয়োজনে সফটওয়্যার, ওয়েব অ্যাপ, অ্যান্ড্রয়েড-লিনাক্স সিস্টেম ও লোকাল এআই কর্মপ্রবাহ তৈরি করি।",
+        "primary": "কাজ নিয়ে কথা বলুন",
+        "secondary": "প্রকল্প দেখুন"
+      },
+      "about": {
+        "title": "সবুজ মিয়া সম্পর্কে — স্বশিক্ষিত সফটওয়্যার নির্মাতা ও ওয়েব ডেভেলপার",
+        "description": "সবুজ মিয়া (Sobuj Miah) সাভার, ঢাকার একজন স্বশিক্ষিত সফটওয়্যার নির্মাতা ও ওয়েব ডেভেলপার। Android, Termux, Linux, লোকাল এআই এবং অফিস পরিচালনার বাস্তব কাজ ও প্রকল্পের পরিচিতি।",
+        "keywords": [
+          "সবুজ মিয়া পরিচিতি",
+          "Sobuj Miah profile",
+          "স্বশিক্ষিত সফটওয়্যার ডেভেলপার",
+          "ওয়েব ডেভেলপার বাংলাদেশ",
+          "অ্যান্ড্রয়েডে লিনাক্স",
+          "Termux",
+          "লোকাল এআই",
+          "সাভার ঢাকা"
+        ],
+        "eyebrow": "পরিচিতি · পরিচালনা ও প্রকৌশল",
+        "headline": "পরিচালনার শৃঙ্খলা। প্রকৌশলের কৌতূহল।",
+        "lede": "দাপ্তরিক কাজ সামলানোর পাশাপাশি কাজকে সহজ করে এমন টুলও তৈরি করি।",
+        "paragraphs": [
+          "আমি সবুজ মিয়া—ঢাকার সাভারে বসবাসকারী একজন অফিস প্রশাসক ও স্বশিক্ষিত সিস্টেম নির্মাতা। সৌদি আরবের শিল্প প্রকল্পের সাইট থেকে বাংলাদেশের একটি শিক্ষা প্রতিষ্ঠানের দৈনন্দিন প্রশাসনিক কাজ—দুই ধরনের পরিবেশেই কাজ করেছি।",
+          "প্রকল্প সাইটে অগ্নিনিরাপত্তা পর্যবেক্ষণ, অগ্রগতি প্রতিবেদন, বৈদ্যুতিক কাজ ও সমন্বয়ের দায়িত্ব ছিল। নির্ভুলতা জরুরি ছিল: তথ্য যত্ন করে সংগ্রহ, যাচাই এবং পরিষ্কারভাবে জানাতে হতো।",
+          "একই পদ্ধতি এখন আমার প্রশাসনিক ও ডিজিটাল পরিচালনার কাজে অনুসরণ করি: নথি গুছিয়ে রাখা, কাজের খুঁটিনাটি শেষ করা, আর ব্যবহারিক টুলে workflow সহজ করা।",
+          "এর পাশাপাশি অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করে বাস্তব সিস্টেম তৈরি ও নথিবদ্ধ করতে করতে লিনাক্স, অ্যান্ড্রয়েড ও সফটওয়্যার প্রকৌশল শিখেছি। মাপা ফলাফলকে পরীক্ষা-নিরীক্ষা ও ভবিষ্যৎ পরিকল্পনা থেকে আলাদা রাখি।"
+        ],
+        "principleTitle": "কাজের নীতি",
+        "principle": "কাজ নথিবদ্ধ করি। রিপোর্টের আগে যাচাই করি। ফলাফলের দায় নিই।",
+        "factsTitle": "সংক্ষেপে",
+        "educationLabel": "শিক্ষা",
+        "educationValue": "স্বশিক্ষিত",
+        "availabilityLabel": "কাজের সুযোগ",
+        "availabilityValue": "ফ্রিল্যান্স ও রিমোট কাজের জন্য উন্মুক্ত",
+        "experienceLabel": "অভিজ্ঞতা",
+        "experienceValue": "৯+ বছর, স্ব-প্রতিবেদিত",
+        "languagesTitle": "ভাষা",
+        "capabilitiesTitle": "ব্যবহারিক দক্ষতার বিস্তৃত পরিসর।",
+        "capabilitiesEyebrow": "দক্ষতা"
+      },
+      "services": {
+        "title": "সফটওয়্যার, ওয়েবসাইট ও Linux সেটআপ সেবা — সবুজ মিয়া",
+        "description": "বাংলাদেশে ওয়েবসাইট তৈরি, কাস্টম সফটওয়্যার, Android-এ Termux ও Linux সেটআপ, লোকাল এআই, কম্পিউটার সহায়তা, এসইও এবং অফিস পরিচালনার ব্যবহারিক সেবা।",
+        "keywords": [
+          "ওয়েবসাইট তৈরি বাংলাদেশ",
+          "ওয়েব ডেভেলপমেন্ট ঢাকা",
+          "কাস্টম সফটওয়্যার ডেভেলপমেন্ট",
+          "Termux Linux সেটআপ",
+          "অ্যান্ড্রয়েডে Debian সেটআপ",
+          "লোকাল এআই সেটআপ",
+          "কম্পিউটার সার্ভিস",
+          "টেকনিক্যাল এসইও",
+          "অফিস প্রশাসন সেবা"
+        ],
+        "eyebrow": "সেবা · ব্যবহারিক সহায়তা",
+        "headline": "কোন কাজের দায়িত্ব আমি নিতে পারি?",
+        "lede": "কাজের ধরন জানতে প্রতিটি সেবা দেখুন। আপনার workflow অনুযায়ী পরিধি ও deliverable ঠিক হবে।",
+        "detailLabel": "সেবার বিবরণ",
+        "deliverablesLabel": "যে কাজগুলো করা যায়",
+        "contactLabel": "এই সেবা নিয়ে কথা বলুন",
+        "backLabel": "সব সেবা",
+        "faqTitle": "সাধারণ প্রশ্ন",
+        "faqIntro": "scope, platform এবং কাজ কীভাবে শুরু হয়—সংক্ষিপ্ত উত্তর।",
+        "faq": [
+          {
+            "question": "আপনি কি Android-এ Linux setup করে দেন?",
+            "answer": "হ্যাঁ। Termux ও Linux-on-Android environment—Debian, Xfce, Termux:X11 এবং ডিভাইসভিত্তিক graphics path—পরিকল্পনা ও troubleshooting করি। ফলাফলের আগে ডিভাইস আসলে কী সমর্থন করে তা যাচাই করি।"
+          },
+          {
+            "question": "ছোট ব্যবসার জন্য ওয়েবসাইট বানাবেন?",
+            "answer": "হ্যাঁ। স্পষ্ট content structure, responsive layout, search metadata এবং প্রযোজ্য হলে GitHub Pages deployment-সহ লক্ষ্যভিত্তিক ওয়েবসাইট পরিকল্পনা ও তৈরি করি।"
+          },
+          {
+            "question": "ঢাকার বাইরের client-এর সঙ্গে কাজ করেন?",
+            "answer": "হ্যাঁ। বাংলাদেশ ও বিদেশে remote কাজ করি। বেশিরভাগ কাজ একটি সংক্ষিপ্ত call বা লিখিত brief দিয়ে শুরু হয়।"
+          },
+          {
+            "question": "প্রকল্পের scope কীভাবে ঠিক হয়?",
+            "answer": "কাজ শুরুর আগে সমস্যা, deliverable, সময়সীমা এবং কোন কাজ scope-এর বাইরে তা নির্ধারণ করি। পরিবর্তন লিখিতভাবে নিশ্চিত হয়।"
+          },
+          {
+            "question": "লোকাল AI-তে আপনার অভিজ্ঞতা কী?",
+            "answer": "Android ও Linux-এ llama.cpp ও GGUF model দিয়ে CPU-first local inference setup করি। GPU ও NPU path নির্দিষ্ট ডিভাইসে যাচাই না হলে দাবি করি না।"
+          },
+          {
+            "question": "search ranking-এর নিশ্চয়তা দেবেন?",
+            "answer": "না। technical ও editorial SEO-এর মৌলিক বিষয়গুলো দেখি; ranking প্রতিযোগিতা, content এবং search engine-এর সিদ্ধান্তের ওপর নির্ভর করে।"
+          },
+          {
+            "question": "আপনি কি Android অ্যাপ বা কাস্টম সফটওয়্যার তৈরি করেন?",
+            "answer": "হ্যাঁ। Android ও Flutter অ্যাপ, ওয়েব অ্যাপ্লিকেশন এবং নির্দিষ্ট কাজের উপযোগী কাস্টম টুল তৈরি করি। কাজ শুরুর আগে প্ল্যাটফর্ম, deliverable ও সীমাবদ্ধতা ঠিক করা হয়।"
+          },
+          {
+            "question": "আগে থেকে থাকা কোনো প্রকল্প উন্নত বা troubleshooting করতে পারবেন?",
+            "answer": "হ্যাঁ। বিদ্যমান codebase পর্যালোচনা, সমস্যা পুনরায় তৈরি করে দেখা, ব্যবহারিক সমাধান শনাক্ত এবং পরিবর্তনের নথি তৈরি করতে পারি। কাজের পরিধি source code ও প্রয়োজনীয় access-এর ওপর নির্ভর করে।"
+          },
+          {
+            "question": "আপনি কি source code ও handover notes দেন?",
+            "answer": "চুক্তিভিত্তিক development-এর handover-এ source code, setup নির্দেশনা, deployment notes এবং জানা সীমাবদ্ধতা রাখা যায়। মালিকানা ও third-party licence-এর শর্ত প্রকল্পের scope-এ নির্ধারিত হয়।"
+          },
+          {
+            "question": "নির্দিষ্ট Android ডিভাইসে সমাধান পরীক্ষা করতে পারবেন?",
+            "answer": "ডিভাইস ও সফটওয়্যার যাচাই করে সমর্থিত পথ পরীক্ষা করতে পারি। ফলাফল পরীক্ষিত ডিভাইসের জন্য প্রযোজ্য; একে সব ডিভাইসের সামঞ্জস্যের নিশ্চয়তা হিসেবে ধরা হয় না।"
+          },
+          {
+            "question": "ওয়েবসাইট deploy ও maintenance করতে পারবেন?",
+            "answer": "হ্যাঁ। কাজের scope অনুযায়ী GitHub Pages বা অন্য hosting platform-এ deployment, domain ও metadata পরীক্ষা এবং handover করা যায়। নিয়মিত maintenance আলাদা করে নির্ধারণ করা হয়।"
+          }
+        ]
+      },
+      "experience": {
+        "title": "কাজের অভিজ্ঞতা — সফটওয়্যার নির্মাণ, প্রকৌশল ও ডিজিটাল পরিচালনা",
+        "description": "বাংলাদেশ ও সৌদি আরবে সফটওয়্যার নির্মাণ, লিনাক্স ও অ্যান্ড্রয়েড সিস্টেম, অফিস প্রশাসন, সমন্বয়, শিল্প পরিচালনা এবং ডিজিটাল সেবায় স্ব-প্রতিবেদিত কাজের ইতিহাস।",
+        "keywords": [
+          "সবুজ মিয়ার অভিজ্ঞতা",
+          "অফিস প্রশাসক ঢাকা",
+          "সাইট সমন্বয়কারী সৌদি আরব",
+          "অগ্রগতি প্রতিবেদক",
+          "ইলেকট্রিশিয়ান সৌদি আরব",
+          "ইমেইল মার্কেটিং",
+          "অফিস প্রশাসকের অভিজ্ঞতা",
+          "সাইট সমন্বয়কারীর অভিজ্ঞতা",
+          "সৌদি আরবে কাজের অভিজ্ঞতা",
+          "Pro-Jukti Info Tech",
+          "স্বাধীন সফটওয়্যার ডেভেলপার",
+          "অ্যান্ড্রয়েড ও লিনাক্স প্রকৌশল",
+          "ডিজিটাল পরিচালনা"
+        ],
+        "eyebrow": "অভিজ্ঞতা · বাংলাদেশ ও সৌদি আরব",
+        "headline": "দুই দেশে ৯+ বছরের কাজের অভিজ্ঞতা।",
+        "lede": "শিল্প প্রকল্প সাইট থেকে দৈনন্দিন অফিস পরিচালনা—কাজের কেন্দ্রে নির্ভুলতা ও follow-through।",
+        "experienceNote": "তারিখগুলো আমার দেওয়া কাজের ইতিহাস অনুযায়ী।",
+        "summary": "৮টি দায়িত্ব · ২টি দেশ · ২০১৫ — বর্তমান"
+      },
+      "projects": {
+        "title": "প্রযুক্তি প্রকল্প — Ternux, LAI, ADT ও Android সফটওয়্যার",
+        "description": "সবুজ মিয়ার তৈরি ও নথিবদ্ধ প্রযুক্তি প্রকল্প: Termux-এ Android Linux workstation Ternux, llama.cpp-ভিত্তিক লোকাল AI-এর LAI, ARM64 toolchain ADT এবং অন্যান্য সফটওয়্যার।",
+        "keywords": [
+          "Ternux প্রকল্প",
+          "Android Linux workstation",
+          "Termux Debian",
+          "LAI লোকাল এআই",
+          "ADT ARM64 toolchain",
+          "GGEN Flutter",
+          "Songjog ব্যবসার হিসাব অ্যাপ",
+          "সবুজ মিয়ার GitHub প্রকল্প"
+        ],
+        "eyebrow": "প্রকল্প · সোর্স-লিংকসহ",
+        "headline": "বাস্তব সীমাবদ্ধতা মেটাতে তৈরি।",
+        "lede": "অ্যান্ড্রয়েড, ARM64 লিনাক্স, এআই, সফটওয়্যার টুল এবং ব্যবহারিক ডিজিটাল কাজের কয়েকটি পাবলিক প্রকল্প।",
+        "repoLabel": "Repository দেখুন",
+        "statusLabel": "প্রকল্পের সীমা",
+        "detailsLabel": "প্রকল্পের বিবরণ",
+        "stackLabel": "Stack",
+        "highlightsLabel": "যা করে",
+        "evidenceLabel": "প্রকৌশলগত প্রমাণ",
+        "overviewLabel": "সংক্ষিপ্ত বিবরণ",
+        "roleLabel": "দায়িত্ব",
+        "stateLabel": "অবস্থা",
+        "repoLabelShort": "GitHub"
+      },
+      "research": {
+        "title": "প্রযুক্তি গবেষণা ও পরীক্ষা — Android Linux, Termux ও লোকাল AI",
+        "description": "Android ফোনে Linux desktop, Termux graphics, ARM64 toolchain, llama.cpp ও লোকাল এআই নিয়ে সবুজ মিয়ার বাস্তব পরীক্ষা, যাচাইকৃত ফল এবং সীমাবদ্ধতা।",
+        "keywords": [
+          "অ্যান্ড্রয়েডে লিনাক্স গবেষণা",
+          "Termux graphics",
+          "Android Vulkan",
+          "ARM64 Linux toolchain",
+          "llama.cpp Android",
+          "লোকাল এআই পরীক্ষা"
+        ],
+        "eyebrow": "গবেষণা · দাবির আগে প্রমাণ",
+        "headline": "সীমা স্পষ্ট রেখে পরীক্ষা করি।",
+        "lede": "কী কাজ করেছে, কোথায় ব্যর্থ হয়েছে, আর কী এখনো প্রমাণ করা বাকি—সব নথিবদ্ধ করি। পরীক্ষামূলক পথকে তৈরি পণ্য বলে দেখাই না।",
+        "verifiedTitle": "প্রকল্পে যাচাই করা",
+        "experimentalTitle": "পরীক্ষামূলক বা যাচাই চলছে",
+        "plannedTitle": "কাজ করছে বলে দাবি করা হয় না",
+        "lastReviewed": "শেষ পর্যালোচনা নভেম্বর ২০২৬",
+        "researchNote": "কোনো ফলাফল তখনই যাচাইকৃত গণ্য হয় যখন ডিভাইস, software build ও test condition লিপিবদ্ধ থাকে। বাকি সব পরীক্ষা হিসেবে চিহ্নিত থাকে।"
+      },
+      "contact": {
+        "title": "সবুজ মিয়ার সঙ্গে যোগাযোগ — সফটওয়্যার ও ওয়েব ডেভেলপমেন্ট",
+        "description": "ওয়েবসাইট তৈরি, কাস্টম সফটওয়্যার, Android-এ Linux ও Termux সেটআপ, লোকাল AI বা ডিজিটাল সহায়তার কাজ নিয়ে সাভার, ঢাকার সবুজ মিয়ার সঙ্গে যোগাযোগ করুন।",
+        "keywords": [
+          "সবুজ মিয়া যোগাযোগ",
+          "ওয়েব ডেভেলপার নিয়োগ",
+          "সফটওয়্যার ডেভেলপার বাংলাদেশ",
+          "ওয়েবসাইট তৈরি ঢাকা",
+          "Termux Linux সহায়তা",
+          "Android Linux setup"
+        ],
+        "eyebrow": "যোগাযোগ · সাভার, ঢাকা",
+        "headline": "পরবর্তী ধাপটা বাস্তবসম্মত করি।",
+        "lede": "কাজটি, সীমাবদ্ধতা এবং আপনার দরকারি ফলাফলটি জানান। ফ্রিল্যান্স ও রিমোট কাজের জন্য আমি উন্মুক্ত।",
+        "emailLabel": "ইমেইল",
+        "phoneLabel": "ফোন / হোয়াটসঅ্যাপ",
+        "telegramLabel": "টেলিগ্রাম",
+        "briefTitle": "বার্তায় কী লিখবেন",
+        "brief": [
+          "আপনার দরকারি ফলাফল—সহজ ভাষায়।",
+          "আপনার সময়সীমা ও বাজেটের ধারণা।",
+          "ডিভাইস, platform বা workflow-এর সীমাবদ্ধতা।"
+        ],
+        "responseLabel": "সাড়ার সময়",
+        "responseValue": "সাধারণত এক কর্মদিবসের মধ্যে (GMT+6)।"
+      },
+      "evidence": {
+        "title": "দাবি, প্রমাণ ও সীমাবদ্ধতা — সবুজ মিয়া",
+        "description": "সবুজ মিয়ার পোর্টফোলিওর দাবির পাশে পাবলিক সোর্স, প্রকল্পের প্রমাণ এবং কাজের ইতিহাস ও সেবার সীমা।",
+        "keywords": [
+          "সবুজ মিয়ার প্রমাণ",
+          "পোর্টফোলিওর দাবি",
+          "প্রকল্পের সোর্স",
+          "Ternux প্রমাণ",
+          "ADT প্রমাণ",
+          "LAI প্রমাণ",
+          "যাচাইকৃত ফলাফল"
+        ],
+        "eyebrow": "প্রমাণ · সোর্স ও কাজের পরিধি",
+        "headline": "পাবলিক প্রমাণে যা সমর্থিত।",
+        "lede": "প্রকল্পের বিবরণের সঙ্গে পাবলিক সোর্স যুক্ত আছে। প্রতিটি প্রকল্পের বর্তমান অবস্থা ও সীমার সঙ্গে প্রমাণ মিলিয়ে দেখুন।",
+        "note": "প্রকল্পের প্রমাণ পাবলিক repository ও নথিবদ্ধ প্রকল্পের তথ্য থেকে নেওয়া; এটি স্বাধীন audit নয়। কাজের ইতিহাস স্ব-প্রতিবেদিত, আর সেবার বিবরণ ভবিষ্যৎ কাজের প্রস্তাব—সম্পন্ন client outcome নয়।",
+        "limitLabel": "পরিধি / সীমা",
+        "sourceLabel": "পাবলিক সোর্স দেখুন",
+        "researchLink": "যাচাইকৃত, পরীক্ষামূলক ও অদাবিকৃত কাজ দেখুন",
+        "claimLabel": "দাবি",
+        "evidenceLabel": "প্রমাণ",
+        "howTitle": "কীভাবে দাবি যাচাই করবেন",
+        "how": [
+          "প্রতিটি প্রকল্পের দাবির পাশে দেওয়া repository ও supporting report খুলুন।",
+          "দাবির সঙ্গে তারিখযুক্ত test record, device, model এবং পরীক্ষার শর্ত মিলিয়ে দেখুন।",
+          "Pre-release ও পরীক্ষামূলক পথকে সেভাবেই বিবেচনা করুন; stable support ধরে নেবেন না।",
+          "অন্য ডিভাইস বা workload-এ ফল প্রয়োগের আগে উল্লেখ করা সীমা দেখুন।"
+        ]
+      }
+    }
+  },
+  "services": [
+    {
+      "slug": "web-development",
+      "icon": "web",
+      "group": "engineering",
+      "title": {
+        "en": "Website Development",
+        "bn": "ওয়েবসাইট ডেভেলপমেন্ট"
+      },
+      "summary": {
+        "en": "Fast, responsive websites that explain the work and make the next step clear.",
+        "bn": "দ্রুত, responsive ওয়েবসাইট—যা কাজটি পরিষ্কারভাবে তুলে ধরে এবং পরবর্তী পদক্ষেপ সহজ করে।"
+      },
+      "detail": {
+        "en": "Plan and build a focused website for a person, service, or small organisation. Work can include content structure, responsive layouts, accessible interactions, search metadata, and GitHub Pages deployment.",
+        "bn": "ব্যক্তি, সেবা বা ছোট প্রতিষ্ঠানের জন্য লক্ষ্যভিত্তিক ওয়েবসাইট পরিকল্পনা ও তৈরি। কাজের মধ্যে content structure, responsive layout, accessible interaction, search metadata এবং GitHub Pages deployment থাকতে পারে।"
+      },
+      "keywords": [
+        "website development Dhaka",
+        "responsive website",
+        "portfolio website",
+        "GitHub Pages",
+        "SEO metadata",
+        "static site",
+        "website development Bangladesh",
+        "GitHub Pages hosting",
+        "portfolio website design",
+        "landing page",
+        "technical SEO audit",
+        "Core Web Vitals",
+        "bilingual website",
+        "ওয়েবসাইট তৈরি",
+        "ওয়েবসাইট ডেভেলপমেন্ট বাংলাদেশ",
+        "বাংলা ওয়েবসাইট",
+        "ওয়েব ডিজাইন ঢাকা"
+      ],
+      "deliverables": {
+        "en": [
+          "Page and navigation structure",
+          "Responsive implementation",
+          "Page titles, descriptions, and social metadata",
+          "Build and deployment guidance"
+        ],
+        "bn": [
+          "পেজ ও navigation structure",
+          "Responsive implementation",
+          "পেজের title, description ও social metadata",
+          "Build ও deployment নির্দেশনা"
+        ]
+      },
+      "metaTitle": {
+        "bn": "ওয়েবসাইট তৈরি ও ডেভেলপমেন্ট — বাংলাদেশ"
+      },
+      "metaDescription": {
+        "bn": "বাংলাদেশে ব্যক্তি, সেবা ও ছোট প্রতিষ্ঠানের জন্য responsive ওয়েবসাইট তৈরি। পরিষ্কার content, mobile-friendly design, বাংলা ও ইংরেজি পেজ, search metadata এবং deployment—প্রয়োজন অনুযায়ী।"
+      }
+    },
+    {
+      "slug": "software-development",
+      "icon": "software",
+      "group": "engineering",
+      "title": {
+        "en": "Custom Software Development",
+        "bn": "কাস্টম সফটওয়্যার ডেভেলপমেন্ট"
+      },
+      "summary": {
+        "en": "Small, purpose-built software and workflow tools around a clearly defined need.",
+        "bn": "স্পষ্ট প্রয়োজনকে কেন্দ্র করে ছোট, নির্দিষ্ট সফটওয়্যার ও workflow tool।"
+      },
+      "detail": {
+        "en": "Shape a problem into a practical software feature, prototype, or internal tool. Requirements, supported platforms, data boundaries, and what is not included are made explicit before implementation.",
+        "bn": "সমস্যাকে ব্যবহারিক software feature, prototype বা internal tool-এ রূপ দেওয়া। implementation-এর আগে requirement, supported platform, data boundary এবং কোন কাজ scope-এর বাইরে তা স্পষ্ট করা হয়।"
+      },
+      "keywords": [
+        "custom software Bangladesh",
+        "workflow tool",
+        "prototype",
+        "internal tool",
+        "workflow automation",
+        "prototype to production",
+        "Flutter app development",
+        "desktop application",
+        "CLI tool development",
+        "কাস্টম সফটওয়্যার",
+        "সফটওয়্যার ডেভেলপমেন্ট বাংলাদেশ",
+        "Android app development",
+        "Flutter developer"
+      ],
+      "deliverables": {
+        "en": [
+          "Requirements and feature scope",
+          "Prototype or focused implementation",
+          "Source and operating instructions",
+          "Checks for the agreed workflow"
+        ],
+        "bn": [
+          "Requirement ও feature scope",
+          "Prototype বা লক্ষ্যভিত্তিক implementation",
+          "Source code ও ব্যবহার নির্দেশনা",
+          "নির্ধারিত workflow-এর check"
+        ]
+      },
+      "metaTitle": {
+        "bn": "কাস্টম সফটওয়্যার ডেভেলপমেন্ট — সবুজ মিয়া"
+      },
+      "metaDescription": {
+        "bn": "নির্দিষ্ট সমস্যা সমাধানের জন্য ছোট সফটওয়্যার, workflow tool, prototype ও Android বা desktop application তৈরি। কাজ শুরুর আগে requirement, platform ও deliverable নির্ধারণ করা হয়।"
+      }
+    },
+    {
+      "slug": "computer-support",
+      "icon": "computer",
+      "group": "operations",
+      "title": {
+        "en": "Computer Support",
+        "bn": "কম্পিউটার সহায়তা"
+      },
+      "summary": {
+        "en": "Practical diagnosis and setup help for everyday computer and office workflows.",
+        "bn": "দৈনন্দিন কম্পিউটার ও অফিস workflow-এর ব্যবহারিক diagnosis এবং setup সহায়তা।"
+      },
+      "detail": {
+        "en": "Troubleshoot common operating-system, software, file-management, and office-application problems. The work starts from observed symptoms and ends with clear notes on what was changed and how to verify it.",
+        "bn": "সাধারণ operating-system, software, file management এবং office application-এর সমস্যা খুঁজে সমাধান করা। লক্ষণ পর্যবেক্ষণ দিয়ে কাজ শুরু হয়; কী বদলানো হয়েছে এবং কীভাবে যাচাই করবেন—তা লিখে শেষ হয়।"
+      },
+      "keywords": [
+        "computer support Dhaka",
+        "PC troubleshooting",
+        "office computer setup",
+        "virus removal",
+        "hardware upgrade",
+        "Windows and Linux support",
+        "printer and network setup",
+        "কম্পিউটার সার্ভিস সাভার",
+        "কম্পিউটার সমস্যা সমাধান",
+        "Windows Linux support"
+      ],
+      "deliverables": {
+        "en": [
+          "Issue triage and reproduction notes",
+          "Setup or configuration assistance",
+          "File and office workflow guidance",
+          "Clear handover notes"
+        ],
+        "bn": [
+          "সমস্যা বাছাই ও পুনরায় দেখার নোট",
+          "Setup বা configuration সহায়তা",
+          "ফাইল ও অফিস workflow নির্দেশনা",
+          "পরিষ্কার handover note"
+        ]
+      },
+      "metaTitle": {
+        "bn": "কম্পিউটার সমস্যা সমাধান ও সেটআপ — সাভার, ঢাকা"
+      },
+      "metaDescription": {
+        "bn": "Windows ও Linux কম্পিউটার, software, file management এবং office application-এর সাধারণ সমস্যা নির্ণয় ও ব্যবহারিক setup সহায়তা।"
+      }
+    },
+    {
+      "slug": "android-support",
+      "icon": "android",
+      "group": "operations",
+      "title": {
+        "en": "Android Support",
+        "bn": "অ্যান্ড্রয়েড সহায়তা"
+      },
+      "summary": {
+        "en": "Device, app, and mobile-workflow troubleshooting with clear limits and consent.",
+        "bn": "স্পষ্ট সীমা ও সম্মতিসহ ডিভাইস, অ্যাপ এবং mobile workflow-এর সমস্যা সমাধান।"
+      },
+      "detail": {
+        "en": "Help diagnose Android application and device-workflow issues, organise files and settings for a task, or assess a phone-based development setup. Any device change is discussed first and kept within the agreed scope.",
+        "bn": "অ্যান্ড্রয়েড অ্যাপ ও device workflow-এর সমস্যা diagnosis, কাজের জন্য ফাইল ও setting গুছানো, অথবা ফোনভিত্তিক development setup পর্যালোচনায় সহায়তা। ডিভাইসে পরিবর্তনের আগে আলোচনা হয় এবং তা নির্ধারিত scope-এ সীমিত থাকে।"
+      },
+      "keywords": [
+        "Android support",
+        "phone troubleshooting",
+        "Android setup",
+        "Android storage cleanup",
+        "Termux installation help",
+        "developer mode setup",
+        "mobile Linux setup",
+        "Android ফোন সেটআপ",
+        "অ্যান্ড্রয়েড সমস্যা সমাধান",
+        "Termux setup help",
+        "Android developer setup"
+      ],
+      "deliverables": {
+        "en": [
+          "Scoped troubleshooting",
+          "App and workflow setup notes",
+          "Compatibility findings",
+          "A repeatable checklist"
+        ],
+        "bn": [
+          "নির্ধারিত সীমায় troubleshooting",
+          "অ্যাপ ও workflow setup note",
+          "সামঞ্জস্যের ফলাফল",
+          "পুনরায় ব্যবহারযোগ্য checklist"
+        ]
+      },
+      "metaTitle": {
+        "bn": "Android ফোন ও অ্যাপ সেটআপ সহায়তা — বাংলাদেশ"
+      },
+      "metaDescription": {
+        "bn": "Android ফোন, application, storage, developer settings এবং mobile workflow-এর সমস্যা নির্ণয় ও setup সহায়তা; পরিবর্তনের আগে কাজের সীমা নিশ্চিত করা হয়।"
+      }
+    },
+    {
+      "slug": "business-technology",
+      "icon": "business",
+      "group": "operations",
+      "title": {
+        "en": "Business Technology",
+        "bn": "ব্যবসায়িক প্রযুক্তি"
+      },
+      "summary": {
+        "en": "Connect a real office workflow to the right tools, records, and handover process.",
+        "bn": "বাস্তব অফিস workflow-কে উপযুক্ত tool, record ও handover পদ্ধতির সঙ্গে যুক্ত করা।"
+      },
+      "detail": {
+        "en": "Review a recurring business task and find a manageable way to organise it with available digital tools. The aim is reliable follow-through and understandable records—not adding technology for its own sake.",
+        "bn": "বারবার করা ব্যবসায়িক কাজ পর্যালোচনা করে বিদ্যমান digital tool দিয়ে কীভাবে গুছিয়ে নেওয়া যায় তা খোঁজা। লক্ষ্য নির্ভরযোগ্য follow-through ও বোঝার মতো record—শুধু প্রযুক্তি যোগ করা নয়।"
+      },
+      "keywords": [
+        "business technology",
+        "office workflow",
+        "digital records",
+        "document digitisation",
+        "small business automation",
+        "Google Workspace setup",
+        "spreadsheet systems",
+        "ব্যবসায়িক প্রযুক্তি",
+        "অফিস workflow",
+        "ডিজিটাল রেকর্ড",
+        "ছোট ব্যবসার automation"
+      ],
+      "deliverables": {
+        "en": [
+          "Workflow map and friction points",
+          "Tool and record structure",
+          "Simple automation where appropriate",
+          "Staff-facing instructions"
+        ],
+        "bn": [
+          "Workflow map ও বাধার জায়গা",
+          "Tool ও record structure",
+          "প্রযোজ্য হলে সহজ automation",
+          "ব্যবহারকারীর জন্য নির্দেশনা"
+        ]
+      },
+      "metaTitle": {
+        "bn": "ব্যবসায়িক প্রযুক্তি ও ডিজিটাল ওয়ার্কফ্লো"
+      },
+      "metaDescription": {
+        "bn": "ছোট ব্যবসা ও অফিসের নথি, spreadsheet, digital record এবং দৈনন্দিন কাজকে উপযুক্ত software tool দিয়ে গুছিয়ে নেওয়ার সহায়তা।"
+      }
+    },
+    {
+      "slug": "graphics-design",
+      "icon": "design",
+      "group": "growth",
+      "title": {
+        "en": "Graphics Design",
+        "bn": "গ্রাফিক্স ডিজাইন"
+      },
+      "summary": {
+        "en": "Clear promotional graphics built for a specific audience and channel.",
+        "bn": "নির্দিষ্ট দর্শক ও প্রচারমাধ্যমের জন্য পরিষ্কার promotional graphic।"
+      },
+      "detail": {
+        "en": "Create practical social and promotional graphics with a clear message, consistent layout, and delivery sizes suited to the selected channel. Visual assets and copy are reviewed together so the final material is ready to use.",
+        "bn": "স্পষ্ট বার্তা, সঙ্গত layout এবং বেছে নেওয়া channel অনুযায়ী মাপসহ ব্যবহারিক social ও promotional graphic তৈরি। চূড়ান্ত উপকরণ ব্যবহারের উপযোগী করতে visual asset ও copy একসঙ্গে পর্যালোচনা করা হয়।"
+      },
+      "keywords": [
+        "graphics design Bangladesh",
+        "social media graphics",
+        "promotional design",
+        "brand identity",
+        "poster design",
+        "thumbnail design",
+        "vector logo",
+        "গ্রাফিক্স ডিজাইন বাংলাদেশ",
+        "সোশ্যাল মিডিয়া পোস্ট ডিজাইন",
+        "পোস্টার ডিজাইন",
+        "প্রচারমূলক ডিজাইন"
+      ],
+      "deliverables": {
+        "en": [
+          "Campaign or post graphics",
+          "Channel-ready exports",
+          "Reusable layout variants",
+          "Basic visual consistency notes"
+        ],
+        "bn": [
+          "Campaign বা post graphic",
+          "Channel-উপযোগী export",
+          "পুনরায় ব্যবহারযোগ্য layout variant",
+          "মৌলিক visual consistency note"
+        ]
+      },
+      "metaTitle": {
+        "bn": "সামাজিক মাধ্যম ও প্রচারের গ্রাফিক্স ডিজাইন"
+      },
+      "metaDescription": {
+        "bn": "সামাজিক মাধ্যম, পোস্টার, প্রচার এবং অনলাইন প্রকাশনার জন্য পরিষ্কার layout ও নির্দিষ্ট বার্তাভিত্তিক গ্রাফিক্স তৈরি।"
+      }
+    },
+    {
+      "slug": "office-administration",
+      "icon": "office",
+      "group": "operations",
+      "title": {
+        "en": "Office Administration",
+        "bn": "অফিস প্রশাসন"
+      },
+      "summary": {
+        "en": "Reliable back-office support for records, documents, registration, and coordination.",
+        "bn": "Record, document, registration ও সমন্বয়ে নির্ভরযোগ্য দাপ্তরিক সহায়তা।"
+      },
+      "detail": {
+        "en": "Support recurring administrative work such as document processing, filing, registration records, inbox follow-up, scheduling, and coordination. Access and handling stay limited to the records and tools required for the agreed task.",
+        "bn": "Document processing, filing, registration record, inbox follow-up, scheduling এবং coordination-এর মতো নিয়মিত প্রশাসনিক কাজে সহায়তা। access ও তথ্যের ব্যবহার নির্ধারিত কাজের প্রয়োজনীয় record ও tool-এ সীমিত থাকে।"
+      },
+      "keywords": [
+        "office administrator",
+        "document processing",
+        "records management Dhaka",
+        "office coordination",
+        "filing system",
+        "email correspondence",
+        "meeting scheduling",
+        "অফিস প্রশাসন সাভার",
+        "ডকুমেন্ট ম্যানেজমেন্ট",
+        "অফিস সমন্বয়",
+        "রেকর্ড সংরক্ষণ"
+      ],
+      "deliverables": {
+        "en": [
+          "Document preparation and filing",
+          "Registration and record updates",
+          "Inbox and schedule follow-up",
+          "Coordination and status summaries"
+        ],
+        "bn": [
+          "Document প্রস্তুতি ও filing",
+          "Registration ও record update",
+          "Inbox ও schedule follow-up",
+          "সমন্বয় ও কাজের অবস্থা সংক্ষেপ"
+        ]
+      },
+      "metaTitle": {
+        "bn": "অফিস প্রশাসন ও ডকুমেন্ট পরিচালনা"
+      },
+      "metaDescription": {
+        "bn": "ফাইল, নথি, registration record, scheduling, inbox follow-up এবং অফিস সমন্বয়ের নিয়মিত কাজে নির্ভরযোগ্য প্রশাসনিক সহায়তা।"
+      }
+    },
+    {
+      "slug": "data-entry",
+      "icon": "data",
+      "group": "operations",
+      "title": {
+        "en": "Data Entry & Data Work",
+        "bn": "ডেটা এন্ট্রি ও ডেটা-সংক্রান্ত কাজ"
+      },
+      "summary": {
+        "en": "Careful entry, cleanup, digitisation, and structured records with checks.",
+        "bn": "যাচাইসহ সতর্ক data entry, পরিষ্কারকরণ, digitisation ও structured record।"
+      },
+      "detail": {
+        "en": "Enter or convert information into a clear structure, clean inconsistencies without hiding source values, and check a sample or full set according to the agreed requirements. Reporting experience informs a verify-before-submit workflow.",
+        "bn": "তথ্যকে পরিষ্কার structure-এ আনা, মূল তথ্য আড়াল না করে অসঙ্গতি পরিষ্কার করা, এবং নির্ধারিত শর্ত অনুযায়ী sample বা পুরো dataset যাচাই করা। অগ্রগতি প্রতিবেদনের অভিজ্ঞতা থেকে submit-এর আগে যাচাইয়ের পদ্ধতি অনুসরণ করি।"
+      },
+      "keywords": [
+        "data entry",
+        "data cleanup",
+        "spreadsheet",
+        "digitisation",
+        "Excel data entry",
+        "data formatting",
+        "CRM data entry",
+        "Bangla and English typing",
+        "ডেটা এন্ট্রি বাংলাদেশ",
+        "বাংলা ইংরেজি টাইপিং",
+        "ডেটা পরিষ্কার",
+        "স্প্রেডশিট কাজ"
+      ],
+      "deliverables": {
+        "en": [
+          "Structured spreadsheet or records",
+          "Data cleanup and format conversion",
+          "Validation notes and exceptions",
+          "Progress reporting"
+        ],
+        "bn": [
+          "গুছানো spreadsheet বা record",
+          "Data cleanup ও format conversion",
+          "যাচাইয়ের নোট ও ব্যতিক্রম",
+          "অগ্রগতি প্রতিবেদন"
+        ]
+      },
+      "metaTitle": {
+        "bn": "ডেটা এন্ট্রি, Excel ও তথ্য গুছানোর কাজ"
+      },
+      "metaDescription": {
+        "bn": "বাংলা ও ইংরেজি ডেটা এন্ট্রি, spreadsheet formatting, তথ্য পরিষ্কার, digitisation এবং জমা দেওয়ার আগে record যাচাই।"
+      }
+    },
+    {
+      "slug": "digital-marketing",
+      "icon": "marketing",
+      "group": "growth",
+      "title": {
+        "en": "SEO & Digital Operations",
+        "bn": "এসইও ও ডিজিটাল পরিচালনা"
+      },
+      "summary": {
+        "en": "Search-friendly content updates and steady social or email operations.",
+        "bn": "Search-উপযোগী content update এবং নিয়মিত social বা email পরিচালনা।"
+      },
+      "detail": {
+        "en": "Maintain website content, page metadata, and social or email publishing workflows. SEO work focuses on technical and editorial basics; search positions and traffic outcomes are not guaranteed.",
+        "bn": "ওয়েবসাইটের content, page metadata এবং social বা email publishing workflow গুছিয়ে রাখা। SEO-তে technical ও editorial-এর মৌলিক বিষয়গুলো দেখা হয়; search ranking বা traffic-এর নিশ্চয়তা দেওয়া হয় না।"
+      },
+      "keywords": [
+        "SEO Dhaka",
+        "digital marketing",
+        "email marketing",
+        "social media management",
+        "keyword research",
+        "on-page SEO",
+        "local SEO Bangladesh",
+        "content optimisation",
+        "বাংলা SEO",
+        "টেকনিক্যাল SEO বাংলাদেশ",
+        "ওয়েবসাইট SEO",
+        "ডিজিটাল কনটেন্ট",
+        "অন-পেজ SEO"
+      ],
+      "deliverables": {
+        "en": [
+          "Page title and description review",
+          "Content updates and publishing checklist",
+          "Social page and group support",
+          "Email list and campaign coordination"
+        ],
+        "bn": [
+          "Page title ও description পর্যালোচনা",
+          "Content update ও publishing checklist",
+          "Social page ও group সহায়তা",
+          "Email list ও campaign coordination"
+        ]
+      },
+      "metaTitle": {
+        "bn": "টেকনিক্যাল SEO ও ডিজিটাল কনটেন্ট পরিচালনা"
+      },
+      "metaDescription": {
+        "bn": "ওয়েবসাইটের page title, description, বাংলা কনটেন্ট, internal link এবং social বা email publishing workflow গুছিয়ে দেওয়া। সার্চ র‍্যাঙ্কিংয়ের নিশ্চয়তা দেওয়া হয় না।"
+      }
+    },
+    {
+      "slug": "linux-systems",
+      "icon": "linux",
+      "group": "engineering",
+      "title": {
+        "en": "Linux & Android Workstation Setup",
+        "bn": "লিনাক্স ও অ্যান্ড্রয়েড ওয়ার্কস্টেশন সেটআপ"
+      },
+      "summary": {
+        "en": "Linux environments and phone-based workstations configured for a defined device and task.",
+        "bn": "নির্দিষ্ট ডিভাইস ও কাজ অনুযায়ী Linux environment এবং ফোনভিত্তিক workstation setup।"
+      },
+      "detail": {
+        "en": "Plan or troubleshoot Termux and Linux-on-Android environments, desktop sessions, developer tools, and graphics compatibility. Capabilities depend on the device and software stack; installation and graphics results are checked rather than assumed.",
+        "bn": "Termux ও Android-এ Linux environment, desktop session, developer tool এবং graphics compatibility পরিকল্পনা বা troubleshooting। সক্ষমতা ডিভাইস ও software stack-এর ওপর নির্ভরশীল; installation ও graphics ফল অনুমান না করে যাচাই করা হয়।"
+      },
+      "keywords": [
+        "Linux on Android",
+        "Termux",
+        "Debian",
+        "Termux:X11",
+        "PRoot",
+        "Linux workstation",
+        "proot-distro",
+        "ARM64 Linux",
+        "Linux desktop setup",
+        "open source tooling",
+        "shell scripting",
+        "অ্যান্ড্রয়েডে লিনাক্স সেটআপ",
+        "Termux Linux setup",
+        "Termux Debian setup",
+        "Android Linux desktop",
+        "PRoot Debian"
+      ],
+      "deliverables": {
+        "en": [
+          "Device and requirement assessment",
+          "Scoped setup or repair plan",
+          "Repeatable commands and diagnostics",
+          "Verified compatibility notes"
+        ],
+        "bn": [
+          "ডিভাইস ও requirement মূল্যায়ন",
+          "নির্ধারিত setup বা repair plan",
+          "পুনরায় চালানোর command ও diagnostic",
+          "যাচাইকৃত compatibility note"
+        ]
+      },
+      "metaTitle": {
+        "bn": "Android-এ Linux ও Termux সেটআপ সেবা"
+      },
+      "metaDescription": {
+        "bn": "Android ফোনে Termux, Debian, PRoot, Xfce desktop ও Termux:X11 setup এবং troubleshooting। graphics ও hardware support ডিভাইস অনুযায়ী পরীক্ষা করা হয়।"
+      }
+    },
+    {
+      "slug": "local-ai",
+      "icon": "ai",
+      "group": "engineering",
+      "title": {
+        "en": "Local AI & LLM Setup",
+        "bn": "লোকাল এআই ও এলএলএম সেটআপ"
+      },
+      "summary": {
+        "en": "Private, device-local AI experiments with hardware limits documented up front.",
+        "bn": "হার্ডওয়্যারের সীমা আগে নথিবদ্ধ করে ব্যক্তিগত, device-local AI পরীক্ষা।"
+      },
+      "detail": {
+        "en": "Assess a local inference use case, choose an appropriate model and runtime, and configure a CPU-first baseline where practical. GPU and NPU paths require device-specific validation and are never presented as working without evidence.",
+        "bn": "লোকাল inference-এর ব্যবহার যাচাই, উপযুক্ত model ও runtime নির্বাচন, এবং সম্ভব হলে CPU-first baseline configure করা। GPU ও NPU path ডিভাইসভিত্তিক যাচাই দাবি করে; প্রমাণ ছাড়া এগুলোকে সচল বলা হয় না।"
+      },
+      "keywords": [
+        "local AI",
+        "llama.cpp",
+        "GGUF",
+        "Android local LLM",
+        "private AI",
+        "offline AI",
+        "on-device inference",
+        "local model quantization",
+        "AI automation",
+        "open source models",
+        "অ্যান্ড্রয়েডে লোকাল এআই",
+        "অফলাইন AI setup",
+        "llama.cpp setup",
+        "GGUF model Android",
+        "লোকাল LLM",
+        "বাংলা AI"
+      ],
+      "deliverables": {
+        "en": [
+          "Use-case and device assessment",
+          "Model and runtime shortlist",
+          "Local setup and test notes",
+          "Known limits and fallback path"
+        ],
+        "bn": [
+          "ব্যবহার ও ডিভাইস মূল্যায়ন",
+          "Model ও runtime shortlist",
+          "Local setup ও test note",
+          "পরিচিত সীমা ও fallback পদ্ধতি"
+        ]
+      },
+      "metaTitle": {
+        "bn": "Android-এ লোকাল AI ও LLM সেটআপ"
+      },
+      "metaDescription": {
+        "bn": "Android বা Linux ডিভাইসে llama.cpp, GGUF model এবং offline local AI inference setup। CPU baseline যাচাই করা হয়; GPU ও NPU support আলাদা পরীক্ষার বিষয়।"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "role": {
+        "en": "Independent Developer",
+        "bn": "স্বাধীন সফটওয়্যার ডেভেলপার"
+      },
+      "organisation": "Pro-Jukti Info Tech",
+      "location": {
+        "en": "Savar, Dhaka",
+        "bn": "সাভার, ঢাকা"
+      },
+      "period": "Apr 2026 — Present",
+      "work": {
+        "en": [
+          "Build and maintain practical digital solutions across web, Android, Linux, and local business workflows.",
+          "Develop and validate Ternux, ADT, LAI, and GGEN, with hands-on work in Android development, ARM64/Linux environments, on-device AI, native tooling, and automation.",
+          "Provide technical support, computer troubleshooting, web services, SEO, and digital operations support for individuals, offices, and small businesses."
+        ],
+        "bn": [
+          "ওয়েব, অ্যান্ড্রয়েড, লিনাক্স এবং স্থানীয় ব্যবসার কর্মপ্রবাহের জন্য ব্যবহারিক ডিজিটাল সমাধান তৈরি ও রক্ষণাবেক্ষণ।",
+          "Ternux, ADT, LAI ও GGEN তৈরি ও যাচাই; Android development, ARM64/Linux environment, on-device AI, native tooling এবং automation নিয়ে হাতে-কলমে কাজ।",
+          "ব্যক্তি, অফিস ও ছোট ব্যবসার জন্য প্রযুক্তিগত সহায়তা, কম্পিউটার troubleshooting, ওয়েব সেবা, SEO এবং ডিজিটাল পরিচালনায় সহায়তা।"
+        ]
+      }
+    },
+    {
+      "role": {
+        "en": "Office Administrator",
+        "bn": "অফিস প্রশাসক"
+      },
+      "organisation": "Rabeya Education Family",
+      "location": {
+        "en": "Savar, Dhaka",
+        "bn": "সাভার, ঢাকা"
+      },
+      "work": {
+        "en": [
+          "Oversee daily administrative operations.",
+          "Maintain student registration records and office documents.",
+          "Coordinate social pages, groups, and routine communication.",
+          "Support website SEO and content updates; prepare promotional graphics and video."
+        ],
+        "bn": [
+          "দৈনন্দিন প্রশাসনিক কাজ তদারকি।",
+          "শিক্ষার্থী registration record ও অফিসের document সংরক্ষণ।",
+          "Social page, group ও নিয়মিত যোগাযোগ সমন্বয়।",
+          "ওয়েবসাইটের SEO ও content update-এ সহায়তা; প্রচারমূলক graphic ও video তৈরি।"
+        ]
+      },
+      "period": "Mar 2025 — Present"
+    },
+    {
+      "role": {
+        "en": "Computer Operator",
+        "bn": "কম্পিউটার অপারেটর"
+      },
+      "organisation": "Monika Enterprise",
+      "location": {
+        "en": "Savar, Dhaka",
+        "bn": "সাভার, ঢাকা"
+      },
+      "work": {
+        "en": [
+          "Handled online activities and digital presence.",
+          "Processed office documents and maintained filing."
+        ],
+        "bn": [
+          "Online activity ও digital presence পরিচালনা।",
+          "অফিসের document প্রক্রিয়াকরণ ও filing বজায় রাখা।"
+        ]
+      },
+      "period": "Sep 2022 — Feb 2023"
+    },
+    {
+      "role": {
+        "en": "Coordinator",
+        "bn": "সমন্বয়কারী"
+      },
+      "organisation": "Abdullah Trading Pvt Ltd",
+      "location": {
+        "en": "Jubail, Saudi Arabia",
+        "bn": "জুবাইল, সৌদি আরব"
+      },
+      "work": {
+        "en": [
+          "Coordinated site operations, logistics, and team communication."
+        ],
+        "bn": [
+          "সাইটের পরিচালনা, logistics ও দলের যোগাযোগ সমন্বয়।"
+        ]
+      },
+      "period": "2021 — 2022"
+    },
+    {
+      "role": {
+        "en": "Electrician",
+        "bn": "ইলেকট্রিশিয়ান"
+      },
+      "organisation": "Saudi Electricity Company & Khaled Juffali Company",
+      "location": {
+        "en": "Jeddah, Saudi Arabia",
+        "bn": "জেদ্দা, সৌদি আরব"
+      },
+      "work": {
+        "en": [
+          "Worked on electrical installation and maintenance in industrial and residential settings."
+        ],
+        "bn": [
+          "শিল্প ও আবাসিক পরিবেশে বৈদ্যুতিক installation ও maintenance-এর কাজ।"
+        ]
+      },
+      "period": "2020 — 2021"
+    },
+    {
+      "role": {
+        "en": "Progress Reporter",
+        "bn": "অগ্রগতি প্রতিবেদক"
+      },
+      "organisation": "Fadhli Gas Plant Project · PCMC",
+      "location": {
+        "en": "Saudi Arabia",
+        "bn": "সৌদি আরব"
+      },
+      "work": {
+        "en": [
+          "Collected daily progress information from the site.",
+          "Digitised field information into structured records.",
+          "Checked and submitted reports to project management."
+        ],
+        "bn": [
+          "সাইট থেকে দৈনিক কাজের অগ্রগতির তথ্য সংগ্রহ।",
+          "মাঠের তথ্য digitise করে structured record তৈরি।",
+          "যাচাই করে project management-এ প্রতিবেদন জমা।"
+        ]
+      },
+      "period": "2018 — 2020"
+    },
+    {
+      "role": {
+        "en": "Fire Watcher",
+        "bn": "ফায়ার ওয়াচার"
+      },
+      "organisation": "Fadhli Gas Plant Project · Saudi Aramco",
+      "location": {
+        "en": "Saudi Arabia",
+        "bn": "সৌদি আরব"
+      },
+      "work": {
+        "en": [
+          "Monitored work areas and equipment for fire hazards.",
+          "Maintained fire-prevention watch in high-risk work environments."
+        ],
+        "bn": [
+          "কাজের এলাকা ও যন্ত্রপাতিতে অগ্নিঝুঁকি পর্যবেক্ষণ।",
+          "উচ্চ ঝুঁকির কর্মপরিবেশে আগুন প্রতিরোধে নজরদারি।"
+        ]
+      },
+      "period": "2017 — 2018"
+    },
+    {
+      "role": {
+        "en": "Email Marketing Specialist",
+        "bn": "ইমেইল মার্কেটিং বিশেষজ্ঞ"
+      },
+      "organisation": "Freelance",
+      "location": {
+        "en": "Independent / Remote",
+        "bn": "স্বাধীন / রিমোট"
+      },
+      "work": {
+        "en": [
+          "Prepared targeted email campaigns and managed subscriber lists.",
+          "Developed digital-marketing skills through structured self-study."
+        ],
+        "bn": [
+          "লক্ষ্যভিত্তিক email campaign তৈরি ও subscriber list পরিচালনা।",
+          "পরিকল্পিতভাবে নিজে শিখে digital-marketing দক্ষতা গড়ে তোলা।"
+        ]
+      },
+      "period": "2015 — 2017"
+    }
+  ],
+  "skills": [
+    {
+      "title": {
+        "en": "Administration & Operations",
+        "bn": "প্রশাসন ও পরিচালনা"
+      },
+      "items": {
+        "en": [
+          "Office administration",
+          "Document processing",
+          "Records and filing",
+          "Data entry",
+          "Progress reporting",
+          "Online registration",
+          "Logistics coordination",
+          "Team communication"
+        ],
+        "bn": [
+          "অফিস প্রশাসন",
+          "Document processing",
+          "Record ও filing",
+          "Data entry",
+          "অগ্রগতি প্রতিবেদন",
+          "Online registration",
+          "Logistics সমন্বয়",
+          "দলের যোগাযোগ"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Computer & Office",
+        "bn": "কম্পিউটার ও অফিস"
+      },
+      "items": {
+        "en": [
+          "Microsoft Office",
+          "Google Workspace",
+          "File management",
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "OS troubleshooting"
+        ],
+        "bn": [
+          "Microsoft Office",
+          "Google Workspace",
+          "File management",
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "OS troubleshooting"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Digital & Marketing",
+        "bn": "ডিজিটাল ও মার্কেটিং"
+      },
+      "items": {
+        "en": [
+          "Social media management",
+          "Facebook pages and groups",
+          "Website SEO",
+          "Content updates",
+          "Email marketing",
+          "List management",
+          "Graphics design",
+          "Video creation"
+        ],
+        "bn": [
+          "Social media পরিচালনা",
+          "Facebook page ও group",
+          "Website SEO",
+          "Content update",
+          "Email marketing",
+          "List management",
+          "Graphics design",
+          "Video তৈরি"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Linux & Systems",
+        "bn": "লিনাক্স ও সিস্টেম"
+      },
+      "items": {
+        "en": [
+          "Linux administration",
+          "Debian",
+          "Shell scripting",
+          "Termux",
+          "PRoot and Termux:X11",
+          "Xfce",
+          "D-Bus",
+          "PulseAudio",
+          "GPU configuration",
+          "Zink / VirGL",
+          "Freedreno / Turnip"
+        ],
+        "bn": [
+          "Linux administration",
+          "Debian",
+          "Shell scripting",
+          "Termux",
+          "PRoot ও Termux:X11",
+          "Xfce",
+          "D-Bus",
+          "PulseAudio",
+          "GPU configuration",
+          "Zink / VirGL",
+          "Freedreno / Turnip"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "AI & Development",
+        "bn": "এআই ও ডেভেলপমেন্ট"
+      },
+      "items": {
+        "en": [
+          "llama.cpp",
+          "Local LLMs",
+          "Vulkan backend experiments",
+          "GGUF models",
+          "Git and GitHub",
+          "Kotlin",
+          "Python",
+          "HTML and CSS"
+        ],
+        "bn": [
+          "llama.cpp",
+          "Local LLM",
+          "Vulkan backend পরীক্ষা",
+          "GGUF model",
+          "Git ও GitHub",
+          "Kotlin",
+          "Python",
+          "HTML ও CSS"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Technical Work",
+        "bn": "কারিগরি কাজ"
+      },
+      "items": {
+        "en": [
+          "Electrical installation",
+          "Equipment maintenance",
+          "Duct and AC fitting",
+          "Fire-safety monitoring",
+          "Site coordination",
+          "Technical documentation"
+        ],
+        "bn": [
+          "বৈদ্যুতিক installation",
+          "যন্ত্রপাতি maintenance",
+          "Duct ও AC fitting",
+          "অগ্নিনিরাপত্তা পর্যবেক্ষণ",
+          "Site coordination",
+          "Technical documentation"
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "slug": "ternux",
+      "name": "Ternux",
+      "category": {
+        "en": "Android · Linux",
+        "bn": "অ্যান্ড্রয়েড · লিনাক্স"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "Ternux — Rootless Linux Desktop & Measured Android AI",
+        "bn": "Ternux — Android-এ রুটবিহীন Linux Desktop ও যাচাইকৃত AI"
+      },
+      "metaDescription": {
+        "en": "Ternux is a rootless ARM64 Linux desktop for Android using Termux and PRoot. v3.0.0 is a GitHub pre-release with four maintained desktop profiles and documented, device-bounded graphics and AI results.",
+        "bn": "Ternux হলো Termux ও PRoot ব্যবহার করে Android-এ চালানো রুটবিহীন ARM64 Linux desktop। v3.0.0 GitHub pre-release-এ চারটি রক্ষণাবেক্ষণাধীন desktop profile এবং নির্দিষ্ট ডিভাইসে যাচাই করা graphics ও AI ফলাফল নথিবদ্ধ আছে।"
+      },
+      "keywords": [
+        "Linux on Android",
+        "Termux Debian",
+        "Termux desktop",
+        "Xfce Android",
+        "Termux:X11",
+        "no root Linux",
+        "Debian on Android",
+        "Xfce on Android",
+        "proot-distro Debian",
+        "Linux desktop Android no root",
+        "ARM64 Debian",
+        "Termux X11",
+        "VNC Android",
+        "chroot Android",
+        "mobile Linux workstation",
+        "XFCE Android",
+        "অ্যান্ড্রয়েডে লিনাক্স",
+        "Termux Linux desktop",
+        "Android-এ Debian",
+        "PRoot Debian",
+        "root ছাড়া Linux Android",
+        "মোবাইলে Linux workstation"
+      ],
+      "summary": {
+        "en": "A rootless ARM64 Linux workstation for Android, with four maintained desktop profiles and evidence-led graphics and AI workloads.",
+        "bn": "Android-এর জন্য রুটবিহীন ARM64 Linux workstation; চারটি রক্ষণাবেক্ষণাধীন desktop profile এবং প্রমাণনির্ভর graphics ও AI workload-সহ।"
+      },
+      "overview": {
+        "en": "Ternux turns an ARM64 Android phone into a practical Linux workstation without rooting or replacing Android. Termux hosts isolated PRoot guest environments, while Termux:X11 and PulseAudio connect the desktop experience to Android. The current project maintains Debian, Ubuntu, Kali Linux, and Alpine desktop profiles; additional named distro recipes are available but do not share the same qualification depth. Its source installer and CLI cover setup, guest management, diagnostics, repair, logs, and optional workloads.",
+        "bn": "Ternux Android root বা Android প্রতিস্থাপন না করেই ARM64 ফোনকে ব্যবহারিক Linux workstation-এ রূপ দেয়। Termux-এর মধ্যে PRoot guest environment চলে; Termux:X11 ও PulseAudio desktop অভিজ্ঞতাকে Android-এর সঙ্গে যুক্ত করে। প্রকল্পটি বর্তমানে Debian, Ubuntu, Kali Linux ও Alpine desktop profile রক্ষণাবেক্ষণ করে; আরও কিছু distro recipe থাকলেও সেগুলোর যাচাইয়ের মাত্রা এক নয়। Source installer ও CLI দিয়ে setup, guest management, diagnostics, repair, logs এবং ঐচ্ছিক workload পরিচালনা করা যায়।"
+      },
+      "highlights": {
+        "en": [
+          "Rootless ARM64 Linux desktop on Android, built around Termux and PRoot.",
+          "Four maintained desktop profiles: Debian, Ubuntu, Kali Linux, and Alpine; 15 named distro recipes have different evidence levels.",
+          "Source installer and CLI for setup, guest lifecycle, diagnostics, repair, logs, and optional workloads.",
+          "On the Redmi Turbo 4 Pro / Android 16 / Adreno 825, the Zink/Turnip Vulkan desktop path and llama.cpp CPU/Vulkan inference have device-specific evidence.",
+          "A 10-minute Qwen2.5 0.5B Q4_0 Vulkan run averaged 35.1 tokens/s with 25/25 layers on Adreno 825; the result is specific to the recorded device and test."
+        ],
+        "bn": [
+          "Termux ও PRoot-ভিত্তিক Android-এর রুটবিহীন ARM64 Linux desktop.",
+          "চারটি রক্ষণাবেক্ষণাধীন desktop profile: Debian, Ubuntu, Kali Linux ও Alpine; ১৫টি নামযুক্ত distro recipe-এর প্রমাণের মাত্রা এক নয়।",
+          "Setup, guest lifecycle, diagnostics, repair, logs এবং ঐচ্ছিক workload-এর জন্য source installer ও CLI.",
+          "Redmi Turbo 4 Pro / Android 16 / Adreno 825-এ Zink/Turnip Vulkan desktop path এবং llama.cpp CPU/Vulkan inference-এর ডিভাইসভিত্তিক প্রমাণ আছে।",
+          "Qwen2.5 0.5B Q4_0 দিয়ে ১০ মিনিটের Vulkan পরীক্ষায় Adreno 825-এ ২৫/২৫ layer ব্যবহার করে গড়ে ৩৫.১ tokens/s পাওয়া গেছে; ফলটি নির্দিষ্ট ডিভাইস ও পরীক্ষার জন্য প্রযোজ্য।"
+        ]
+      },
+      "stack": [
+        "Bash",
+        "Termux",
+        "PRoot",
+        "Debian",
+        "Xfce",
+        "Termux:X11",
+        "PulseAudio",
+        "D-Bus",
+        "Mesa",
+        "Zink",
+        "Turnip",
+        "Vulkan",
+        "ARM64"
+      ],
+      "state": {
+        "en": "Public source",
+        "bn": "পাবলিক সোর্স"
+      },
+      "boundary": {
+        "en": "Ternux v3.0.0 is a GitHub pre-release, not a fully qualified stable release. The Termux APT channel is unavailable; use the documented source installer, not `pkg install ternux`. Four desktop profiles are maintained, but evidence depth varies by distro. Graphics and benchmark results apply only to the recorded Redmi Turbo 4 Pro / Android 16 / Adreno 825 setup. HTP/HMX and QNN remain experimental or research-only; no general NPU support is claimed.",
+        "bn": "Ternux v3.0.0 GitHub pre-release; পূর্ণ stable release qualification নয়। Termux APT channel অনুপলব্ধ; `pkg install ternux` নয়, নথিভুক্ত source installer ব্যবহার করতে হয়। চারটি desktop profile রক্ষণাবেক্ষণ করা হলেও distro অনুযায়ী প্রমাণের মাত্রা আলাদা। Graphics ও benchmark ফল কেবল নথিবদ্ধ Redmi Turbo 4 Pro / Android 16 / Adreno 825 setup-এর জন্য। HTP/HMX ও QNN পরীক্ষামূলক বা research-only; সাধারণ NPU support দাবি করা হয় না।"
+      },
+      "evidence": {
+        "en": "The 15 December 2026 reference-device report records a 600-second Qwen2.5 0.5B Q4_0 Vulkan run averaging 35.1 tokens/s, with all 25 model layers on Adreno 825; a post-cooldown run recovered to 36.7 tokens/s. A separate HTP run averaged 50.5 tokens/s but remains experimental: the managed HTP installer is disabled, thermal interpretation is confounded, and this is not a supported release feature.",
+        "bn": "১৫ ডিসেম্বর ২০২৬-এর reference-device report-এ Qwen2.5 0.5B Q4_0 দিয়ে ৬০০ সেকেন্ডের Vulkan পরীক্ষায় গড়ে ৩৫.১ tokens/s এবং Adreno 825-এ ২৫/২৫ model layer ব্যবহারের তথ্য আছে; cooldown-এর পর ফল ৩৬.৭ tokens/s-এ ফিরে আসে। আলাদা HTP পরীক্ষায় গড় ৫০.৫ tokens/s পাওয়া গেলেও এটি পরীক্ষামূলক: managed HTP installer বন্ধ, thermal ব্যাখ্যায় অন্যান্য কাজের প্রভাব রয়েছে এবং এটি সমর্থিত release feature নয়।"
+      },
+      "url": "https://github.com/soobujmiah/ternux",
+      "website": "https://soobujmiah.github.io/ternux/",
+      "evidenceLinks": {
+        "en": [
+          {
+            "label": "10-minute Vulkan benchmark report",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/experiments/sustained-vulkan-inference/README.md"
+          },
+          {
+            "label": "Experimental HTP report and limits",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/experiments/htp-qwen0.5b-baseline-2026-12-15/README.md"
+          },
+          {
+            "label": "Current release and package status",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/docs/project/RELEASE-STATUS.md"
+          }
+        ],
+        "bn": [
+          {
+            "label": "১০ মিনিটের Vulkan benchmark প্রতিবেদন",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/experiments/sustained-vulkan-inference/README.md"
+          },
+          {
+            "label": "পরীক্ষামূলক HTP প্রতিবেদন ও সীমা",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/experiments/htp-qwen0.5b-baseline-2026-12-15/README.md"
+          },
+          {
+            "label": "বর্তমান release ও package অবস্থা",
+            "url": "https://github.com/soobujmiah/ternux/blob/main/docs/project/RELEASE-STATUS.md"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "adt",
+      "name": "ADT",
+      "category": {
+        "en": "ARM64 · Android tooling",
+        "bn": "ARM64 · Android tooling"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "ADT — Linux ARM64 Android Toolchain from AOSP",
+        "bn": "ADT — AOSP থেকে তৈরি Linux ARM64 Android Toolchain"
+      },
+      "metaDescription": {
+        "en": "ADT builds Linux ARM64 Android toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.",
+        "bn": "ADT হলো AOSP source থেকে তৈরি Linux ARM64 Android development toolchain। বাস্তব ডিভাইসে build-to-install workflow এবং checksum-যাচাইকৃত offline artifact দিয়ে এর কাজ পরীক্ষা করা হয়।"
+      },
+      "keywords": [
+        "ADT",
+        "Android toolchain",
+        "ARM64 Linux",
+        "AOSP",
+        "glibc",
+        "Android development",
+        "AOSP build",
+        "ARM64 cross compile",
+        "glibc Android",
+        "custom toolchain",
+        "bionic vs glibc",
+        "musl Android",
+        "Linux ARM64 toolchain",
+        "Android NDK alternative",
+        "cross compilation Android",
+        "ARM64 Android toolchain",
+        "AOSP toolchain",
+        "Linux ARM64",
+        "অ্যান্ড্রয়েড ডেভেলপমেন্ট টুলচেইন",
+        "glibc ARM64",
+        "cross compile Android"
+      ],
+      "summary": {
+        "en": "An Android development toolchain for Linux ARM64, built from AOSP source and validated on real hardware.",
+        "bn": "AOSP source থেকে তৈরি Linux ARM64 Android development toolchain; বাস্তব ডিভাইসে build workflow যাচাই করা।"
+      },
+      "overview": {
+        "en": "ADT builds the parts of the Android toolchain that run on Linux ARM64 from AOSP source, then proves the build on a real device. The goal is a reproducible path from source to a working native build, not a rebranded SDK bundle. Artifacts are checksum-verified so an offline install can be trusted.",
+        "bn": "ADT AOSP source থেকে Linux ARM64-এ চলা Android toolchain-এর অংশগুলো তৈরি করে, তারপর বাস্তব ডিভাইসে build প্রমাণ করে। লক্ষ্য একটি rebranded SDK bundle নয়—source থেকে কার্যকর native build পর্যন্ত পুনরাবৃত্তিযোগ্য পথ তৈরি করা। Artifact-এ checksum verification থাকায় offline install-কে বিশ্বাস করা যায়।"
+      },
+      "highlights": {
+        "en": [
+          "ARM64 Linux toolchains built from AOSP source.",
+          "Native build-to-install pipeline validated on real hardware.",
+          "Checksum-verified offline artifacts.",
+          "Clear target boundary: Linux ARM64 with glibc, not Android/Bionic."
+        ],
+        "bn": [
+          "AOSP source থেকে তৈরি ARM64 Linux toolchain।",
+          "বাস্তব hardware-এ যাচাই করা native build-to-install pipeline।",
+          "Checksum-verified offline artifact।",
+          "স্পষ্ট লক্ষ্য: glibc-সহ Linux ARM64, Android/Bionic নয়।"
+        ]
+      },
+      "stack": [
+        "AOSP",
+        "Clang",
+        "LLVM",
+        "ARM64",
+        "glibc",
+        "Bash",
+        "Android"
+      ],
+      "state": {
+        "en": "Public source",
+        "bn": "পাবলিক সোর্স"
+      },
+      "boundary": {
+        "en": "The target is Linux ARM64 with glibc; this is not a native Android/Bionic SDK bundle.",
+        "bn": "লক্ষ্য Linux ARM64 ও glibc; এটি native Android/Bionic SDK bundle নয়।"
+      },
+      "evidence": {
+        "en": "Builds ARM64 Linux toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.",
+        "bn": "AOSP source থেকে ARM64 Linux toolchain তৈরি করে বাস্তব ডিভাইসে build থেকে install পর্যন্ত যাচাই করে; offline artifact-এ checksum verification থাকে।"
+      },
+      "url": "https://github.com/soobujmiah/adt",
+      "website": "https://soobujmiah.github.io/adt/"
+    },
+    {
+      "slug": "lai",
+      "name": "LAI",
+      "category": {
+        "en": "Android · Local AI",
+        "bn": "অ্যান্ড্রয়েড · লোকাল এআই"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "LAI — Bangla-First Local AI on Android with llama.cpp",
+        "bn": "LAI — llama.cpp দিয়ে Android-এ বাংলা-প্রথম লোকাল AI"
+      },
+      "metaDescription": {
+        "en": "LAI is a Bangla-first local AI and consent-driven Android automation runtime using arm64 llama.cpp CPU inference, with GPU paths gated behind evidence.",
+        "bn": "LAI হলো Android-এ চালানোর জন্য বাংলা-প্রথম local AI runtime। llama.cpp ও GGUF model দিয়ে CPU inference-কে যাচাইকৃত ভিত্তি হিসেবে ব্যবহার করে; GPU বা NPU সমর্থন আলাদাভাবে প্রমাণসাপেক্ষ।"
+      },
+      "keywords": [
+        "local AI Android",
+        "llama.cpp Android",
+        "GGUF",
+        "local LLM",
+        "Android automation",
+        "offline AI",
+        "llama.cpp Termux",
+        "GGUF quantization",
+        "on-device LLM",
+        "offline chatbot Android",
+        "private AI Android",
+        "local inference Android",
+        "Bangla LLM",
+        "AI automation Termux",
+        "Android AI without internet",
+        "Android local AI",
+        "অ্যান্ড্রয়েডে লোকাল এআই",
+        "অফলাইন এআই",
+        "GGUF model",
+        "বাংলা AI",
+        "লোকাল LLM"
+      ],
+      "summary": {
+        "en": "A Bangla-first local AI and consent-driven Android automation runtime with arm64 llama.cpp CPU inference.",
+        "bn": "Android ফোনে llama.cpp ও GGUF model দিয়ে বাংলা-প্রথম লোকাল AI চালানোর প্রকল্প।"
+      },
+      "overview": {
+        "en": "LAI explores what a useful local AI assistant can do on a phone. It runs quantized GGUF models through llama.cpp on arm64 Android, keeps the CPU path as the verified baseline, and gates device automation behind explicit consent. The Adreno Vulkan path is deliberately fail-closed after a driver crash, so the honest baseline stays the default.",
+        "bn": "LAI দেখে একটি ফোনে কার্যকর লোকাল AI assistant কী করতে পারে। এটি arm64 Android-এ llama.cpp দিয়ে quantized GGUF model চালায়, CPU path-কে যাচাইকৃত baseline হিসেবে রাখে, এবং device automation-কে স্পষ্ট সম্মতির পেছনে রাখে। Driver crash-এর পর Adreno Vulkan path ইচ্ছাকৃতভাবে fail-closed রাখা হয়েছে, তাই সঠিক baseline-ই ডিফল্ট থাকে।"
+      },
+      "highlights": {
+        "en": [
+          "Bangla-first local AI prompts and responses.",
+          "arm64 llama.cpp CPU inference as the verified baseline.",
+          "Consent-driven Android automation.",
+          "Adreno Vulkan inference fail-closed after a diagnosed driver crash."
+        ],
+        "bn": [
+          "বাংলা-প্রথম লোকাল AI prompt ও response।",
+          "যাচাইকৃত baseline হিসেবে arm64 llama.cpp CPU inference।",
+          "সম্মতিনির্ভর Android automation।",
+          "Driver crash শনাক্ত হওয়ার পর Adreno Vulkan inference fail-closed।"
+        ]
+      },
+      "stack": [
+        "llama.cpp",
+        "GGUF",
+        "C/C++",
+        "Android",
+        "Termux",
+        "Vulkan",
+        "Bash"
+      ],
+      "state": {
+        "en": "Public source",
+        "bn": "পাবলিক সোর্স"
+      },
+      "boundary": {
+        "en": "Adreno Vulkan inference is deliberately fail-closed after a driver crash; CPU is the verified baseline. NPU execution is not claimed.",
+        "bn": "Driver crash-এর পরে Adreno Vulkan inference fail-closed রাখা হয়েছে; CPU যাচাইকৃত baseline। NPU execution দাবি করা হয় না।"
+      },
+      "evidence": {
+        "en": "Runs local llama.cpp CPU inference and consent-driven Android automation; GPU inference remains gated after a diagnosed driver crash.",
+        "bn": "স্থানীয় llama.cpp CPU inference ও সম্মতিভিত্তিক Android automation চালায়; driver crash শনাক্ত হওয়ার পর GPU inference এখনো বন্ধ রাখা হয়েছে।"
+      },
+      "url": "https://github.com/soobujmiah/lai"
+    },
+    {
+      "slug": "ggen",
+      "name": "GGEN",
+      "category": {
+        "en": "Flutter · Creative tools",
+        "bn": "Flutter · সৃজনশীল tool"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "GGEN — Android Vector & Document Studio in Flutter",
+        "bn": "GGEN — Flutter-এ Android Vector ও Document Editor"
+      },
+      "metaDescription": {
+        "en": "GGEN is an Android-first vector and document studio built with Flutter, with page geometry, layered canvas, linked text flow, and transactional file persistence.",
+        "bn": "GGEN হলো Flutter দিয়ে তৈরি Android-first vector ও document editor। Layered canvas, page layout, linked text flow এবং editable document workflow নিয়ে কাজ করে।"
+      },
+      "keywords": [
+        "GGEN",
+        "Flutter Android",
+        "vector editor",
+        "document studio",
+        "linked text flow",
+        "Flutter",
+        "Flutter desktop",
+        "Flutter Android app",
+        "vector graphics editor",
+        "Bangla typography",
+        "document editor Android",
+        "Dart",
+        "open source Flutter app",
+        "Bangla document editor",
+        "Android vector editor",
+        "Flutter app Bangladesh",
+        "ভেক্টর ডিজাইন অ্যাপ",
+        "ডকুমেন্ট এডিটর Android"
+      ],
+      "summary": {
+        "en": "An Android-first vector and document studio with page geometry, layered canvas, and linked text flow.",
+        "bn": "Flutter-ভিত্তিক Android vector ও document editor; layered canvas ও editable text layout-সহ।"
+      },
+      "overview": {
+        "en": "GGEN is a Flutter-based creative and document studio built for phones first. It combines page geometry, a layered canvas, and linked text flow so a layout stays editable instead of flattening into an image. File persistence is transactional, which keeps a document from corrupting when a write is interrupted.",
+        "bn": "GGEN ফোন-প্রথমভাবে তৈরি Flutter-based creative ও document studio। এটি page geometry, layered canvas ও linked text flow মিলিয়ে layout-কে image-এ ফ্ল্যাটেন না করে editable রাখে। File persistence transactional, তাই write মাঝপথে বন্ধ হলেও document নষ্ট হয় না।"
+      },
+      "highlights": {
+        "en": [
+          "Android-first vector and document editing in Flutter.",
+          "Page geometry and a layered canvas.",
+          "Linked text flow that stays editable.",
+          "Deterministic text layout and transactional file persistence."
+        ],
+        "bn": [
+          "Flutter-এ Android-প্রথম vector ও document editing।",
+          "Page geometry ও layered canvas।",
+          "Editable থাকা linked text flow।",
+          "Deterministic text layout ও transactional file persistence।"
+        ]
+      },
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Android",
+        "Skia"
+      ],
+      "state": {
+        "en": "Public source",
+        "bn": "পাবলিক সোর্স"
+      },
+      "boundary": {
+        "en": "The public Apache-2.0 source is active development; protected RGEN assets and production integrations are not represented as public features.",
+        "bn": "Public Apache-2.0 source-এ উন্নয়ন চলছে; protected RGEN asset ও production integration-কে public feature বলা হয় না।"
+      },
+      "evidence": {
+        "en": "Flutter/Dart creative and document studio with deterministic text layout and transactional file persistence.",
+        "bn": "Flutter/Dart-এ তৈরি creative ও document studio; এতে নির্ধারিত নিয়মে text layout এবং transactional file persistence আছে।"
+      },
+      "url": "https://github.com/soobujmiah/ggen"
+    },
+    {
+      "slug": "songjog",
+      "name": "Songjog",
+      "category": {
+        "en": "Android · Business operations",
+        "bn": "অ্যান্ড্রয়েড · ব্যবসা পরিচালনা"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "Songjog — Bangla-First Android Business Ledger",
+        "bn": "Songjog — ছোট ব্যবসার বাংলা হিসাব ও লেজার অ্যাপ"
+      },
+      "metaDescription": {
+        "en": "Songjog is a Bangla-first Android business ledger with local SQLite records, auditable corrections, and device-validated exports for shops and service businesses.",
+        "bn": "Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম Android হিসাব ও ledger app। Local SQLite record, যাচাইযোগ্য correction এবং export workflow রয়েছে।"
+      },
+      "keywords": [
+        "Songjog",
+        "business ledger",
+        "Android app",
+        "SQLite",
+        "Bangla app",
+        "shop management",
+        "shop management app Bangladesh",
+        "Bangla business app",
+        "SQLite Android",
+        "small business ledger",
+        "POS Android",
+        "invoice app Bangla",
+        "দোকান হিসাব অ্যাপ",
+        "বাংলা ব্যবসায়িক অ্যাপ",
+        "দোকানের হিসাব অ্যাপ",
+        "বাংলা ব্যবসার হিসাব",
+        "Android ledger app",
+        "ছোট ব্যবসার হিসাব",
+        "দোকান ম্যানেজমেন্ট অ্যাপ",
+        "Songjog app"
+      ],
+      "summary": {
+        "en": "A Bangla-first Android business ledger and daily operations app for shops and service businesses.",
+        "bn": "ছোট দোকান ও সেবা ব্যবসার দৈনন্দিন হিসাব রাখার বাংলা-প্রথম Android ledger app।"
+      },
+      "overview": {
+        "en": "Songjog is a Bangla-first ledger for small shops and service businesses. It keeps daily records in local SQLite, makes corrections auditable, and validates export and diagnostics on the device. The public source covers the Owner Edition; staff, customer, education, and healthcare workflows are future work, not shipped features.",
+        "bn": "Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম ledger। এটি দৈনন্দিন record local SQLite-এ রাখে, correction-কে audit করা যায় এমন করে, এবং export ও diagnostics ডিভাইসে যাচাই করে। পাবলিক সোর্সে Owner Edition-এর কথা বলা হয়েছে; staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow ভবিষ্যতের কাজ, চালু feature নয়।"
+      },
+      "highlights": {
+        "en": [
+          "Bangla-first ledger and daily operations flows.",
+          "Local SQLite records with auditable corrections.",
+          "Device-validated export and diagnostics.",
+          "Owner Edition is the public scope; other workflows are future work."
+        ],
+        "bn": [
+          "বাংলা-প্রথম ledger ও দৈনন্দিন পরিচালনার কাজ।",
+          "Audit করা যায় এমন correction-সহ local SQLite record।",
+          "ডিভাইসে যাচাই করা export ও diagnostics।",
+          "পাবলিক scope Owner Edition; অন্য workflow ভবিষ্যতের কাজ।"
+        ]
+      },
+      "stack": [
+        "Android",
+        "SQLite",
+        "Bangla UI",
+        "Local-first"
+      ],
+      "state": {
+        "en": "Public source",
+        "bn": "পাবলিক সোর্স"
+      },
+      "boundary": {
+        "en": "The public source describes the Owner Edition; future staff, customer, education, and healthcare workflows are not presented as shipped features.",
+        "bn": "Public source-এ Owner Edition-এর কথা বলা হয়েছে; ভবিষ্যতের staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow-কে চালু feature বলা হয় না।"
+      },
+      "evidence": {
+        "en": "Bangla-first business operations app with local SQLite records, auditable corrections, and device-validated export and diagnostics.",
+        "bn": "বাংলা-প্রথম business operations app; local SQLite record, audit করা যায় এমন correction, এবং ডিভাইসে যাচাই করা export ও diagnostics রয়েছে।"
+      },
+      "url": "https://github.com/soobujmiah/songjog"
+    }
+  ],
+  "research": {
+    "en": {
+      "verified": [
+        "llama.cpp CPU inference on arm64 Android",
+        "Linux ARM64 Android toolchain builds validated on real hardware",
+        "Termux Linux desktop graphics through device-qualified ZINK/Turnip routes",
+        "Bangla and English software and document workflows"
+      ],
+      "experimental": [
+        "Adreno Vulkan AI inference, kept disabled after a driver crash",
+        "Qualcomm Hexagon / QNN inference paths, still requiring physical-device qualification",
+        "VirGL graphics compatibility across different Android devices"
+      ],
+      "notClaimed": [
+        "Universal Android GPU acceleration",
+        "Successful NPU inference without device evidence",
+        "Performance figures without the matching device and test conditions"
+      ]
+    },
+    "bn": {
+      "verified": [
+        "arm64 Android-এ llama.cpp CPU inference",
+        "Real hardware-এ যাচাই করা Linux ARM64 Android toolchain build",
+        "Device-qualified ZINK/Turnip path দিয়ে Termux Linux desktop graphics",
+        "বাংলা ও ইংরেজি software এবং document workflow"
+      ],
+      "experimental": [
+        "Driver crash-এর পরে বন্ধ রাখা Adreno Vulkan AI inference",
+        "Physical-device qualification বাকি থাকা Qualcomm Hexagon / QNN inference",
+        "বিভিন্ন Android device-এ VirGL graphics compatibility"
+      ],
+      "notClaimed": [
+        "সব Android device-এ GPU acceleration",
+        "Device evidence ছাড়া সফল NPU inference",
+        "নির্দিষ্ট device ও test condition ছাড়া performance figure"
+      ]
+    }
+  }
+}

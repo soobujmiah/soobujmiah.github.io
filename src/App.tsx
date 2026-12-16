@@ -5,12 +5,11 @@ import {
   PenTool, Smartphone, UserRound, Clock3,
 } from 'lucide-react';
 import rawSite from './data/site-content.json';
-import CoreExperience from './components/core/CoreExperience';
 
 type Lang = 'en' | 'bn';
 type Localized = Record<Lang, string>;
 type LocalizedList = Record<Lang, string[]>;
-type Kind = 'home' | 'about' | 'systems' | 'services' | 'service' | 'experience' | 'projects' | 'project' | 'research' | 'evidence' | 'contact';
+type Kind = 'home' | 'about' | 'services' | 'service' | 'experience' | 'projects' | 'project' | 'research' | 'evidence' | 'contact';
 
 interface PageText {
   title: string;
@@ -53,9 +52,8 @@ interface Project {
   state: Localized;
   boundary: Localized;
   evidence: Localized;
+  evidenceLinks?: Record<Lang, Array<{ label: string; url: string }>>;
   url: string;
-  /** Public repository facts, read from the GitHub API on the date named on the evidence page. */
-  repo: { license: string; language: string; created: string; pushed: string; release: string };
 }
 
 interface SiteData {
@@ -77,7 +75,7 @@ interface SiteData {
     social: Array<{ id: string; label: Localized; items: Array<{ label: string; href: string; icon: string }> }>;
   };
   serviceGroups: Array<{ id: string; title: Localized; lede: Localized }>;
-  pages: Record<Lang, Record<'home' | 'about' | 'systems' | 'services' | 'experience' | 'projects' | 'research' | 'evidence' | 'contact', PageText>>;
+  pages: Record<Lang, Record<'home' | 'about' | 'services' | 'experience' | 'projects' | 'research' | 'evidence' | 'contact', PageText>>;
   services: Service[];
   experience: Array<{ role: Localized; period: string; organisation: string; location: Localized; work: Record<Lang, string[]> }>;
   skills: Array<{ title: Localized; items: Record<Lang, string[]> }>;
@@ -88,9 +86,8 @@ interface SiteData {
 const site = rawSite as unknown as SiteData;
 const socialLinks = site.site.social.flatMap(group => group.items);
 
-const navigation: Array<{ key: 'about' | 'systems' | 'services' | 'projects' | 'experience' | 'research' | 'evidence' | 'contact'; label: Localized }> = [
+const navigation: Array<{ key: 'about' | 'services' | 'projects' | 'experience' | 'research' | 'evidence' | 'contact'; label: Localized }> = [
   { key: 'about', label: { en: 'About', bn: 'পরিচিতি' } },
-  { key: 'systems', label: { en: 'Systems', bn: 'সিস্টেম' } },
   { key: 'services', label: { en: 'Services', bn: 'সেবা' } },
   { key: 'projects', label: { en: 'Projects', bn: 'প্রকল্প' } },
   { key: 'experience', label: { en: 'Experience', bn: 'অভিজ্ঞতা' } },
@@ -113,7 +110,7 @@ function readRoute() {
   if (path[0] === 'services' && path[1]) return { lang, kind: 'service' as Kind, slug: path[1], path: routePath('service', lang, path[1]) };
   if (path[0] === 'services') return { lang, kind: 'services' as Kind, path: routePath('services', lang) };
   if (path[0] === 'projects' && path[1]) return { lang, kind: 'project' as Kind, slug: path[1], path: routePath('project', lang, path[1]) };
-  const allowed = new Set(['about', 'systems', 'experience', 'projects', 'research', 'evidence', 'contact']);
+  const allowed = new Set(['about', 'experience', 'projects', 'research', 'evidence', 'contact']);
   if (allowed.has(path[0])) return { lang, kind: path[0] as Kind, path: routePath(path[0], lang) };
   return { lang, kind: 'home' as Kind, path: lang === 'bn' ? '/bn/' : '/' };
 }
@@ -136,7 +133,7 @@ function IconFor({ name, size = 18 }: { name: string; size?: number }) {
 function Header({ lang, path }: { lang: Lang; path: string }) {
   const base = path.replace(/^\/bn(?=\/|$)/, '') || '/';
   const languagePath = lang === 'en' ? '/bn' + (base === '/' ? '/' : base) : base;
-  const icons: Record<string, typeof Home> = { about: UserRound, systems: Cpu, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
+  const icons: Record<string, typeof Home> = { about: UserRound, services: BriefcaseBusiness, projects: FolderGit2, experience: Clock3, research: FlaskConical, evidence: BadgeCheck, contact: Mail };
   const homePath = routePath('home', lang);
   return <header className="site-header">
     <nav id="primary-nav" className="primary-nav" aria-label={lang === 'en' ? 'Main navigation' : 'প্রধান নেভিগেশন'}>
@@ -229,7 +226,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
         <p className="overview-deck">{copy.deck}</p>
         <div className="overview-actions">
           <a className="overview-primary" href={routePath('contact',lang)}>{copy.primary}<ArrowUpRight size={16}/></a>
-          <a className="overview-secondary" href={routePath('systems',lang)}>{copy.secondary}<ArrowRight size={15}/></a>
+          <a className="overview-secondary" href={routePath('projects',lang)}>{copy.secondary}<ArrowRight size={15}/></a>
         </div>
       </div>
     </section>
@@ -257,9 +254,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
   </div>;
 }
 
-function SystemsPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['systems'] }) {
-  return <div className="page-wrap systems-page"><PageHeading copy={copy}/><p className="page-summary systems-summary">{copy.summary as string}</p><CoreExperience lang={lang}/></div>;
-}
 function AboutPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['about'] }) {
   const c = copy;
   return <div className="page-wrap"><PageHeading copy={c} />
@@ -335,7 +329,7 @@ function ProjectDetail({ lang, copy, slug }: { lang: Lang; copy: SiteData['pages
       <div className="project-main">
         <section data-reveal><h2>{copy.overviewLabel as string}</h2><p>{project.overview[lang]}</p></section>
         <section data-reveal><h2>{copy.highlightsLabel as string}</h2><ul className="highlight-list">{project.highlights[lang].map(item => <li key={item}><Check size={15} aria-hidden="true" />{item}</li>)}</ul></section>
-        <section className="project-evidence-block" data-reveal><h2>{copy.evidenceLabel as string}</h2><p>{project.evidence[lang]}</p></section>
+        <section className="project-evidence-block" data-reveal><h2>{copy.evidenceLabel as string}</h2><p>{project.evidence[lang]}</p>{project.evidenceLinks?.[lang]?.map(link => <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer" key={link.url}>{link.label}<ArrowUpRight size={12}/></a>)}</section>
         <div className="project-links" data-reveal>
           {project.website && <a className="button button-primary" href={project.website} target="_blank" rel="noopener noreferrer">{lang === 'en' ? 'Visit the website' : 'প্রজেক্টের ওয়েবসাইট'}<ArrowUpRight size={16} /></a>}
           <a className={project.website ? 'button button-quiet' : 'button button-primary'} href={project.url} target="_blank" rel="noopener noreferrer">{copy.repoLabel as string}<ArrowUpRight size={16} /></a>
@@ -373,38 +367,16 @@ function ResearchPage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang
 
 function EvidencePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['evidence'] }) {
   const text = (key: string) => copy[key] as string;
-  const releaseLabel = (code: string) => (code === '@none' ? text('releaseNone') : code === '@prerelease' ? text('releasePre') : code);
-  const licenseLabel = (code: string) => (code === 'custom' ? text('licenseCustom') : code === 'none' ? text('licenseNone') : code);
-  const columns = ['colLicense', 'colLanguage', 'colCreated', 'colPushed', 'colRelease'];
   return <div className="page-wrap evidence-page"><PageHeading copy={copy} />
     <p className="evidence-note" data-reveal>{text('note')}</p>
     <section className="evidence-how" data-reveal><h2>{text('howTitle')}</h2><ol>{(copy.how as string[]).map(item => <li key={item}>{item}</li>)}</ol></section>
-
-    <section className="evidence-facts" aria-labelledby="facts-title" data-reveal>
-      <h2 id="facts-title">{text('factsTitle')}</h2>
-      <p className="evidence-facts-note">{text('factsNote')}</p>
-      <table className="evidence-table">
-        <thead><tr><th>{text('colProject')}</th>{columns.map(key => <th key={key}>{text(key)}</th>)}</tr></thead>
-        <tbody>{site.projects.map(project => <tr key={project.slug}>
-          <th scope="row">
-            <a href={project.url} target="_blank" rel="noopener noreferrer">{project.name}</a>
-            {project.website && <a className="evidence-live" href={project.website} target="_blank" rel="noopener noreferrer">{text('liveLabel')}<ArrowUpRight size={11} /></a>}
-          </th>
-          <td data-label={text('colLicense')} className={project.repo.license === 'Apache-2.0' ? undefined : 'is-caveat'}>{licenseLabel(project.repo.license)}</td>
-          <td data-label={text('colLanguage')}>{project.repo.language}</td>
-          <td data-label={text('colCreated')}>{project.repo.created}</td>
-          <td data-label={text('colPushed')}>{project.repo.pushed}</td>
-          <td data-label={text('colRelease')} className={project.repo.release.startsWith('@') ? 'is-caveat' : undefined}>{releaseLabel(project.repo.release)}</td>
-        </tr>)}</tbody>
-      </table>
-    </section>
 
     <div className="evidence-list">{site.projects.map((project, index) => <article className="evidence-entry" key={project.slug} data-reveal>
       <div className="evidence-entry-head"><span>{String(index + 1).padStart(2, '0')} · {project.category[lang]}</span><span>{project.state[lang]}</span></div>
       <h2>{project.name}</h2>
       <div className="evidence-cols">
         <div><strong>{text('claimLabel')}</strong><ul>{project.highlights[lang].map(item => <li key={item}>{item}</li>)}</ul></div>
-        <div><strong>{text('evidenceLabel')}</strong><p>{project.evidence[lang]}</p></div>
+        <div><strong>{text('evidenceLabel')}</strong><p>{project.evidence[lang]}</p>{project.evidenceLinks?.[lang]?.map(link => <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer" key={link.url}>{link.label}<ArrowUpRight size={12}/></a>)}</div>
         <div><strong>{text('limitLabel')}</strong><p>{project.boundary[lang]}</p></div>
       </div>
       <a className="text-link" href={project.url} target="_blank" rel="noopener noreferrer">{text('sourceLabel')}<ArrowUpRight size={14} /></a>
@@ -467,7 +439,7 @@ function NotFound({ lang }: { lang: Lang }) {
 }
 
 /** Reading order of the top-level pages. Detail pages keep their own prev/next nav. */
-const pageOrder: Kind[] = ['home', 'about', 'systems', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'];
+const pageOrder: Kind[] = ['home', 'about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'];
 
 function nextPageFor(kind: Kind, lang: Lang) {
   const index = pageOrder.indexOf(kind);
@@ -810,7 +782,6 @@ function App() {
   let content;
   if (kind === 'home') content = <HomePage lang={lang} copy={homeCopy} />;
   else if (kind === 'about') content = <div className="page-shell"><AboutPage lang={lang} copy={locale.about} /></div>;
-  else if (kind === 'systems') content = <div className="page-shell"><SystemsPage lang={lang} copy={locale.systems} /></div>;
   else if (kind === 'services') content = <div className="page-shell"><ServicesPage lang={lang} copy={locale.services} /></div>;
   else if (kind === 'service') content = <div className="page-shell"><ServiceDetail lang={lang} copy={locale.services} slug={route.slug ?? ''} /></div>;
   else if (kind === 'experience') content = <div className="page-shell"><ExperiencePage lang={lang} copy={locale.experience} /></div>;
