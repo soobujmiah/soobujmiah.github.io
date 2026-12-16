@@ -1278,8 +1278,8 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
   width: 100% !important;
   min-width: 0 !important;
   max-width: none;
-  height: clamp(30px, 3.2vw, 40px) !important;
-  min-height: clamp(30px, 3.2vw, 40px) !important;
+  height: clamp(28px, 2.9vw, 36px) !important;
+  min-height: clamp(28px, 2.9vw, 36px) !important;
   padding: 0 1px !important;
   gap: 2px;
   border-radius: 999px;
@@ -1303,8 +1303,8 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
 .site-header .primary-nav a svg,
 .site-header .language-switch svg,
 .site-header .nav-contact svg {
-  width: clamp(13px, 1.35vw, 17px);
-  height: clamp(13px, 1.35vw, 17px);
+  width: clamp(12px, 1.2vw, 15px);
+  height: clamp(12px, 1.2vw, 15px);
   flex: 0 0 auto;
 }
 .site-header .language-switch {
@@ -1343,15 +1343,15 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
   .site-header .primary-nav a,
   .site-header .language-switch,
   .site-header .nav-contact {
-    height: 30px !important;
-    min-height: 30px !important;
+    height: 26px !important;
+    min-height: 26px !important;
     gap: 1px;
   }
   .site-header .primary-nav a svg,
   .site-header .language-switch svg,
   .site-header .nav-contact svg {
-    width: 13px;
-    height: 13px;
+    width: 11px;
+    height: 11px;
   }
   .site-header .language-switch {
     font-size: 8px;
