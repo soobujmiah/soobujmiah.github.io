@@ -694,3 +694,20 @@ a{color:inherit}button{font:inherit}
 @media(prefers-reduced-motion:reduce){
  .overview-primary,.overview-secondary,.overview-systems-link{transition:none}
 }
+
+
+/* Homepage refinements: compact identity row and readable engineering principles. */
+.overview-topline{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,2vw,18px);min-width:0}
+.overview-topline>.overview-location{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(8px,.9vw,9px);letter-spacing:.08em}
+.overview-availability{flex:0 0 auto;white-space:nowrap;letter-spacing:.06em;font-size:clamp(8px,.9vw,9px)}
+.overview-availability>span{white-space:nowrap}
+.overview-principle-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.overview-principle{position:relative;min-height:190px;padding:20px 18px 22px;border:1px solid rgba(183,255,209,.14);border-radius:15px;background:linear-gradient(145deg,rgba(9,31,17,.78),rgba(3,12,7,.76));box-shadow:inset 0 1px 0 rgba(255,255,255,.035);transition:transform .22s ease,border-color .22s ease,background .22s ease}
+.overview-principle:before{content:"";display:block;width:28px;height:2px;margin:0 0 20px;background:var(--emerald,#00e676);opacity:.8}
+.overview-principle>span{display:block;font-size:9px;letter-spacing:.14em}
+.overview-principle h3{margin:12px 0 10px;font-size:clamp(13px,1.35vw,16px);line-height:1.45}
+.overview-principle p{font-size:11px;line-height:1.85}
+.overview-principle:hover{transform:translateY(-3px);border-color:rgba(0,230,118,.38);background:linear-gradient(145deg,rgba(10,39,20,.9),rgba(3,13,7,.86))}
+@media(max-width:760px){.overview-topline{gap:9px}.overview-topline>.overview-location{font-size:8px;letter-spacing:.03em}.overview-availability{font-size:8px;gap:5px}.overview-principle-grid{grid-template-columns:1fr;gap:10px}.overview-principle{min-height:0;padding:17px 16px}.overview-principle:before{margin-bottom:14px}.overview-principle h3{margin:9px 0 7px}}
+@media(max-width:420px){.overview-topline{gap:7px}.overview-mark{font-size:15px}.overview-topline>.overview-location{font-size:7.5px;letter-spacing:0}.overview-availability{font-size:7px;gap:4px;letter-spacing:0}.overview-availability i{width:5px;height:5px}}
+@media(prefers-reduced-motion:reduce){.overview-principle{transition:none}.overview-principle:hover{transform:none}}

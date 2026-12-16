@@ -206,13 +206,21 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     ? [['01','Software engineering'],['02','Systems engineering'],['03','AI and research'],['04','Digital operations']]
     : [['০১','সফটওয়্যার নির্মাণ'],['০২','সিস্টেম প্রকৌশল'],['০৩','এআই ও গবেষণা'],['০৪','ডিজিটাল পরিচালনা']];
   const principles = lang === 'en'
-    ? ['Grounded in real needs','Evidence before claims','Privacy and reliability']
-    : ['বাস্তব প্রয়োজন','দাবির আগে প্রমাণ','গোপনীয়তা ও নির্ভরযোগ্যতা'];
+    ? [
+        { title: 'Start with the real problem', body: 'Understand the people, workflow, and constraints first. Choose technology only when it makes the work meaningfully better.' },
+        { title: 'Evidence before claims', body: 'Test the result, document what was measured, and keep experiments separate from verified capabilities.' },
+        { title: 'Privacy by design', body: 'Use the least access necessary, protect user data, and make reliability and safe failure part of the design.' },
+      ]
+    : [
+        { title: 'বাস্তব সমস্যা দিয়ে শুরু', body: 'আগে মানুষ, কাজের ধারা ও সীমাবদ্ধতা বুঝি। বাস্তব কাজে উন্নতি আনে—এমন প্রযুক্তিই বেছে নিই।' },
+        { title: 'দাবির আগে প্রমাণ', body: 'ফল পরীক্ষা করি, যা মাপা হয়েছে তা নথিবদ্ধ করি এবং পরীক্ষামূলক কাজকে যাচাইকৃত সক্ষমতা থেকে আলাদা রাখি।' },
+        { title: 'নকশাতেই গোপনীয়তা', body: 'প্রয়োজনের অতিরিক্ত প্রবেশাধিকার দিই না, ব্যবহারকারীর তথ্য সুরক্ষিত রাখি এবং নির্ভরযোগ্যতাকে নকশার অংশ করি।' },
+      ];
   return <div className="overview-home">
     <header className="overview-topline">
       <a className="overview-mark" href={routePath('home',lang)}>SM<span>·</span></a>
-      <span>{copy.eyebrow}</span>
-      <span className="overview-availability"><i />{site.site.availability[lang]}</span>
+      <span className="overview-location">{site.site.location[lang]}</span>
+      <span className="overview-availability" title={site.site.availability[lang]}><i /><span>{lang === 'en' ? 'OPEN TO WORK' : 'কাজের জন্য উন্মুক্ত'}</span></span>
     </header>
     <section className="overview-hero" aria-labelledby="home-title">
       <div className="overview-hero-copy">
@@ -236,7 +244,7 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
     </section>
     <section className="overview-section overview-principles" aria-labelledby="principles-title">
       <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'ENGINEERING PRINCIPLES':'প্রকৌশল নীতি'}</p><h2 id="principles-title">{lang==='en'?'How I work.':'কাজের নীতি।'}</h2></div>
-      <div className="overview-principle-grid">{principles.map((t,i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3></article>)}</div>
+      <div className="overview-principle-grid">{principles.map((item,i)=><article className="overview-principle" key={item.title}><span>0{i+1}</span><h3>{item.title}</h3><p>{item.body}</p></article>)}</div>
       <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
     </section>
     <section className="overview-contact" aria-labelledby="overview-contact-title">
