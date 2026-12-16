@@ -445,3 +445,91 @@ a{color:inherit}button{font:inherit}
     max-width: 86vw !important;
   }
 }
+
+
+/* CORE chapter system: visible orbit meaning, readable satellites, distinct chapter content. */
+.core-experience--chapters .core-orbit-legend{
+  position:relative;z-index:8;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;width:min(100%,1040px);margin:28px auto 22px;
+}
+.core-experience--chapters .core-orbit-key{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;gap:10px;
+  min-width:0;padding:14px 13px;border:1px solid rgba(183,255,209,.14);border-radius:14px;
+  background:linear-gradient(145deg,rgba(8,23,13,.9),rgba(3,8,5,.9));
+}
+.core-experience--chapters .core-orbit-key-number{color:var(--emerald);font:600 11px/1.4 "JetBrains Mono",monospace}
+.core-experience--chapters .core-orbit-key-copy{display:grid;gap:5px;min-width:0}
+.core-experience--chapters .core-orbit-key-copy strong{color:var(--ink);font:600 13px/1.3 Sora,"Anek Bangla",sans-serif}
+.core-experience--chapters .core-orbit-key-copy small{color:var(--soft-light);font:500 9px/1.5 "JetBrains Mono","Hind Siliguri",monospace;overflow-wrap:anywhere}
+.core-experience--chapters .core-orbit-key-copy em{color:var(--muted);font-size:10px;line-height:1.55;font-style:normal}
+.core-experience--chapters .core-orbit-key-count{color:rgba(183,255,209,.45);font:500 10px/1.4 "JetBrains Mono",monospace}
+.core-experience--chapters .core-map-label{display:flex;justify-content:space-between;gap:12px;width:min(100%,760px);margin:0 auto 4px;color:rgba(183,255,209,.55);font:500 9px/1.5 "JetBrains Mono",monospace;letter-spacing:.12em}
+.core-experience--chapters .core-stage{margin-top:0}
+.core-experience--chapters .core-stage-glow{position:absolute;inset:24%;border-radius:50%;background:radial-gradient(circle,rgba(0,230,118,.11),transparent 70%);filter:blur(18px);pointer-events:none}
+.core-experience--chapters .core-node{min-width:78px;max-width:112px;min-height:58px;padding:7px 8px;gap:4px;border-radius:13px}
+.core-experience--chapters .core-node-index{font-size:9px}
+.core-experience--chapters .core-node-label{font-size:11px;line-height:1.2}
+.core-experience--chapters .core-node-ring{display:block;color:rgba(183,255,209,.58);font:500 7px/1.2 "JetBrains Mono","Hind Siliguri",monospace;text-transform:uppercase;letter-spacing:.06em}
+.core-experience--chapters .core-node.is-selected{border-color:#b7ffd1;background:linear-gradient(145deg,rgba(0,85,37,.98),rgba(2,20,9,.98));box-shadow:0 0 0 4px rgba(0,230,118,.13),0 0 38px rgba(0,230,118,.3)}
+.core-experience--chapters .core-center{border-radius:24px;aspect-ratio:auto;min-height:190px;width:clamp(154px,23vw,190px);padding:18px}
+.core-experience--chapters .core-center-mark{letter-spacing:.16em}
+.core-experience--chapters .core-center h3{font-size:clamp(15px,1.7vw,20px)}
+.core-experience--chapters .core-center p{font-size:10px;line-height:1.5}
+.core-experience--chapters .core-center-prompt{margin-top:4px;color:var(--emerald);font:600 8px/1.4 "JetBrains Mono","Hind Siliguri",monospace}
+.core-experience--chapters .core-chapter-panel{
+  position:relative;z-index:8;width:min(100%,920px);min-height:112px;margin:26px auto 0;padding:clamp(16px,3vw,28px);
+  border:1px solid rgba(0,230,118,.22);border-radius:20px;
+  background:linear-gradient(135deg,rgba(8,26,14,.96),rgba(2,8,4,.98));
+  box-shadow:0 20px 60px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.035);
+  scroll-margin:24px;
+}
+.core-experience--chapters .core-chapter-empty{display:flex;align-items:center;gap:18px;min-height:66px}
+.core-experience--chapters .core-chapter-empty>span{color:var(--emerald);font:600 12px/1.4 "JetBrains Mono",monospace}
+.core-experience--chapters .core-chapter-empty strong{color:var(--ink);font:600 15px/1.4 Sora,"Anek Bangla",sans-serif}
+.core-experience--chapters .core-chapter-empty p{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
+.core-experience--chapters .core-chapter-topline{display:flex;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(183,255,209,.12);color:var(--emerald);font:600 9px/1.4 "JetBrains Mono","Hind Siliguri",monospace;letter-spacing:.1em}
+.core-experience--chapters .core-chapter-content{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,4vw,44px);padding:22px 0}
+.core-experience--chapters .core-chapter-heading>p{margin:0 0 9px;color:var(--emerald);font:600 9px/1.4 "JetBrains Mono","Hind Siliguri",monospace;letter-spacing:.1em}
+.core-experience--chapters .core-chapter-heading h3{margin:0;color:var(--ink);font:600 clamp(18px,2.5vw,27px)/1.25 Sora,"Anek Bangla",sans-serif;letter-spacing:-.035em}
+.core-experience--chapters .core-chapter-heading>span{display:block;margin-top:10px;color:var(--muted);font-size:12px;line-height:1.7}
+.core-experience--chapters .core-chapter-points{display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.core-experience--chapters .core-chapter-points li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:9px;align-items:start;color:var(--ink-soft);font-size:11px;line-height:1.6}
+.core-experience--chapters .core-chapter-points li>span{color:var(--emerald);font:500 9px/1.7 "JetBrains Mono",monospace}
+.core-experience--chapters .core-chapter-actions{display:flex;align-items:center;gap:18px;padding-top:14px;border-top:1px solid rgba(183,255,209,.12)}
+.core-experience--chapters .core-chapter-open{display:inline-flex;align-items:center;gap:10px;padding:10px 15px;border:1px solid rgba(0,230,118,.42);border-radius:999px;color:#031208;background:var(--emerald);font-size:11px;font-weight:700;text-decoration:none}
+.core-experience--chapters .core-chapter-open:hover{background:#b7ffd1}
+.core-experience--chapters .core-chapter-actions button{padding:8px 2px;border:0;color:var(--muted);background:transparent;font:500 10px/1.4 "Hind Siliguri",sans-serif;cursor:pointer}
+.core-experience--chapters .core-hint{max-width:68ch}
+@media(max-width:760px){
+  .core-experience--chapters .core-orbit-legend{grid-template-columns:1fr;gap:7px;margin:20px auto 16px}
+  .core-experience--chapters .core-orbit-key{grid-template-columns:30px minmax(0,1fr) auto;align-items:center;padding:10px 12px}
+  .core-experience--chapters .core-orbit-key-copy{grid-template-columns:1fr;gap:2px}
+  .core-experience--chapters .core-orbit-key-copy em{display:none}
+  .core-experience--chapters .core-map-label{font-size:8px;letter-spacing:.06em}
+  .core-experience--chapters .core-stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;min-height:0;height:auto;aspect-ratio:auto;padding:12px 4px 4px;border-radius:18px;overflow:visible}
+  .core-experience--chapters .core-orbit{display:contents;animation:none!important}
+  .core-experience--chapters .core-orbit:before{display:none}
+  .core-experience--chapters .core-node-position{position:relative;inset:auto;width:auto;height:auto;transform:none!important;z-index:3}
+  .core-experience--chapters .core-node{position:relative;left:auto;top:auto;transform:none!important;width:100%;max-width:none;min-width:0;min-height:68px;padding:7px 3px;border-radius:12px;gap:4px}
+  .core-experience--chapters .core-node-label{font-size:clamp(9px,2.6vw,11px);overflow-wrap:anywhere}
+  .core-experience--chapters .core-node-ring{font-size:7px;letter-spacing:0}
+  .core-experience--chapters .core-center{position:relative;grid-column:1/-1;grid-row:1;left:auto;top:auto;transform:none;width:100%;min-width:0;min-height:0;aspect-ratio:auto;border-radius:16px;padding:15px 18px;margin-bottom:4px}
+  .core-experience--chapters .core-center h3{font-size:18px}
+  .core-experience--chapters .core-center p{font-size:11px}
+  .core-experience--chapters .core-chapter-content{grid-template-columns:1fr;gap:16px;padding:17px 0}
+  .core-experience--chapters .core-chapter-heading h3{font-size:21px}
+  .core-experience--chapters .core-chapter-heading>span{font-size:11px}
+  .core-experience--chapters .core-chapter-points li{font-size:11px}
+  .core-experience--chapters .core-chapter-panel{margin-top:18px;padding:15px;border-radius:16px}
+  .core-experience--chapters .core-chapter-empty{align-items:flex-start}
+}
+@media(max-width:380px){
+  .core-experience--chapters .core-node{min-height:64px;padding-inline:2px}
+  .core-experience--chapters .core-node-label{font-size:9px}
+  .core-experience--chapters .core-node-ring{font-size:6px}
+  .core-experience--chapters .core-map-label{font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  .core-experience--chapters .core-orbit{animation:none!important}
+  .core-experience--chapters .core-node{transition:none!important}
+}
