@@ -239,10 +239,6 @@ function HomePage({ lang, copy }: { lang: Lang; copy: SiteData['pages'][Lang]['h
       <div className="overview-principle-grid">{principles.map((t,i)=><article className="overview-principle" key={t}><span>0{i+1}</span><h3>{t}</h3></article>)}</div>
       <a className="overview-text-link" href={routePath('about',lang)}>{lang==='en'?'More about my background':'আমার পরিচিতি ও পটভূমি'}<ArrowRight size={15}/></a>
     </section>
-    <section className="overview-section overview-method" aria-labelledby="method-title">
-      <div className="overview-section-heading"><p className="overview-kicker">{lang==='en'?'WORKING METHOD':'কাজের পদ্ধতি'}</p><h2 id="method-title">{lang==='en'?'Clear scope. Visible progress. Responsible handover.':'স্পষ্ট কাজের পরিধি। দৃশ্যমান অগ্রগতি। দায়িত্বশীল হ্যান্ডওভার।'}</h2></div>
-      <div className="overview-method-grid">{site.site.process.map((item,i)=><article className="overview-method-card" key={item.title.en}><span>0{i+1}</span><h3>{item.title[lang]}</h3><p>{item.body[lang]}</p></article>)}</div>
-    </section>
     <section className="overview-contact" aria-labelledby="overview-contact-title">
       <p className="overview-kicker">{lang==='en'?'HAVE A PROBLEM TO SOLVE?':'কোনো সমস্যার সমাধান দরকার?'}</p>
       <h2 id="overview-contact-title">{lang==='en'?'Let’s make something useful.':'চলুন, কাজের একটি সমাধান তৈরি করি।'}</h2>
