@@ -35,7 +35,6 @@ const nodes: Record<Lang, CoreNode[]> = {
     { id: 'contact', label: 'যোগাযোগ', description: 'প্রকল্প বা সহযোগিতা নিয়ে কথা বলুন.', href: '/bn/contact/', ring: 'outer' },
   ],
 };
-const necklaceRadius = 39;
 const copy = {
   en: { eyebrow: 'CORE / PERSONAL ENGINEERING UNIVERSE', heading: 'Explore the system', intro: 'Engineering, software, research and the projects behind the work.', identity: 'Independent Software & AI Systems Engineer', identityDetail: 'Software, Android systems, local AI and digital operations.', select: 'Select a node', open: 'Explore selected area', reset: 'Reset selection' },
   bn: { eyebrow: 'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading: 'কাজের পরিসর ঘুরে দেখুন', intro: 'ইঞ্জিনিয়ারিং, সফটওয়্যার, গবেষণা ও প্রকল্পের সংযুক্ত মানচিত্র।', identity: 'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail: 'সফটওয়্যার, অ্যান্ড্রয়েড সিস্টেম, লোকাল এআই ও ডিজিটাল অপারেশন।', select: 'একটি নোড নির্বাচন করুন', open: 'নির্বাচিত অংশ দেখুন', reset: 'নির্বাচন মুছুন' },
