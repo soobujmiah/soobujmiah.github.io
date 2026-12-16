@@ -1366,13 +1366,13 @@ html{overscroll-behavior-y:contain;scroll-padding-bottom:112px}
   .site-header .primary-nav a,
   .site-header .language-switch,
   .site-header .nav-contact {
-    height: 28px !important;
-    min-height: 28px !important;
+    height: 26px !important;
+    min-height: 26px !important;
   }
   .site-header .primary-nav a svg,
   .site-header .language-switch svg,
   .site-header .nav-contact svg {
-    width: 12px;
-    height: 12px;
+    width: 11px;
+    height: 11px;
   }
 }
