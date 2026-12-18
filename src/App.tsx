@@ -144,13 +144,12 @@ function Header({ lang, path }: { lang: Lang; path: string }) {
         const Icon = icons[item.key];
         const target = routePath(item.key, lang);
         return <a key={item.key} href={target} aria-label={item.label[lang]} title={item.label[lang]} aria-current={path === target ? 'page' : undefined}>
-          <Icon size={18} strokeWidth={1.7} aria-hidden="true" /><span className="dock-tip">{item.label[lang]}</span>
+          <Icon size={18} strokeWidth={1.9} aria-hidden="true" /><span className="dock-tip">{item.label[lang]}</span>
         </a>;
       })}
     </nav>
     <span className="dock-separator" aria-hidden="true" />
-    <a className="language-switch" href={languagePath} lang={lang === 'en' ? 'bn' : 'en'} aria-label={lang === 'en' ? 'View this page in Bangla' : 'এই পৃষ্ঠাটি ইংরেজিতে দেখুন'} title={lang === 'en' ? 'বাংলা' : 'English'}><Globe2 size={18} strokeWidth={1.8} aria-hidden="true" /></a>
-    <a className="nav-contact" href={routePath('contact', lang)} aria-label={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} title={lang === 'en' ? 'Contact Sobuj' : 'যোগাযোগ'} aria-current={path === routePath('contact', lang) ? 'page' : undefined}><ArrowUpRight size={18} aria-hidden="true" /></a>
+    <a className="language-switch" href={languagePath} lang={lang === 'en' ? 'bn' : 'en'} aria-label={lang === 'en' ? 'View this page in Bangla' : 'এই পৃষ্ঠাটি ইংরেজিতে দেখুন'} title={lang === 'en' ? 'বাংলা' : 'English'}><Globe2 size={18} strokeWidth={1.9} aria-hidden="true" /></a>
   </header>;
 }
 
