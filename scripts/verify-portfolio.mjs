@@ -124,7 +124,7 @@ if (!sourceOnly) {
     assert('English and Bangla about routes have separate metadata and content', about.includes('About Sobuj Miah') && bnAbout.includes('সবুজ মিয়া') && about !== bnAbout);
     const experience = fs.readFileSync(path.join(dist, 'experience/index.html'), 'utf8');
     const bnExperience = fs.readFileSync(path.join(dist, 'bn/experience/index.html'), 'utf8');
-    assert('English and Bangla experience fallback includes current and previous source dates', ['Apr 2026 — Present', 'Mar 2025 — Present', 'Sep 2022 — Feb 2023', '2015 — 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 8);
+    assert('English and Bangla experience fallback matches the current eight-role profile dates', ['Apr 2026 — Present', 'Mar 2025 — Present', 'Sep 2022 — Feb 2024', 'Jun 2021 — Jun 2022', 'Feb 2020 — May 2021', 'Feb 2018 — Dec 2019', 'Apr 2017 — Feb 2018', 'Jan 2015 — Dec 2017'].every(date => experience.includes(date) && bnExperience.includes(date)) && (experience.match(/<article>/g) ?? []).length === 8);
     const home = readDist('index.html');
     assert('Generated home defines Person, WebSite, ProfilePage, and BreadcrumbList', home.includes('"@type":"Person"') && home.includes('"@type":"WebSite"') && home.includes('"@type":"ProfilePage"') && home.includes('"@type":"BreadcrumbList"') && home.includes('"knowsAbout"') && home.includes('"hasOfferCatalog"'));
     const servicesPage = readDist('services/index.html');
