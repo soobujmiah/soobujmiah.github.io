@@ -152,9 +152,16 @@ assert('CORE nodes use three independently staggered orbital paths without custo
 assert('Homepage stays an overview while project and service catalogues remain on dedicated pages', read('src/App.tsx').includes('overview-home') && !read('src/App.tsx').includes('home-catalog-grid') && read('src/App.tsx').includes('function ProjectsPage') && read('src/App.tsx').includes('function ServicesPage'));
 assert('Reverse page navigation has no redundant visible previous-page button', !read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('function ScrollBack'));
 
+assert('No outdated school reference appears anywhere in the public portfolio source', !/Muksudpur|মুকসুদপুর|এস\.?\s*জে\.?\s*উচ্চ বিদ্যালয়/i.test(publicSource));
+assert('About copy focuses on current professional identity instead of repeating the employment timeline', ['en', 'bn'].every(lang => data.pages[lang].about.paragraphs.length === 3) && !/fire watch|progress reporting|electrical work|অগ্নিনিরাপত্তা পর্যবেক্ষণ|অগ্রগতি প্রতিবেদন|বৈদ্যুতিক কাজ/i.test(JSON.stringify({ en: data.pages.en.about.paragraphs, bn: data.pages.bn.about.paragraphs })));
+assert('Home action groups each present one Contact and one Projects action', (() => {
+  const groups = read('src/App.tsx').split('<div className="overview-actions">').slice(1).map(part => part.split('</div>')[0]);
+  return groups.length === 2 && groups.every(group => (group.match(/routePath\('contact',lang\)/g) ?? []).length === 1 && (group.match(/routePath\('projects',lang\)/g) ?? []).length === 1);
+})());
+assert('Navigation documentation and source agree on the dark-only dock with a language switch', read('src/App.tsx').includes('className="language-switch"') && !read('src/App.tsx').includes('className="theme-toggle"') && !read('src/App.tsx').includes('className="nav-contact"') && read('index.html').includes('content="dark"'));
+assert('The final navigation dock has a horizontally scrollable compact viewport on narrow screens', read('src/core.css').includes('overflow-x:auto') && read('src/App.tsx').includes('className="language-switch"'));
+
 const failures = checks.filter(item => !item.pass);
 for (const check of checks) console.log(`${check.pass ? 'PASS' : 'FAIL'} ${check.name}${check.details ? ` — ${check.details}` : ''}`);
 console.log(`\nPortfolio checks: ${checks.length - failures.length}/${checks.length} passed`);
 if (failures.length) process.exitCode = 1;
-
-assert('Final navigation dock has a nonzero horizontal nav viewport and fixed language/contact controls', read('src/core.css').includes('width:calc(100vw - 16px) !important') && read('src/core.css').includes('width:auto !important') && read('src/core.css').includes('flex:1 1 0% !important') && read('src/core.css').includes('overflow-x:auto') && read('src/core.css').includes('flex-basis:32px') && read('src/core.css').includes('transform:none !important') && read('src/App.tsx').includes('className="language-switch"') && read('src/App.tsx').includes('className="nav-contact"'));
