@@ -92,7 +92,7 @@ A downward drag on the band is the reader asking to scroll back up, so it never 
 - Visible focus rings using the lime accent.
 - Icon-only controls have `aria-label`; decorative SVGs are `aria-hidden`.
 - The typewriter's animated text is `aria-hidden`; the real sentence lives in an `.sr-only` span so the accessible name never changes mid-animation.
-- Colour contrast is checked against both themes; body copy stays above 4.5:1.
+- The active dark palette should be checked against WCAG 2.2 AA contrast targets (4.5:1 for normal text and 3:1 for large text and essential UI boundaries). A complete measured contrast report is not currently stored in this repository.
 
 ## Search structure
 
@@ -114,4 +114,4 @@ The marks live in `public/social-icons.svg`, an external `<symbol>` sprite gener
 
 The footer is one centred link on every page: **Claims & limits**. Nothing else — no place, hours or copyright line, no social profiles (they all live on the contact page, which the fixed dock reaches from anywhere), no page navigation (the dock is always on screen), and neither the name nor the page title (those already sit in the hero).
 
-The home page's contact section offers only the three direct channels — email, phone, Telegram — as three equal dark buttons in a single row (icon, short label, arrow), each with the address or number in its `title`/`aria-label`. No profile links appear on the home page.
+The home page presents a primary Contact action and a secondary Projects action in both the hero and closing contact section. The contact page remains the directory for direct channels and external profiles.
