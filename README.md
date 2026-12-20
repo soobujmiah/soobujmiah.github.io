@@ -1,6 +1,6 @@
 # Sobuj Miah — Portfolio
 
-A bilingual, mobile-first, multi-page portfolio for Sobuj Miah. It combines a clean graphite, lime, and cyan visual system with source-linked project evidence, practical service pages, and a crawlable English/Bangla route structure.
+A bilingual, mobile-first, multi-page portfolio for Sobuj Miah. It combines a restrained black, emerald, and mint visual system with source-linked project evidence, practical service pages, and a crawlable English/Bangla route structure.
 
 ## Develop and verify
 
