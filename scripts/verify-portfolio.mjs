@@ -152,7 +152,7 @@ assert('CORE nodes use three independently staggered orbital paths without custo
 assert('Homepage stays an overview while project and service catalogues remain on dedicated pages', read('src/App.tsx').includes('overview-home') && !read('src/App.tsx').includes('home-catalog-grid') && read('src/App.tsx').includes('function ProjectsPage') && read('src/App.tsx').includes('function ServicesPage'));
 assert('Reverse page navigation has no redundant visible previous-page button', !read('src/App.tsx').includes('previous-page-link') && read('src/App.tsx').includes('function ScrollBack'));
 
-assert('The bilingual About page contains no outdated school reference', !/Muksudpur|মুকসুদপুর|এস\.?\s*জে\.?\s*উচ্চ বিদ্যালয়/i.test(JSON.stringify(data.pages.about ?? { en: data.pages.en.about, bn: data.pages.bn.about })) && !/Muksudpur|মুকসুদপুর|এস\.?\s*জে\.?\s*উচ্চ বিদ্যালয়/i.test(JSON.stringify({ en: data.pages.en.about, bn: data.pages.bn.about })));
+assert('No outdated school reference appears anywhere in the public portfolio source', !/Muksudpur|মুকসুদপুর|এস\.?\s*জে\.?\s*উচ্চ বিদ্যালয়/i.test(publicSource));
 assert('About copy focuses on current professional identity instead of repeating the employment timeline', ['en', 'bn'].every(lang => data.pages[lang].about.paragraphs.length === 3) && !/fire watch|progress reporting|electrical work|অগ্নিনিরাপত্তা পর্যবেক্ষণ|অগ্রগতি প্রতিবেদন|বৈদ্যুতিক কাজ/i.test(JSON.stringify({ en: data.pages.en.about.paragraphs, bn: data.pages.bn.about.paragraphs })));
 assert('Home action groups each present one Contact and one Projects action', (() => {
   const groups = read('src/App.tsx').split('<div className="overview-actions">').slice(1).map(part => part.split('</div>')[0]);
