@@ -8,22 +8,20 @@ The home page is a concise introduction. Profile, services, experience, projects
 
 ## Palette
 
-| Token | Dark | Light | Use |
-| --- | --- | --- | --- |
-| `--bg` | `#06070a` | `#f6f7f3` | Page background |
-| `--panel` | `#0b0e14` | `#ffffff` | Cards, menu, aside |
-| `--panel-2` | `#0e1219` | `#f7f8f4` | Subtle surfaces |
-| `--ink` | `#eef1f5` | `#141910` | Primary text |
-| `--ink-soft` | `#cbd3dd` | `#2c3328` | Body copy |
-| `--muted` | `#98a2b3` | `#56604f` | Secondary copy |
-| `--dim` | `#737d8c` | `#6f7867` | Labels, metadata |
-| `--lime` / `--accent` | `#cdff57` | `#4f7a00` | Text accent, borders, focus |
-| `--accent-bg` | `#cdff57` | `#cdff57` | Buttons and contact action |
-| `--mint` | `#57e8ff` | `#007e8d` | Technical labels, states |
+| Token | Active value | Use |
+| --- | --- | --- |
+| `--bg` | `#06070a` | Page background |
+| `--panel` | `#0b0e14` | Cards and asides |
+| `--panel-2` | `#0e1219` | Subtle surfaces |
+| `--ink` | `#eef1f5` | Primary text |
+| `--ink-soft` | `#cbd3dd` | Body copy |
+| `--muted` | `#98a2b3` | Secondary copy |
+| `--dim` | `#737d8c` | Labels and metadata |
+| `--lime` / `--accent` | `#00e676` | Action accent, borders, focus |
+| `--accent-bg` | `#00e676` | Primary actions |
+| `--mint` | `#b7ffd1` | Supporting accent and technical labels |
 
-The light theme keeps the same lime/cyan identity but darkens the text accents for contrast. Buttons keep the bright lime background with near-black text in both themes.
-
-The stored choice (`localStorage['sm-theme']`) wins. On a first visit with no stored choice, the boot script in `index.html` follows `prefers-color-scheme: light`, so the page paints in the OS theme before the first frame instead of flashing dark.
+The currently exposed public interface is dark-only. Light-theme variables remain in the stylesheet but there is no user-facing theme switch or active preference boot flow; do not describe light mode as a supported UI option until it is deliberately reintroduced and tested.
 
 ## Typography
 
@@ -46,9 +44,9 @@ Headlines use tight tracking (`-.055em` to `-.075em`) and `text-wrap: balance`. 
 
 ## Navigation
 
-The primary navigation is a single floating pill dock fixed to the bottom centre. It holds a home link, all six page icons, a theme toggle, a language switch, and a lime contact action. There is deliberately **no top-left hamburger menu** — the dock already reaches every page, and a second navigation control duplicated it.
+The primary navigation is a single floating pill dock fixed to the bottom centre. It holds a home link, the seven top-level page destinations (About, Services, Projects, Experience, Research, Evidence, Contact), and a language switch. Contact is a regular destination in the dock; there is no separate contact-action button and no theme toggle. There is deliberately **no top-left hamburger menu** — the dock already reaches every page, and a second navigation control would duplicate it.
 
-Because the dock is the only navigation, every entry stays visible at every breakpoint instead of collapsing away. Below 620px the dock tightens to 36px targets and the language switch becomes icon-only; below 430px it drops to 28px targets so all ten controls still fit a 320px viewport.
+The dock uses compact responsive sizing and horizontal overflow handling on narrow screens. Verify actual target sizes and reachability at 320px, 360px, 390px, and 430px rather than relying on an outdated fixed control-count description.
 
 ## Page-to-page flow
 
