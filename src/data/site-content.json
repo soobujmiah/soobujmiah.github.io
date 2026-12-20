@@ -413,15 +413,14 @@
         "headline": "Operations discipline. Engineering curiosity.",
         "lede": "Someone who can keep the back office moving—and build the tools that make the work clearer.",
         "paragraphs": [
-          "I’m Sobuj Miah, an office administrator and self-taught systems builder based in Savar, Dhaka. My professional work has taken me from industrial project sites in Saudi Arabia to the daily administration of an education organisation in Bangladesh.",
-          "On project sites, I worked across fire watch, progress reporting, electrical work, and coordination. Accuracy mattered: information had to be collected carefully, checked, and reported clearly.",
-          "That same approach now guides my administrative and digital operations work: keep records organised, follow through on details, and improve the workflow where a practical tool can help.",
-          "Alongside my professional work, I continue learning through independent study and research. I have taught myself Linux, Android, and software engineering by building and documenting real systems, using an Android phone as my main workstation. I keep measured results separate from experiments and plans."
+          "I'm Sobuj Miah, an independent software and AI systems engineer and web developer based in Savar, Dhaka. My work focuses on practical software, Android and Linux systems, local AI, and digital operations.",
+          "I approach engineering through real constraints: understand the workflow, build for the devices and environments available, document decisions, verify behavior, and state limitations clearly.",
+          "I am self-taught through independent study and hands-on projects. I use an Android phone as a primary workstation for parts of my engineering work and develop public tools including Ternux, ADT, LAI, GGEN, and Songjog."
         ],
         "principleTitle": "How I work",
         "principle": "Document the work. Verify before reporting. Own the outcome.",
         "factsTitle": "At a glance",
-        "educationLabel": "Education",
+        "educationLabel": "Learning",
         "educationValue": "Independent study · Technical research",
         "availabilityLabel": "Availability",
         "availabilityValue": "Open to freelance and remote work",
@@ -680,16 +679,15 @@
         "headline": "পরিচালনার শৃঙ্খলা। প্রকৌশলের কৌতূহল।",
         "lede": "দাপ্তরিক কাজ সামলানোর পাশাপাশি কাজকে সহজ করে এমন টুলও তৈরি করি।",
         "paragraphs": [
-          "আমি সবুজ মিয়া—ঢাকার সাভারে বসবাসকারী একজন অফিস প্রশাসক ও স্বশিক্ষিত সিস্টেম নির্মাতা। সৌদি আরবের শিল্প প্রকল্পের সাইট থেকে বাংলাদেশের একটি শিক্ষা প্রতিষ্ঠানের দৈনন্দিন প্রশাসনিক কাজ—দুই ধরনের পরিবেশেই কাজ করেছি।",
-          "প্রকল্প সাইটে অগ্নিনিরাপত্তা পর্যবেক্ষণ, অগ্রগতি প্রতিবেদন, বৈদ্যুতিক কাজ ও সমন্বয়ের দায়িত্ব ছিল। নির্ভুলতা জরুরি ছিল: তথ্য যত্ন করে সংগ্রহ, যাচাই এবং পরিষ্কারভাবে জানাতে হতো।",
-          "একই পদ্ধতি এখন আমার প্রশাসনিক ও ডিজিটাল পরিচালনার কাজে অনুসরণ করি: নথি গুছিয়ে রাখা, কাজের খুঁটিনাটি শেষ করা, আর ব্যবহারিক টুলে workflow সহজ করা।",
-          "আমি মুকসুদপুর এস. জে. উচ্চ বিদ্যালয়ে পড়েছি এবং স্বাধীন অধ্যয়ন ও গবেষণার মাধ্যমে শেখা চালিয়ে যাচ্ছি। পাশাপাশি অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করে বাস্তব সিস্টেম তৈরি ও নথিবদ্ধ করতে করতে লিনাক্স, অ্যান্ড্রয়েড ও সফটওয়্যার প্রকৌশল শিখেছি। মাপা ফলাফলকে পরীক্ষা-নিরীক্ষা ও ভবিষ্যৎ পরিকল্পনা থেকে আলাদা রাখি।"
+          "আমি সবুজ মিয়া—ঢাকার সাভারে বসবাসকারী একজন স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী এবং ওয়েব ডেভেলপার। ব্যবহারিক সফটওয়্যার, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম, লোকাল এআই এবং ডিজিটাল পরিচালনা নিয়ে কাজ করি।",
+          "বাস্তব সীমাবদ্ধতা বিবেচনা করেই কাজ করি: আগে কাজের প্রয়োজন বুঝি, উপলব্ধ ডিভাইস ও পরিবেশের জন্য সমাধান তৈরি করি, সিদ্ধান্ত নথিবদ্ধ করি, আচরণ যাচাই করি এবং সীমাবদ্ধতা স্পষ্টভাবে জানাই।",
+          "স্বাধীন অধ্যয়ন ও হাতে-কলমে প্রকল্পের মাধ্যমে নিজে নিজে শিখেছি। আমার প্রকৌশল কাজের একটি অংশে অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করি। Ternux, ADT, LAI, GGEN ও Songjog-এর মতো public tool তৈরি ও নথিবদ্ধ করছি।"
         ],
         "principleTitle": "কাজের নীতি",
         "principle": "কাজ নথিবদ্ধ করি। রিপোর্টের আগে যাচাই করি। ফলাফলের দায় নিই।",
         "factsTitle": "সংক্ষেপে",
-        "educationLabel": "শিক্ষা",
-        "educationValue": "মুকসুদপুর এস. জে. উচ্চ বিদ্যালয় · স্বশিক্ষা ও গবেষণা",
+        "educationLabel": "শেখার পথ",
+        "educationValue": "স্বাধীন অধ্যয়ন · কারিগরি গবেষণা",
         "availabilityLabel": "কাজের সুযোগ",
         "availabilityValue": "ফ্রিল্যান্স ও রিমোট কাজের জন্য উন্মুক্ত",
         "experienceLabel": "অভিজ্ঞতা",
