@@ -1966,26 +1966,46 @@
       "screenshots": {
         "en": [
           {
-            "src": "/images/projects/ternux/debian-xfce-desktop.webp",
-            "alt": "Debian GNU/Linux 13 XFCE desktop running in a Ternux PRoot guest on Android, with a terminal and desktop information window open.",
-            "caption": "Debian 13 (trixie) with XFCE 4.20 running as a Ternux guest. The desktop information panel reports Zink Vulkan 1.4 on Adreno 825."
+            "src": "/images/projects/ternux/debian-xfce-session.svg",
+            "alt": "Vector reconstruction of the Debian 13 XFCE desktop with terminal verification and Xfce system information.",
+            "caption": "Debian 13 (trixie), XFCE 4.20 and Ternux guest diagnostics. Zink Vulkan 1.4 is identified on Adreno 825."
           },
           {
-            "src": "/images/projects/ternux/xfce-desktop-workspace.webp",
-            "alt": "Ternux XFCE desktop showing its dark green workspace, custom wallpaper, desktop shortcuts and bottom launcher dock.",
-            "caption": "The Ternux desktop workspace with its custom visual identity, desktop shortcuts and launcher dock."
+            "src": "/images/projects/ternux/host-system-verification.svg",
+            "alt": "Readable vector reconstruction of Ternux host system information and verification output on Android 16.",
+            "caption": "Host system information and verification: Android 16, Snapdragon SM8735, Adreno 825, Vulkan readiness and component checks."
+          },
+          {
+            "src": "/images/projects/ternux/host-desktop-status.svg",
+            "alt": "Readable vector reconstruction of Ternux desktop status for Debian, Ubuntu, Kali and Alpine guest profiles.",
+            "caption": "Managed desktop status showing four guest profiles and the Debian session state."
+          },
+          {
+            "src": "/images/projects/ternux/ternux-desktop-workspace.svg",
+            "alt": "Vector reconstruction of the Ternux XFCE workspace, green custom wallpaper, desktop shortcuts and launcher dock.",
+            "caption": "Ternux XFCE workspace with its custom green visual identity, desktop shortcuts and launcher dock."
           }
         ],
         "bn": [
           {
-            "src": "/images/projects/ternux/debian-xfce-desktop.webp",
-            "alt": "Android-এ Ternux PRoot guest-এর মধ্যে চালু Debian GNU/Linux 13 XFCE desktop; পাশে terminal ও desktop information window খোলা।",
-            "caption": "Ternux guest-এ Debian 13 (trixie) ও XFCE 4.20 চলছে। Desktop information panel-এ Adreno 825-এর জন্য Zink Vulkan 1.4 দেখানো হয়েছে।"
+            "src": "/images/projects/ternux/debian-xfce-session.svg",
+            "alt": "Debian 13 ও XFCE 4.20 desktop, terminal verification এবং Xfce system information-এর vector reconstruction।",
+            "caption": "Debian 13 (trixie), XFCE 4.20 ও Ternux guest diagnostics। Adreno 825-এ Zink Vulkan 1.4 শনাক্ত করা হয়েছে।"
           },
           {
-            "src": "/images/projects/ternux/xfce-desktop-workspace.webp",
-            "alt": "Ternux XFCE desktop-এর গাঢ় সবুজ workspace, নিজস্ব wallpaper, desktop shortcut ও নিচের launcher dock।",
-            "caption": "Ternux desktop workspace—নিজস্ব visual identity, desktop shortcut ও launcher dock-সহ।"
+            "src": "/images/projects/ternux/host-system-verification.svg",
+            "alt": "Android 16-এ Ternux host system information ও verification output-এর পাঠযোগ্য vector reconstruction।",
+            "caption": "Host system information ও verification: Android 16, Snapdragon SM8735, Adreno 825, Vulkan readiness এবং component checks।"
+          },
+          {
+            "src": "/images/projects/ternux/host-desktop-status.svg",
+            "alt": "Debian, Ubuntu, Kali ও Alpine guest profile-এর Ternux desktop status-এর পাঠযোগ্য vector reconstruction।",
+            "caption": "চারটি guest profile এবং Debian session state-সহ managed desktop status।"
+          },
+          {
+            "src": "/images/projects/ternux/ternux-desktop-workspace.svg",
+            "alt": "নিজস্ব সবুজ wallpaper, desktop shortcut ও launcher dock-সহ Ternux XFCE workspace-এর vector reconstruction।",
+            "caption": "Ternux XFCE workspace—নিজস্ব সবুজ visual identity, desktop shortcut ও launcher dock-সহ।"
           }
         ]
       }
