@@ -160,7 +160,7 @@ assert('Home action groups each present one Contact and one Projects action', ((
 })());
 assert('Navigation documentation and source agree on the dark-only dock with a language switch', read('src/App.tsx').includes('className="language-switch"') && !read('src/App.tsx').includes('className="theme-toggle"') && !read('src/App.tsx').includes('className="nav-contact"') && read('index.html').includes('content="dark"'));
 assert('The final navigation dock has a horizontally scrollable compact viewport on narrow screens', read('src/core.css').includes('overflow-x:auto') && read('src/App.tsx').includes('className="language-switch"'));
-assert('Ternux project includes bilingual, captioned desktop and diagnostic screenshots', ['en', 'bn'].every(lang => data.projects.find(project => project.slug === 'ternux')?.screenshots?.[lang]?.length === 2 && data.projects.find(project => project.slug === 'ternux').screenshots[lang].every(shot => shot.src.startsWith('/images/projects/ternux/') && shot.alt.length > 20 && shot.caption.length > 20)));
+assert('Ternux project includes bilingual, captioned desktop and diagnostic screenshots', ['en', 'bn'].every(lang => data.projects.find(project => project.slug === 'ternux')?.screenshots?.[lang]?.length === 4 && data.projects.find(project => project.slug === 'ternux').screenshots[lang].every(shot => shot.src.startsWith('/images/projects/ternux/') && shot.alt.length > 20 && shot.caption.length > 20)));
 assert('Ternux gallery is rendered only when localized screenshot evidence exists', read('src/App.tsx').includes('project.screenshots?.[lang]?.length') && read('src/App.tsx').includes('project-gallery-grid'));
 
 const failures = checks.filter(item => !item.pass);
