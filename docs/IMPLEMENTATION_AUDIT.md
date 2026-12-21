@@ -35,6 +35,12 @@ npm run build
 
 The build generates the static routes and executes `scripts/verify-portfolio.mjs`. The verifier reports all registered assertions after they have been evaluated and exits non-zero if any assertion fails.
 
+## Ternux project evidence gallery
+
+- Added two owner-supplied screenshots to the Ternux detail page in both languages: Debian 13/XFCE desktop and clean desktop workspace.
+- Captions identify the recorded Debian 13/XFCE session and the custom desktop workspace. The gallery intentionally avoids presenting installed-but-stopped guest profiles as active sessions.
+- Images are optimized WebP assets under `public/images/projects/ternux/` and use lazy loading with descriptive alternative text.
+
 ## Known follow-up validation
 
 The following require a real build, browser, or external account and must not be inferred from source inspection alone:
