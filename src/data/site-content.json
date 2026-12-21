@@ -1969,21 +1969,6 @@
             "src": "/images/projects/ternux/debian-xfce-desktop.webp",
             "alt": "Debian GNU/Linux 13 XFCE desktop running in a Ternux PRoot guest on Android, with a terminal and desktop information window open.",
             "caption": "Debian 13 (trixie) with XFCE 4.20 running as a Ternux guest. The desktop information panel reports Zink Vulkan 1.4 on Adreno 825."
-          },
-          {
-            "src": "/images/projects/ternux/xfce-desktop-clean.webp",
-            "alt": "Ternux XFCE desktop showing its dark green workspace, custom wallpaper, desktop shortcuts and bottom launcher dock.",
-            "caption": "The Ternux desktop workspace with its custom visual identity, desktop shortcuts and launcher dock."
-          },
-          {
-            "src": "/images/projects/ternux/managed-distro-status.webp",
-            "alt": "Termux tx status output showing Debian running while Ubuntu, Kali and Alpine managed profiles are stopped.",
-            "caption": "Host-side lifecycle status: Debian is running; Ubuntu, Kali and Alpine are installed profiles but stopped in this captured session."
-          },
-          {
-            "src": "/images/projects/ternux/verification-and-device-info.webp",
-            "alt": "Termux tx info, tx verify and tx state output showing Vulkan readiness, Zink backend and successful installation verification.",
-            "caption": "Device diagnostics and installation verification: Vulkan reports ready, the configured backend is Zink, and the verification command passes."
           }
         ],
         "bn": [
@@ -1991,21 +1976,6 @@
             "src": "/images/projects/ternux/debian-xfce-desktop.webp",
             "alt": "Android-এ Ternux PRoot guest-এর মধ্যে চালু Debian GNU/Linux 13 XFCE desktop; পাশে terminal ও desktop information window খোলা।",
             "caption": "Ternux guest-এ Debian 13 (trixie) ও XFCE 4.20 চলছে। Desktop information panel-এ Adreno 825-এর জন্য Zink Vulkan 1.4 দেখানো হয়েছে।"
-          },
-          {
-            "src": "/images/projects/ternux/xfce-desktop-clean.webp",
-            "alt": "Ternux XFCE desktop-এর গাঢ় সবুজ workspace, নিজস্ব wallpaper, desktop shortcut ও নিচের launcher dock।",
-            "caption": "Ternux desktop workspace—নিজস্ব visual identity, desktop shortcut ও launcher dock-সহ।"
-          },
-          {
-            "src": "/images/projects/ternux/managed-distro-status.webp",
-            "alt": "Termux-এর tx status output-এ Debian running এবং Ubuntu, Kali ও Alpine managed profile stopped দেখা যাচ্ছে।",
-            "caption": "Host-side lifecycle status: এই screenshot নেওয়ার সময় Debian চালু; Ubuntu, Kali ও Alpine ইনস্টল করা profile হলেও বন্ধ ছিল।"
-          },
-          {
-            "src": "/images/projects/ternux/verification-and-device-info.webp",
-            "alt": "Termux-এর tx info, tx verify ও tx state output-এ Vulkan ready, Zink backend এবং সফল installation verification দেখা যাচ্ছে।",
-            "caption": "Device diagnostics ও installation verification: Vulkan ready, configured backend Zink এবং verify command সফল হয়েছে।"
           }
         ]
       }
