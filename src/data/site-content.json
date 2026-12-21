@@ -1964,50 +1964,8 @@
         ]
       },
       "screenshots": {
-        "en": [
-          {
-            "src": "/images/projects/ternux/debian-xfce-session.svg",
-            "alt": "Vector reconstruction of the Debian 13 XFCE desktop with terminal verification and Xfce system information.",
-            "caption": "Debian 13 (trixie), XFCE 4.20 and Ternux guest diagnostics. Zink Vulkan 1.4 is identified on Adreno 825."
-          },
-          {
-            "src": "/images/projects/ternux/host-system-verification.svg",
-            "alt": "Readable vector reconstruction of Ternux host system information and verification output on Android 16.",
-            "caption": "Host system information and verification: Android 16, Snapdragon SM8735, Adreno 825, Vulkan readiness and component checks."
-          },
-          {
-            "src": "/images/projects/ternux/host-desktop-status.svg",
-            "alt": "Readable vector reconstruction of Ternux desktop status for Debian, Ubuntu, Kali and Alpine guest profiles.",
-            "caption": "Managed desktop status showing four guest profiles and the Debian session state."
-          },
-          {
-            "src": "/images/projects/ternux/ternux-desktop-workspace.svg",
-            "alt": "Vector reconstruction of the Ternux XFCE workspace, green custom wallpaper, desktop shortcuts and launcher dock.",
-            "caption": "Ternux XFCE workspace with its custom green visual identity, desktop shortcuts and launcher dock."
-          }
-        ],
-        "bn": [
-          {
-            "src": "/images/projects/ternux/debian-xfce-session.svg",
-            "alt": "Debian 13 ও XFCE 4.20 desktop, terminal verification এবং Xfce system information-এর vector reconstruction।",
-            "caption": "Debian 13 (trixie), XFCE 4.20 ও Ternux guest diagnostics। Adreno 825-এ Zink Vulkan 1.4 শনাক্ত করা হয়েছে।"
-          },
-          {
-            "src": "/images/projects/ternux/host-system-verification.svg",
-            "alt": "Android 16-এ Ternux host system information ও verification output-এর পাঠযোগ্য vector reconstruction।",
-            "caption": "Host system information ও verification: Android 16, Snapdragon SM8735, Adreno 825, Vulkan readiness এবং component checks।"
-          },
-          {
-            "src": "/images/projects/ternux/host-desktop-status.svg",
-            "alt": "Debian, Ubuntu, Kali ও Alpine guest profile-এর Ternux desktop status-এর পাঠযোগ্য vector reconstruction।",
-            "caption": "চারটি guest profile এবং Debian session state-সহ managed desktop status।"
-          },
-          {
-            "src": "/images/projects/ternux/ternux-desktop-workspace.svg",
-            "alt": "নিজস্ব সবুজ wallpaper, desktop shortcut ও launcher dock-সহ Ternux XFCE workspace-এর vector reconstruction।",
-            "caption": "Ternux XFCE workspace—নিজস্ব সবুজ visual identity, desktop shortcut ও launcher dock-সহ।"
-          }
-        ]
+        "en": [],
+        "bn": []
       }
     },
     {

@@ -59,3 +59,8 @@ The following require a real build, browser, or external account and must not be
 3. Do not add quantitative outcomes or capability claims without reproducible evidence.
 4. Preserve project-specific limitations and device qualification notes.
 5. Do not remove legacy components or styles until imports, references, generated assets, and regression coverage have been checked.
+
+
+## Ternux screenshot evidence correction (21 Dec 2026)
+
+The previously added SVG gallery assets were vector reconstructions, not owner-supplied photographs. They have been removed from the public gallery and repository to avoid presenting fabricated UI as photographic evidence. The gallery remains intentionally empty until the four original uploaded screenshots can be committed as binary assets. Do not recreate, redraw, or label vector mockups as original screenshots. Preserve source pixels; any optimization must be visually lossless and retain a full-resolution original link.
