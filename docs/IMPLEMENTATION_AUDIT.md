@@ -37,8 +37,8 @@ The build generates the static routes and executes `scripts/verify-portfolio.mjs
 
 ## Ternux project evidence gallery
 
-- Added four owner-supplied screenshots to the Ternux detail page in both languages: Debian 13/XFCE desktop, clean desktop workspace, managed-distro lifecycle status, and host-side verification/device information.
-- Captions distinguish the running Debian guest from installed-but-stopped Ubuntu, Kali, and Alpine profiles. The screenshots are implementation evidence from the recorded device, not a claim that every guest was running simultaneously.
+- Added two owner-supplied screenshots to the Ternux detail page in both languages: Debian 13/XFCE desktop and clean desktop workspace.
+- Captions identify the recorded Debian 13/XFCE session and the custom desktop workspace. The gallery intentionally avoids presenting installed-but-stopped guest profiles as active sessions.
 - Images are optimized WebP assets under `public/images/projects/ternux/` and use lazy loading with descriptive alternative text.
 
 ## Known follow-up validation
