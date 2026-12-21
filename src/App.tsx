@@ -53,6 +53,7 @@ interface Project {
   boundary: Localized;
   evidence: Localized;
   evidenceLinks?: Record<Lang, Array<{ label: string; url: string }>>;
+  screenshots?: Record<Lang, Array<{ src: string; alt: string; caption: string }>>;
   url: string;
 }
 
@@ -328,6 +329,7 @@ function ProjectDetail({ lang, copy, slug }: { lang: Lang; copy: SiteData['pages
       <div className="project-main">
         <section data-reveal><h2>{copy.overviewLabel as string}</h2><p>{project.overview[lang]}</p></section>
         <section data-reveal><h2>{copy.highlightsLabel as string}</h2><ul className="highlight-list">{project.highlights[lang].map(item => <li key={item}><Check size={15} aria-hidden="true" />{item}</li>)}</ul></section>
+        {project.screenshots?.[lang]?.length ? <section className="project-gallery" data-reveal><h2>{lang === 'en' ? 'Desktop in action' : 'ডেস্কটপের বাস্তব দৃশ্য'}</h2><p className="project-gallery-intro">{lang === 'en' ? 'Screenshots from the recorded Redmi Turbo 4 Pro / Android 16 setup. They document one Debian desktop session and the host-side diagnostics captured alongside it.' : 'নথিবদ্ধ Redmi Turbo 4 Pro / Android 16 setup-এর screenshot। এখানে একটি Debian desktop session এবং একই সময়ে ধারণ করা host-side diagnostics দেখানো হয়েছে।'}</p><div className="project-gallery-grid">{project.screenshots[lang].map((shot, shotIndex) => <figure className="project-gallery-item" key={shot.src}><a href={shot.src} target="_blank" rel="noopener noreferrer" aria-label={lang === 'en' ? `Open screenshot ${shotIndex + 1} in a new tab` : `নতুন ট্যাবে ${shotIndex + 1} নম্বর screenshot খুলুন`}><img src={shot.src} alt={shot.alt} loading="lazy" decoding="async" /></a><figcaption>{shot.caption}</figcaption></figure>)}</div></section> : null}
         <section className="project-evidence-block" data-reveal><h2>{copy.evidenceLabel as string}</h2><p>{project.evidence[lang]}</p>{project.evidenceLinks?.[lang]?.map(link => <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer" key={link.url}>{link.label}<ArrowUpRight size={12}/></a>)}</section>
         <div className="project-links" data-reveal>
           {project.website && <a className="button button-primary" href={project.website} target="_blank" rel="noopener noreferrer">{lang === 'en' ? 'Visit the website' : 'প্রজেক্টের ওয়েবসাইট'}<ArrowUpRight size={16} /></a>}
