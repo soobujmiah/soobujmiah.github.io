@@ -18,7 +18,7 @@ for (const lang of ['en', 'bn']) {
   for (const item of data.projects) routes.push(`${base}/projects/${item.slug}/`);
 }
 const publicSource = ['index.html', 'src/App.tsx', 'src/styles.css', 'src/core.css', 'src/components/core/CoreExperience.tsx', 'src/data/site-content.json', 'scripts/create-routes.mjs', 'public/icon.svg'].map(read).join('\n');
-const expectedProjects = ['ternux', 'adt', 'lai', 'ggen', 'songjog'];
+const expectedProjects = ['ternux', 'droidnux', 'lai', 'songjog'];
 const baseUrl = data.site.url.replace(/\/$/, '');
 
 
@@ -31,8 +31,8 @@ assert('CORE motion has a reduced-motion fallback and visible keyboard focus', r
 assert('The primary navigation retains all public page destinations without a theme switch', ['about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'].every(key => read('src/App.tsx').includes("key: '" + key + "'")) && !read('src/App.tsx').includes('className="theme-toggle"'));
 assert('Pull requests run the existing CI workflow without uploading or deploying Pages', read('.github/workflows/deploy.yml').includes('pull_request:') && read('.github/workflows/deploy.yml').includes("if: github.event_name != 'pull_request'") && read('.github/workflows/deploy.yml').includes('branches: [main]'));
 assert('Bilingual content covers all profile pages', ['en', 'bn'].every(lang => ['home', 'about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'].every(page => data.pages[lang][page]?.title && data.pages[lang][page]?.description)));
-assert('Requested public projects are represented and removed projects stay absent', expectedProjects.every(slug => data.projects.some(project => project.slug === slug)) && !data.projects.some(project => ['datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)) && !/ternuxx/i.test(read('src/data/site-content.json') + read('src/App.tsx') + read('src/styles.css')));
-assert('Retired project routes redirect to the living page', read('scripts/create-routes.mjs').includes("['/projects/ternuxx/', '/projects/']") && read('scripts/create-routes.mjs').includes('http-equiv="refresh"'));
+assert('Requested public projects are represented and removed projects stay absent', expectedProjects.length === 4 && expectedProjects.every((slug, index) => data.projects[index]?.slug === slug) && !data.projects.some(project => ['adt', 'ggen', 'datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)));
+assert('Retired project routes redirect to the living page', ['/projects/adt/', '/projects/ggen/', '/projects/ternuxx/', '/bn/projects/adt/', '/bn/projects/ggen/', '/bn/projects/ternuxx/'].every(route => read('scripts/create-routes.mjs').includes(`'${route}'`)) && read('scripts/create-routes.mjs').includes('http-equiv="refresh"'));
 assert('Full source-file work history and time zone are represented', data.experience.length === 8 && data.experience.every(item => item.period) && data.site.timezone.en.startsWith('GMT+6'));
 assert('All GitHub profile service links target generated service slugs', ['web-development', 'software-development', 'computer-support', 'android-support', 'business-technology', 'graphics-design', 'office-administration', 'data-entry'].every(slug => data.services.some(service => service.slug === slug)));
 assert('Service and project slugs are unique and route-safe', [...data.services, ...data.projects].every(item => /^[a-z0-9-]+$/.test(item.slug)) && new Set([...data.services, ...data.projects].map(item => item.slug)).size === data.services.length + data.projects.length);
@@ -55,7 +55,7 @@ assert('Top-level routes retain a continuous scroll sequence without a Systems p
 assert('Editorial homepage and CORE map provide responsive and reduced-motion layouts', read('src/core.css').includes('.overview-home') && read('src/core.css').includes('@media(prefers-reduced-motion:reduce)') && read('src/core.css').includes('.core-experience--chapters'));
 assert('The footer claims link is a comfortable tap target on every page', read('src/styles.css').includes('min-height: 42px; padding: 0 18px;') && read('src/styles.css').includes('padding: 22px var(--side-pad) calc(86px + env(safe-area-inset-bottom));'));
 assert('The hero role line rotates through several trades in both languages', ['en', 'bn'].every(lang => data.site.roles?.[lang]?.length >= 3 && data.site.roles[lang].every(Boolean)));
-assert('Projects that ship their own website link to it', ['ternux', 'adt'].every(slug => data.projects.find(project => project.slug === slug)?.website) && read('src/App.tsx').includes('project.website'));
+assert('Projects that ship their own website link to it', data.projects.filter(project => project.website).every(project => project.slug === 'ternux') && Boolean(data.projects.find(project => project.slug === 'ternux')?.website) && read('src/App.tsx').includes('project.website'));
 assert('The full engagement process remains preserved in the bilingual source content', data.site.process?.length === 3 && data.site.process.every(step => step.title?.en && step.title?.bn && step.body?.en && step.body?.bn) && read('src/data/site-content.json').includes('"process"'));
 assert('Every social profile carries a brand icon and sits in a type group', data.site.social.length >= 4 && data.site.social.reduce((n, group) => n + group.items.length, 0) >= 20 && data.site.social.every(group => group.id && group.label.en && group.label.bn && group.items.every(item => item.label && item.href.startsWith('https://') && item.icon)));
 assert('The social sprite is generated and referenced', fs.existsSync(path.join(root, 'public/social-icons.svg')) && read('public/social-icons.svg').includes('<symbol id="si-x"') && read('src/App.tsx').includes('social-icons.svg#si-'));
@@ -76,7 +76,7 @@ assert('No profile appears twice on the contact page and the order is explicit',
 assert('A scroll progress indicator reports page position', read('src/App.tsx').includes('scroll-progress') && read('src/styles.css').includes('.site-header::before') && read('src/App.tsx').includes("'.site-header'"));
 assert('Hero and page spacing use the compact source-index rhythm', read('src/styles.css').includes('.source-hero { display: grid') && read('src/styles.css').includes('padding: clamp(43px,6vw,76px)') && read('src/styles.css').includes('min-height: 58px'));
 assert('Bilingual evidence page links all public project sources and limits', ['en', 'bn'].every(lang => data.pages[lang].evidence?.title && data.pages[lang].evidence?.description) && data.projects.every(project => /^https:\/\/github\.com\//.test(project.url)) && read('src/App.tsx').includes('EvidencePage'));
-assert('Evidence from the public profile README appears on project pages', ['ternux', 'adt', 'lai', 'ggen', 'songjog'].every(slug => data.projects.some(project => project.slug === slug && project.evidence?.en && project.evidence?.bn)) && read('src/App.tsx').includes('project.evidence[lang]') && read('src/App.tsx').includes("text('evidenceLabel')"));
+assert('Evidence from the public profile README appears on project pages', expectedProjects.every(slug => data.projects.some(project => project.slug === slug && project.evidence?.en && project.evidence?.bn)) && read('src/App.tsx').includes('project.evidence[lang]') && read('src/App.tsx').includes("text('evidenceLabel')"));
 assert('The evidence page removes duplicate GitHub metadata and keeps project-specific claims with source links', data.projects.every(project => !project.repo) && !read('src/App.tsx').includes('evidence-table') && data.projects.find(project => project.slug === 'ternux')?.evidenceLinks?.en?.length >= 3 && read('src/App.tsx').includes('project.evidenceLinks'));
 assert('Search metadata and route generation are configured', read('scripts/create-routes.mjs').includes('hreflang="x-default"') && read('scripts/create-routes.mjs').includes('application/ld+json') && read('index.html').includes('<!-- ROUTE_LINKS -->'));
 assert('Only one canonical URL is emitted per generated route', !read('scripts/create-routes.mjs').includes('return `<link rel="canonical"') && read('scripts/create-routes.mjs').includes('rel="canonical"'));
@@ -106,7 +106,7 @@ if (!sourceOnly) {
   const dist = path.join(root, 'dist');
   assert('Production output exists', fs.existsSync(path.join(dist, 'index.html')));
   if (fs.existsSync(dist)) {
-    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 7 + data.services.length + data.projects.length) && routes.length === 48, `${routes.length} direct-load routes`);
+    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 7 + data.services.length + data.projects.length) && routes.length === 46, `${routes.length} direct-load routes`);
     const routeHtml = routes.map(route => ({ route, file: path.join(dist, route.replace(/^\//, ''), 'index.html') }));
     assert('Every English and Bangla route has a static HTML entry', routeHtml.every(item => fs.existsSync(item.file)));
     const pages = routeHtml.filter(item => fs.existsSync(item.file)).map(({ route, file }) => ({ route, html: fs.readFileSync(file, 'utf8') }));
