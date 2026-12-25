@@ -297,7 +297,6 @@ routes.forEach(route => writeRoute(route, template));
 // Retired routes get a static meta-refresh + canonical stub (GitHub Pages has
 // no redirect config), so an old link lands on the living page, not a 404.
 const retired = [
-  ['/projects/adt/', '/projects/'], ['/bn/projects/adt/', '/bn/projects/'],
   ['/projects/ggen/', '/projects/'], ['/bn/projects/ggen/', '/bn/projects/'],
   ['/projects/ternuxx/', '/projects/'], ['/bn/projects/ternuxx/', '/bn/projects/'],
 ];
