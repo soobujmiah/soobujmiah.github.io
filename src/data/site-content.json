@@ -1983,7 +1983,7 @@
       },
       "metaTitle": {
         "en": "ADT — ARM64 Android Development Toolchain",
-        "bn": "ADT — ARM64 Android Development Toolchain"
+        "bn": "ADT — ARM64 Android ডেভেলপমেন্ট টুলচেইন"
       },
       "metaDescription": {
         "en": "ADT builds native ARM64 Android SDK build-tools and platform-tools for Linux, with ADB, APK signing and installation workflows, offline artifacts and real-device validation.",
