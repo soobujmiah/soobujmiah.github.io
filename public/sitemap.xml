@@ -181,6 +181,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soobujmiah.github.io/projects/ternux/" />
   </url>
   <url>
+    <loc>https://soobujmiah.github.io/projects/adt/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soobujmiah.github.io/projects/adt/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://soobujmiah.github.io/bn/projects/adt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soobujmiah.github.io/projects/adt/" />
+  </url>
+  <url>
     <loc>https://soobujmiah.github.io/projects/droidnux/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -386,6 +395,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://soobujmiah.github.io/projects/ternux/" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://soobujmiah.github.io/bn/projects/ternux/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soobujmiah.github.io/projects/ternux/" />
+  </url>
+  <url>
+    <loc>https://soobujmiah.github.io/bn/projects/adt/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soobujmiah.github.io/projects/adt/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://soobujmiah.github.io/bn/projects/adt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soobujmiah.github.io/projects/adt/" />
   </url>
   <url>
     <loc>https://soobujmiah.github.io/bn/projects/droidnux/</loc>
