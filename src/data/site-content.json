@@ -415,7 +415,7 @@
         "paragraphs": [
           "I'm Sobuj Miah, an independent software and AI systems engineer and web developer based in Savar, Dhaka. My work focuses on practical software, Android and Linux systems, local AI, and digital operations.",
           "I approach engineering through real constraints: understand the workflow, build for the devices and environments available, document decisions, verify behavior, and state limitations clearly.",
-          "I am self-taught through independent study and hands-on projects. I use an Android phone as a primary workstation for parts of my engineering work and develop public tools including Ternux, ADT, LAI, GGEN, and Songjog."
+          "I am self-taught through independent study and hands-on projects. I use an Android phone as a primary workstation for parts of my engineering work and develop public tools including Ternux, Droidnux, Lai and Songjog."
         ],
         "principleTitle": "How I work",
         "principle": "Document the work. Verify before reporting. Own the outcome.",
@@ -530,25 +530,21 @@
         "summary": "8 roles · 2 countries · 2015 — present"
       },
       "projects": {
-        "title": "Projects — Linux on Android, Termux, AI & Software",
-        "description": "Public projects by Sobuj Miah: Ternux for Linux on Android with Termux, ADT for ARM64 Android toolchains, LAI for local AI, GGEN, and Songjog.",
+        "title": "Projects — Ternux, Droidnux, Lai & Songjog",
+        "description": "Four independent engineering projects by Sobuj Miah: Ternux for Linux on Android, Droidnux for native Android computing, Lai for private local AI and automation, and Songjog for Bangla-first business operations.",
         "keywords": [
           "Sobuj Miah projects",
           "Ternux",
+          "Droidnux",
+          "Lai local AI",
+          "Songjog business app",
           "Linux on Android",
-          "Termux Debian",
-          "ADT ARM64",
-          "LAI local AI",
-          "GGEN Flutter",
-          "Songjog",
-          "Ternux project",
-          "ADT toolchain",
-          "Songjog app",
-          "open source projects Bangladesh"
+          "native Android computing",
+          "Bangla-first software"
         ],
         "eyebrow": "PROJECTS · SOURCE-LINKED",
         "headline": "Built to solve actual constraints.",
-        "lede": "A selection of public projects across Android, ARM64 Linux, AI, software tooling, and practical digital work.",
+        "lede": "Four focused products, each with a distinct purpose, documented capabilities and clearly stated engineering limits.",
         "repoLabel": "Open repository",
         "statusLabel": "Project boundary",
         "detailsLabel": "Project details",
@@ -681,7 +677,7 @@
         "paragraphs": [
           "আমি সবুজ মিয়া—ঢাকার সাভারে বসবাসকারী একজন স্বতন্ত্র সফটওয়্যার ও এআই সিস্টেম প্রকৌশলী এবং ওয়েব ডেভেলপার। ব্যবহারিক সফটওয়্যার, অ্যান্ড্রয়েড ও লিনাক্স সিস্টেম, লোকাল এআই এবং ডিজিটাল পরিচালনা নিয়ে কাজ করি।",
           "বাস্তব সীমাবদ্ধতা বিবেচনা করেই কাজ করি: আগে কাজের প্রয়োজন বুঝি, উপলব্ধ ডিভাইস ও পরিবেশের জন্য সমাধান তৈরি করি, সিদ্ধান্ত নথিবদ্ধ করি, আচরণ যাচাই করি এবং সীমাবদ্ধতা স্পষ্টভাবে জানাই।",
-          "স্বাধীন অধ্যয়ন ও হাতে-কলমে প্রকল্পের মাধ্যমে নিজে নিজে শিখেছি। আমার প্রকৌশল কাজের একটি অংশে অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করি। Ternux, ADT, LAI, GGEN ও Songjog-এর মতো public tool তৈরি ও নথিবদ্ধ করছি।"
+          "স্বাধীন অধ্যয়ন ও হাতে-কলমে প্রকল্পের মাধ্যমে নিজে নিজে শিখেছি। আমার প্রকৌশল কাজের একটি অংশে অ্যান্ড্রয়েড ফোনকে প্রধান কর্মযন্ত্র হিসেবে ব্যবহার করি। Ternux, Droidnux, Lai ও Songjog-এর মতো public tool তৈরি ও নথিবদ্ধ করছি।"
         ],
         "principleTitle": "কাজের নীতি",
         "principle": "কাজ নথিবদ্ধ করি। রিপোর্টের আগে যাচাই করি। ফলাফলের দায় নিই।",
@@ -791,21 +787,20 @@
         "summary": "৮টি দায়িত্ব · ২টি দেশ · ২০১৫ — বর্তমান"
       },
       "projects": {
-        "title": "প্রযুক্তি প্রকল্প — Ternux, LAI, ADT ও Android সফটওয়্যার",
-        "description": "সবুজ মিয়ার তৈরি ও নথিবদ্ধ প্রযুক্তি প্রকল্প: Termux-এ Android Linux workstation Ternux, llama.cpp-ভিত্তিক লোকাল AI-এর LAI, ARM64 toolchain ADT এবং অন্যান্য সফটওয়্যার।",
+        "title": "প্রকল্প — Ternux, Droidnux, Lai ও Songjog",
+        "description": "সবুজ মিয়ার চারটি স্বতন্ত্র প্রকৌশল প্রকল্প: Android-এ Linux-এর জন্য Ternux, native Android computing-এর জন্য Droidnux, private local AI ও automation-এর জন্য Lai এবং বাংলা-প্রথম business operations-এর জন্য Songjog।",
         "keywords": [
           "Ternux প্রকল্প",
-          "Android Linux workstation",
-          "Termux Debian",
-          "LAI লোকাল এআই",
-          "ADT ARM64 toolchain",
-          "GGEN Flutter",
-          "Songjog ব্যবসার হিসাব অ্যাপ",
-          "সবুজ মিয়ার GitHub প্রকল্প"
+          "Droidnux",
+          "Lai লোকাল এআই",
+          "Songjog ব্যবসা অ্যাপ",
+          "অ্যান্ড্রয়েডে লিনাক্স",
+          "নেটিভ অ্যান্ড্রয়েড কম্পিউটিং",
+          "বাংলা-প্রথম সফটওয়্যার"
         ],
         "eyebrow": "প্রকল্প · সোর্স-লিংকসহ",
         "headline": "বাস্তব সীমাবদ্ধতা মেটাতে তৈরি।",
-        "lede": "অ্যান্ড্রয়েড, ARM64 লিনাক্স, এআই, সফটওয়্যার টুল এবং ব্যবহারিক ডিজিটাল কাজের কয়েকটি পাবলিক প্রকল্প।",
+        "lede": "চারটি নির্দিষ্ট পণ্য—প্রতিটির আলাদা উদ্দেশ্য, নথিবদ্ধ সুবিধা এবং প্রকৌশলগত সীমা স্পষ্টভাবে উল্লেখ করা হয়েছে।",
         "repoLabel": "Repository দেখুন",
         "statusLabel": "প্রকল্পের সীমা",
         "detailsLabel": "প্রকল্পের বিবরণ",
@@ -1849,12 +1844,12 @@
         "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
       },
       "metaTitle": {
-        "en": "Ternux — Rootless Linux Desktop & Measured Android AI",
-        "bn": "Ternux — Android-এ রুটবিহীন Linux Desktop ও যাচাইকৃত AI"
+        "en": "Ternux — Linux Desktop & Development Workspace on Android",
+        "bn": "Ternux — Android-এ Linux Desktop ও Development Workspace"
       },
       "metaDescription": {
-        "en": "Ternux is a rootless ARM64 Linux desktop for Android using Termux and PRoot. v3.0.0 is a GitHub pre-release with four maintained desktop profiles and documented, device-bounded graphics and AI results.",
-        "bn": "Ternux হলো Termux ও PRoot ব্যবহার করে Android-এ চালানো রুটবিহীন ARM64 Linux desktop। v3.0.0 GitHub pre-release-এ চারটি রক্ষণাবেক্ষণাধীন desktop profile এবং নির্দিষ্ট ডিভাইসে যাচাই করা graphics ও AI ফলাফল নথিবদ্ধ আছে।"
+        "en": "Ternux is a no-root ARM64 Linux workstation for Android, with maintained Debian, Ubuntu, Kali and Alpine profiles, Xfce, graphics routes and shared management tools.",
+        "bn": "Ternux হলো Android-এর জন্য no-root ARM64 Linux workstation; Debian, Ubuntu, Kali ও Alpine profile, Xfce, graphics route এবং সমন্বিত management tool-সহ।"
       },
       "keywords": [
         "Linux on Android",
@@ -1920,12 +1915,12 @@
         "ARM64"
       ],
       "state": {
-        "en": "Public source",
-        "bn": "পাবলিক সোর্স"
+        "en": "Active development · CI verified (v3.5.0-era snapshot)",
+        "bn": "সক্রিয় উন্নয়ন · CI যাচাইকৃত (v3.5.0-era snapshot)"
       },
       "boundary": {
-        "en": "Ternux v3.0.0 is a GitHub pre-release, not a fully qualified stable release. The Termux APT channel is unavailable; use the documented source installer, not `pkg install ternux`. Four desktop profiles are maintained, but evidence depth varies by distro. Graphics and benchmark results apply only to the recorded Redmi Turbo 4 Pro / Android 16 / Adreno 825 setup. HTP/HMX and QNN remain experimental or research-only; no general NPU support is claimed.",
-        "bn": "Ternux v3.0.0 GitHub pre-release; পূর্ণ stable release qualification নয়। Termux APT channel অনুপলব্ধ; `pkg install ternux` নয়, নথিভুক্ত source installer ব্যবহার করতে হয়। চারটি desktop profile রক্ষণাবেক্ষণ করা হলেও distro অনুযায়ী প্রমাণের মাত্রা আলাদা। Graphics ও benchmark ফল কেবল নথিবদ্ধ Redmi Turbo 4 Pro / Android 16 / Adreno 825 setup-এর জন্য। HTP/HMX ও QNN পরীক্ষামূলক বা research-only; সাধারণ NPU support দাবি করা হয় না।"
+        "en": "The reviewed v3.5.0-era main-branch snapshot passed CI and focused regression, manager, UI, documentation and site checks. Four desktop profiles are maintained, but distro evidence depth varies. Zink/Turnip, VirGL and software rendering are device-dependent. Recorded Adreno 825 benchmark results apply only to the documented Redmi Turbo 4 Pro setup. Experimental HTP/QNN results are not general NPU support or a stable release feature.",
+        "bn": "পর্যালোচিত v3.5.0-era main-branch snapshot CI এবং focused regression, manager, UI, documentation ও site check পাস করেছে। চারটি desktop profile রক্ষণাবেক্ষণ করা হলেও distro অনুযায়ী evidence-এর গভীরতা ভিন্ন। Zink/Turnip, VirGL ও software rendering device-নির্ভর। Adreno 825 benchmark শুধু নথিভুক্ত Redmi Turbo 4 Pro setup-এর জন্য প্রযোজ্য। Experimental HTP/QNN ফল সাধারণ NPU support বা stable release feature নয়।"
       },
       "evidence": {
         "en": "The 15 December 2026 reference-device report records a 600-second Qwen2.5 0.5B Q4_0 Vulkan run averaging 35.1 tokens/s, with all 25 model layers on Adreno 825; a post-cooldown run recovered to 36.7 tokens/s. A separate HTP run averaged 50.5 tokens/s but remains experimental: the managed HTP installer is disabled, thermal interpretation is confounded, and this is not a supported release feature.",
@@ -1969,96 +1964,120 @@
       }
     },
     {
-      "slug": "adt",
-      "name": "ADT",
+      "slug": "droidnux",
+      "name": "Droidnux",
       "category": {
-        "en": "ARM64 · Android tooling",
-        "bn": "ARM64 · Android tooling"
+        "en": "Android · Local computing",
+        "bn": "অ্যান্ড্রয়েড · লোকাল কম্পিউটিং"
       },
       "role": {
         "en": "Creator & maintainer",
         "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
       },
       "metaTitle": {
-        "en": "ADT — Linux ARM64 Android Toolchain from AOSP",
-        "bn": "ADT — AOSP থেকে তৈরি Linux ARM64 Android Toolchain"
+        "en": "Droidnux — Native Android Computing & Local AI Platform",
+        "bn": "Droidnux — নেটিভ অ্যান্ড্রয়েড কম্পিউটিং ও লোকাল এআই প্ল্যাটফর্ম"
       },
       "metaDescription": {
-        "en": "ADT builds Linux ARM64 Android toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.",
-        "bn": "ADT হলো AOSP source থেকে তৈরি Linux ARM64 Android development toolchain। বাস্তব ডিভাইসে build-to-install workflow এবং checksum-যাচাইকৃত offline artifact দিয়ে এর কাজ পরীক্ষা করা হয়।"
+        "en": "Droidnux is an offline-first Android workstation and local AI platform built inside the standard app sandbox, with a native terminal, CPU LLM inference, embeddings, diagnostics and hardware qualification.",
+        "bn": "Droidnux হলো Android-এর নিজস্ব app sandbox-এর মধ্যে তৈরি offline-first workstation ও local AI platform; এতে native terminal, CPU LLM inference, embeddings, diagnostics এবং hardware qualification রয়েছে।"
       },
       "keywords": [
-        "ADT",
-        "Android toolchain",
-        "ARM64 Linux",
-        "AOSP",
-        "glibc",
-        "Android development",
-        "AOSP build",
-        "ARM64 cross compile",
-        "glibc Android",
-        "custom toolchain",
-        "bionic vs glibc",
-        "musl Android",
-        "Linux ARM64 toolchain",
-        "Android NDK alternative",
-        "cross compilation Android",
-        "ARM64 Android toolchain",
-        "AOSP toolchain",
-        "Linux ARM64",
-        "অ্যান্ড্রয়েড ডেভেলপমেন্ট টুলচেইন",
-        "glibc ARM64",
-        "cross compile Android"
+        "Droidnux",
+        "native Android workstation",
+        "offline Android computing",
+        "Android local AI",
+        "Android terminal PTY",
+        "llama.cpp Android",
+        "neural embeddings",
+        "Vulkan compute Android",
+        "privacy-first Android",
+        "অ্যান্ড্রয়েড কম্পিউটিং",
+        "অ্যান্ড্রয়েড লোকাল এআই",
+        "নেটিভ অ্যান্ড্রয়েড টার্মিনাল"
       ],
       "summary": {
-        "en": "An Android development toolchain for Linux ARM64, built from AOSP source and validated on real hardware.",
-        "bn": "AOSP source থেকে তৈরি Linux ARM64 Android development toolchain; বাস্তব ডিভাইসে build workflow যাচাই করা।"
+        "en": "A native, offline-first Android computing platform with a terminal, local CPU AI, embeddings and a privacy-focused app-sandbox architecture.",
+        "bn": "নেটিভ offline-first Android computing platform; terminal, local CPU AI, embeddings ও privacy-focused app-sandbox architecture-সহ।"
       },
       "overview": {
-        "en": "ADT builds the parts of the Android toolchain that run on Linux ARM64 from AOSP source, then proves the build on a real device. The goal is a reproducible path from source to a working native build, not a rebranded SDK bundle. Artifacts are checksum-verified so an offline install can be trusted.",
-        "bn": "ADT AOSP source থেকে Linux ARM64-এ চলা Android toolchain-এর অংশগুলো তৈরি করে, তারপর বাস্তব ডিভাইসে build প্রমাণ করে। লক্ষ্য একটি rebranded SDK bundle নয়—source থেকে কার্যকর native build পর্যন্ত পুনরাবৃত্তিযোগ্য পথ তৈরি করা। Artifact-এ checksum verification থাকায় offline install-কে বিশ্বাস করা যায়।"
+        "en": "Droidnux brings workstation-style computing and local AI into a regular Android application. It is designed to run without root, Termux or PRoot, using app-private storage, scoped file access and a least-privilege permission model. Its verified milestones include a native terminal/PTY, CPU-based llama.cpp inference, neural embeddings and Vulkan compute primitives. It is an Android application platform, not a replacement operating system; broader Linux desktop, GPU LLM and NPU capabilities remain separately gated by implementation and device evidence.",
+        "bn": "Droidnux একটি সাধারণ Android application-এর ভেতরে workstation-ধরনের computing ও local AI নিয়ে আসে। এটি root, Termux বা PRoot ছাড়া app-private storage, scoped file access এবং least-privilege permission model ব্যবহার করে চলার জন্য তৈরি। যাচাইকৃত milestone-এ native terminal/PTY, CPU-ভিত্তিক llama.cpp inference, neural embeddings এবং Vulkan compute primitive রয়েছে। এটি Android application platform, বিকল্প operating system নয়; পূর্ণ Linux desktop, GPU LLM ও NPU capability বাস্তবায়ন এবং device evidence না পাওয়া পর্যন্ত আলাদাভাবে সীমাবদ্ধ।"
       },
       "highlights": {
         "en": [
-          "ARM64 Linux toolchains built from AOSP source.",
-          "Native build-to-install pipeline validated on real hardware.",
-          "Checksum-verified offline artifacts.",
-          "Clear target boundary: Linux ARM64 with glibc, not Android/Bionic."
+          "Native Kotlin and Jetpack Compose Android application with a least-privilege, offline-first design.",
+          "Multi-tab terminal and native PTY execution inside the Android app sandbox.",
+          "Pinned llama.cpp CPU inference with measured on-device performance, plus neural embedding support.",
+          "Vulkan compute primitives and hardware diagnostics; these do not imply GPU LLM acceleration.",
+          "One-click self-test and structured diagnostic export are part of the next milestone, pending CI and device acceptance."
         ],
         "bn": [
-          "AOSP source থেকে তৈরি ARM64 Linux toolchain।",
-          "বাস্তব hardware-এ যাচাই করা native build-to-install pipeline।",
-          "Checksum-verified offline artifact।",
-          "স্পষ্ট লক্ষ্য: glibc-সহ Linux ARM64, Android/Bionic নয়।"
+          "Least-privilege ও offline-first নকশার native Kotlin ও Jetpack Compose Android application।",
+          "Android app sandbox-এর ভেতরে multi-tab terminal ও native PTY execution।",
+          "Pinned llama.cpp CPU inference, ডিভাইসে মাপা performance এবং neural embedding support।",
+          "Vulkan compute primitive ও hardware diagnostics রয়েছে; এগুলো GPU LLM acceleration প্রমাণ করে না।",
+          "One-click self-test ও structured diagnostic export পরবর্তী milestone-এর অংশ; CI ও device acceptance বাকি।"
         ]
       },
       "stack": [
-        "AOSP",
-        "Clang",
-        "LLVM",
-        "ARM64",
-        "glibc",
-        "Bash",
-        "Android"
+        "Kotlin",
+        "Jetpack Compose",
+        "C11",
+        "C++",
+        "Android NDK",
+        "llama.cpp",
+        "GGUF",
+        "Vulkan",
+        "SQLite"
       ],
       "state": {
-        "en": "Public source",
-        "bn": "পাবলিক সোর্স"
+        "en": "0.4.3-m4 hardware evidence; 0.5.0-m4 pending acceptance",
+        "bn": "0.4.3-m4 hardware evidence; 0.5.0-m4 acceptance বাকি"
       },
       "boundary": {
-        "en": "The target is Linux ARM64 with glibc; this is not a native Android/Bionic SDK bundle.",
-        "bn": "লক্ষ্য Linux ARM64 ও glibc; এটি native Android/Bionic SDK bundle নয়।"
+        "en": "The 0.4.3-m4 evidence set records 38 of 207 catalog features as VERIFIED, with additional implemented-but-unverified and not-started items. The 0.5.0-m4 redesign and self-test milestone was pending CI and physical-device acceptance in the reviewed repository snapshot. Vulkan compute primitives are not GPU LLM inference; GPU offload, NPU execution, Linux distributions and desktop hosting are not claimed as shipped.",
+        "bn": "0.4.3-m4 evidence-এ ২০৭টি catalog feature-এর মধ্যে ৩৮টি VERIFIED; আরও কিছু implemented-but-unverified এবং not-started অবস্থায়। পর্যালোচিত repository snapshot-এ 0.5.0-m4 redesign ও self-test milestone-এর CI এবং physical-device acceptance বাকি ছিল। Vulkan compute primitive GPU LLM inference নয়; GPU offload, NPU execution, Linux distro ও desktop hosting-কে shipped feature বলা হচ্ছে না।"
       },
       "evidence": {
-        "en": "Builds ARM64 Linux toolchains from AOSP source and validates the native build-to-install pipeline on real hardware, with checksum-verified offline artifacts.",
-        "bn": "AOSP source থেকে ARM64 Linux toolchain তৈরি করে বাস্তব ডিভাইসে build থেকে install পর্যন্ত যাচাই করে; offline artifact-এ checksum verification থাকে।"
+        "en": "The 0.4.3-m4 device evidence records native terminal/PTY, CPU local inference, neural embeddings and a bit-exact Vulkan compute primitive on the Redmi Turbo 4 Pro reference device. The recorded Qwen2.5 0.5B CPU run generated 30.24–63.38 tokens/s; results are tied to the documented model, build and device.",
+        "bn": "0.4.3-m4 device evidence-এ Redmi Turbo 4 Pro reference device-এ native terminal/PTY, CPU local inference, neural embeddings এবং bit-exact Vulkan compute primitive নথিবদ্ধ। নথিভুক্ত Qwen2.5 0.5B CPU পরীক্ষায় ৩০.২৪–৬৩.৩৮ tokens/s পাওয়া গেছে; ফল নির্দিষ্ট model, build ও device-এর সঙ্গে সম্পর্কিত।"
       },
-      "url": "https://github.com/soobujmiah/adt",
-      "website": "https://soobujmiah.github.io/adt/"
+      "url": "https://github.com/soobujmiah/droidnux",
+      "evidenceLinks": {
+        "en": [
+          {
+            "label": "Device evidence and test reports",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md"
+          },
+          {
+            "label": "M4 AI platform qualification",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/testing/M4_AI_PLATFORM_QUALIFICATION_REPORT.md"
+          },
+          {
+            "label": "Feature catalog and roadmap",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/FEATURE_CATALOG.md"
+          }
+        ],
+        "bn": [
+          {
+            "label": "ডিভাইস প্রমাণ ও পরীক্ষার প্রতিবেদন",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md"
+          },
+          {
+            "label": "M4 AI platform qualification",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/testing/M4_AI_PLATFORM_QUALIFICATION_REPORT.md"
+          },
+          {
+            "label": "Feature catalog ও roadmap",
+            "url": "https://github.com/soobujmiah/droidnux/blob/main/docs/FEATURE_CATALOG.md"
+          }
+        ]
+      }
     },
     {
       "slug": "lai",
-      "name": "LAI",
+      "name": "Lai",
       "category": {
         "en": "Android · Local AI",
         "bn": "অ্যান্ড্রয়েড · লোকাল এআই"
@@ -2068,12 +2087,12 @@
         "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
       },
       "metaTitle": {
-        "en": "LAI — Bangla-First Local AI on Android with llama.cpp",
-        "bn": "LAI — llama.cpp দিয়ে Android-এ বাংলা-প্রথম লোকাল AI"
+        "en": "Lai — Bangla-First Local AI & Android Automation",
+        "bn": "Lai — বাংলা-প্রথম লোকাল এআই ও অ্যান্ড্রয়েড অটোমেশন"
       },
       "metaDescription": {
-        "en": "LAI is a Bangla-first local AI and consent-driven Android automation runtime using arm64 llama.cpp CPU inference, with GPU paths gated behind evidence.",
-        "bn": "LAI হলো Android-এ চালানোর জন্য বাংলা-প্রথম local AI runtime। llama.cpp ও GGUF model দিয়ে CPU inference-কে যাচাইকৃত ভিত্তি হিসেবে ব্যবহার করে; GPU বা NPU সমর্থন আলাদাভাবে প্রমাণসাপেক্ষ।"
+        "en": "Lai is a Bangla-first Android local AI assistant using GGUF and llama.cpp CPU inference, with consent-gated device tools, model management, diagnostics and auditable automation.",
+        "bn": "Lai হলো GGUF ও llama.cpp CPU inference-ভিত্তিক বাংলা-প্রথম Android local AI assistant; সম্মতিনির্ভর device tool, model management, diagnostics ও auditযোগ্য automation-সহ।"
       },
       "keywords": [
         "local AI Android",
@@ -2103,21 +2122,23 @@
         "bn": "Android ফোনে llama.cpp ও GGUF model দিয়ে বাংলা-প্রথম লোকাল AI চালানোর প্রকল্প।"
       },
       "overview": {
-        "en": "LAI explores what a useful local AI assistant can do on a phone. It runs quantized GGUF models through llama.cpp on arm64 Android, keeps the CPU path as the verified baseline, and gates device automation behind explicit consent. The Adreno Vulkan path is deliberately fail-closed after a driver crash, so the honest baseline stays the default.",
-        "bn": "LAI দেখে একটি ফোনে কার্যকর লোকাল AI assistant কী করতে পারে। এটি arm64 Android-এ llama.cpp দিয়ে quantized GGUF model চালায়, CPU path-কে যাচাইকৃত baseline হিসেবে রাখে, এবং device automation-কে স্পষ্ট সম্মতির পেছনে রাখে। Driver crash-এর পর Adreno Vulkan path ইচ্ছাকৃতভাবে fail-closed রাখা হয়েছে, তাই সঠিক baseline-ই ডিফল্ট থাকে।"
+        "en": "Lai is a privacy-first, Bangla-first local AI assistant for Android. It manages reviewed GGUF models, runs on-device llama.cpp CPU inference, streams responses and provides consent-gated device tools through Accessibility and Shizuku boundaries. The v1.1.0 release adds SDK 37 migration, diagnostic GPU probes, additional tests and an SBOM, all build-verified in CI. CPU remains the supported inference backend; GPU probes are diagnostic only, and the current CPU reply-correctness gate still requires owner device validation.",
+        "bn": "Lai হলো Android-এর জন্য privacy-first, বাংলা-প্রথম local AI assistant। এটি reviewed GGUF model পরিচালনা করে, ডিভাইসে llama.cpp CPU inference চালায়, streaming response দেয় এবং Accessibility ও Shizuku boundary দিয়ে সম্মতিনির্ভর device tool সরবরাহ করে। v1.1.0 release-এ SDK 37 migration, diagnostic GPU probe, অতিরিক্ত test এবং SBOM যুক্ত হয়েছে; এগুলো CI-তে build-verified। CPU-ই সমর্থিত inference backend; GPU probe শুধু diagnostic, আর বর্তমান CPU reply-correctness gate-এর জন্য owner-এর device validation বাকি।"
       },
       "highlights": {
         "en": [
-          "Bangla-first local AI prompts and responses.",
-          "arm64 llama.cpp CPU inference as the verified baseline.",
-          "Consent-driven Android automation.",
-          "Adreno Vulkan inference fail-closed after a diagnosed driver crash."
+          "Bangla-first chat with local GGUF model import, verified downloads and offline use.",
+          "ARM64 llama.cpp CPU inference with streaming, cancellation and performance telemetry.",
+          "Consent-gated Accessibility and Shizuku tools with typed policies and hash-chained audit records.",
+          "v1.1.0 CI release includes SDK 37 migration, diagnostic GPU probes, additional tests and SBOM.",
+          "GPU/NPU execution is not claimed: GPU probes do not qualify an inference backend, and CPU reply correctness still needs device acceptance."
         ],
         "bn": [
-          "বাংলা-প্রথম লোকাল AI prompt ও response।",
-          "যাচাইকৃত baseline হিসেবে arm64 llama.cpp CPU inference।",
-          "সম্মতিনির্ভর Android automation।",
-          "Driver crash শনাক্ত হওয়ার পর Adreno Vulkan inference fail-closed।"
+          "লোকাল GGUF model import, যাচাইকৃত download ও offline use-সহ বাংলা-প্রথম chat।",
+          "Streaming, cancellation ও performance telemetry-সহ ARM64 llama.cpp CPU inference।",
+          "Typed policy ও hash-chained audit record-সহ সম্মতিনির্ভর Accessibility ও Shizuku tool।",
+          "v1.1.0 CI release-এ SDK 37 migration, diagnostic GPU probe, অতিরিক্ত test ও SBOM রয়েছে।",
+          "GPU/NPU execution দাবি করা হয় না: GPU probe inference backend qualify করে না, আর CPU reply correctness-এর device acceptance বাকি।"
         ]
       },
       "stack": [
@@ -2130,99 +2151,18 @@
         "Bash"
       ],
       "state": {
-        "en": "Public source",
-        "bn": "পাবলিক সোর্স"
+        "en": "v1.1.0 released · CI verified · device acceptance pending",
+        "bn": "v1.1.0 প্রকাশিত · CI যাচাইকৃত · device acceptance বাকি"
       },
       "boundary": {
-        "en": "Adreno Vulkan inference is deliberately fail-closed after a driver crash; CPU is the verified baseline. NPU execution is not claimed.",
-        "bn": "Driver crash-এর পরে Adreno Vulkan inference fail-closed রাখা হয়েছে; CPU যাচাইকৃত baseline। NPU execution দাবি করা হয় না।"
+        "en": "v1.1.0 is CI build-verified; the new GPU probes have not yet been run on the owner's phone and do not establish GPU inference. CPU is the only supported backend, but current reply correctness still needs physical-device acceptance after the earlier incoherent-reply report. Vulkan remains blocked after a diagnosed Adreno driver crash; NPU execution is not claimed.",
+        "bn": "v1.1.0 CI-তে build-verified; নতুন GPU probe এখনো owner-এর ফোনে চালানো হয়নি এবং GPU inference প্রমাণ করে না। CPU একমাত্র সমর্থিত backend, তবে আগের incoherent-reply report-এর পর বর্তমান reply correctness-এর physical-device acceptance বাকি। Adreno driver crash শনাক্ত হওয়ায় Vulkan বন্ধ; NPU execution দাবি করা হয় না।"
       },
       "evidence": {
-        "en": "Runs local llama.cpp CPU inference and consent-driven Android automation; GPU inference remains gated after a diagnosed driver crash.",
-        "bn": "স্থানীয় llama.cpp CPU inference ও সম্মতিভিত্তিক Android automation চালায়; driver crash শনাক্ত হওয়ার পর GPU inference এখনো বন্ধ রাখা হয়েছে।"
+        "en": "v1.1.0 was tagged after CI verification, including SDK 37 migration, diagnostic GPU probes, P2-17 tests and CycloneDX SBOM generation. These are build results, not new device results. The owner device gate for current CPU reply correctness remains open.",
+        "bn": "SDK 37 migration, diagnostic GPU probe, P2-17 test ও CycloneDX SBOM generation-সহ CI verification-এর পর v1.1.0 tag করা হয়েছে। এগুলো build result, নতুন device result নয়। বর্তমান CPU reply correctness-এর owner device gate এখনো খোলা।"
       },
       "url": "https://github.com/soobujmiah/lai"
-    },
-    {
-      "slug": "ggen",
-      "name": "GGEN",
-      "category": {
-        "en": "Flutter · Creative tools",
-        "bn": "Flutter · সৃজনশীল tool"
-      },
-      "role": {
-        "en": "Creator & maintainer",
-        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
-      },
-      "metaTitle": {
-        "en": "GGEN — Android Vector & Document Studio in Flutter",
-        "bn": "GGEN — Flutter-এ Android Vector ও Document Editor"
-      },
-      "metaDescription": {
-        "en": "GGEN is an Android-first vector and document studio built with Flutter, with page geometry, layered canvas, linked text flow, and transactional file persistence.",
-        "bn": "GGEN হলো Flutter দিয়ে তৈরি Android-first vector ও document editor। Layered canvas, page layout, linked text flow এবং editable document workflow নিয়ে কাজ করে।"
-      },
-      "keywords": [
-        "GGEN",
-        "Flutter Android",
-        "vector editor",
-        "document studio",
-        "linked text flow",
-        "Flutter",
-        "Flutter desktop",
-        "Flutter Android app",
-        "vector graphics editor",
-        "Bangla typography",
-        "document editor Android",
-        "Dart",
-        "open source Flutter app",
-        "Bangla document editor",
-        "Android vector editor",
-        "Flutter app Bangladesh",
-        "ভেক্টর ডিজাইন অ্যাপ",
-        "ডকুমেন্ট এডিটর Android"
-      ],
-      "summary": {
-        "en": "An Android-first vector and document studio with page geometry, layered canvas, and linked text flow.",
-        "bn": "Flutter-ভিত্তিক Android vector ও document editor; layered canvas ও editable text layout-সহ।"
-      },
-      "overview": {
-        "en": "GGEN is a Flutter-based creative and document studio built for phones first. It combines page geometry, a layered canvas, and linked text flow so a layout stays editable instead of flattening into an image. File persistence is transactional, which keeps a document from corrupting when a write is interrupted.",
-        "bn": "GGEN ফোন-প্রথমভাবে তৈরি Flutter-based creative ও document studio। এটি page geometry, layered canvas ও linked text flow মিলিয়ে layout-কে image-এ ফ্ল্যাটেন না করে editable রাখে। File persistence transactional, তাই write মাঝপথে বন্ধ হলেও document নষ্ট হয় না।"
-      },
-      "highlights": {
-        "en": [
-          "Android-first vector and document editing in Flutter.",
-          "Page geometry and a layered canvas.",
-          "Linked text flow that stays editable.",
-          "Deterministic text layout and transactional file persistence."
-        ],
-        "bn": [
-          "Flutter-এ Android-প্রথম vector ও document editing।",
-          "Page geometry ও layered canvas।",
-          "Editable থাকা linked text flow।",
-          "Deterministic text layout ও transactional file persistence।"
-        ]
-      },
-      "stack": [
-        "Flutter",
-        "Dart",
-        "Android",
-        "Skia"
-      ],
-      "state": {
-        "en": "Public source",
-        "bn": "পাবলিক সোর্স"
-      },
-      "boundary": {
-        "en": "The public Apache-2.0 source is active development; protected RGEN assets and production integrations are not represented as public features.",
-        "bn": "Public Apache-2.0 source-এ উন্নয়ন চলছে; protected RGEN asset ও production integration-কে public feature বলা হয় না।"
-      },
-      "evidence": {
-        "en": "Flutter/Dart creative and document studio with deterministic text layout and transactional file persistence.",
-        "bn": "Flutter/Dart-এ তৈরি creative ও document studio; এতে নির্ধারিত নিয়মে text layout এবং transactional file persistence আছে।"
-      },
-      "url": "https://github.com/soobujmiah/ggen"
     },
     {
       "slug": "songjog",
@@ -2240,8 +2180,8 @@
         "bn": "Songjog — ছোট ব্যবসার বাংলা হিসাব ও লেজার অ্যাপ"
       },
       "metaDescription": {
-        "en": "Songjog is a Bangla-first Android business ledger with local SQLite records, auditable corrections, and device-validated exports for shops and service businesses.",
-        "bn": "Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম Android হিসাব ও ledger app। Local SQLite record, যাচাইযোগ্য correction এবং export workflow রয়েছে।"
+        "en": "Songjog is a Bangla-first business operations app for shops and service businesses, focused on fast daily entry, local records, auditable financial corrections and customer documents.",
+        "bn": "Songjog হলো দোকান ও সেবা ব্যবসার বাংলা-প্রথম operations app; দ্রুত দৈনিক entry, local record, auditযোগ্য financial correction ও customer document-এ গুরুত্ব দেয়।"
       },
       "keywords": [
         "Songjog",
@@ -2270,21 +2210,23 @@
         "bn": "ছোট দোকান ও সেবা ব্যবসার দৈনন্দিন হিসাব রাখার বাংলা-প্রথম Android ledger app।"
       },
       "overview": {
-        "en": "Songjog is a Bangla-first ledger for small shops and service businesses. It keeps daily records in local SQLite, makes corrections auditable, and validates export and diagnostics on the device. The public source covers the Owner Edition; staff, customer, education, and healthcare workflows are future work, not shipped features.",
-        "bn": "Songjog ছোট দোকান ও সেবা ব্যবসার জন্য বাংলা-প্রথম ledger। এটি দৈনন্দিন record local SQLite-এ রাখে, correction-কে audit করা যায় এমন করে, এবং export ও diagnostics ডিভাইসে যাচাই করে। পাবলিক সোর্সে Owner Edition-এর কথা বলা হয়েছে; staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow ভবিষ্যতের কাজ, চালু feature নয়।"
+        "en": "Songjog is a Bangla-first business operations app whose first delivery target is the Owner Edition for shops and service businesses. It focuses on fast daily entry, reliable local records, auditable financial corrections, customer-facing documents and keeping cost/margin data private. The implementation plan is in Phase 1; connected multi-role, education, commerce and expanded backend workflows are later phases, not current shipped features.",
+        "bn": "Songjog হলো বাংলা-প্রথম business operations app; প্রথম delivery target দোকান ও সেবা ব্যবসার Owner Edition। দ্রুত দৈনিক entry, নির্ভরযোগ্য local record, auditযোগ্য financial correction, customer-facing document এবং cost/margin data গোপন রাখায় গুরুত্ব দেয়। Implementation plan এখন Phase 1-এ; connected multi-role, education, commerce ও বিস্তৃত backend workflow পরবর্তী phase-এর কাজ, বর্তমান shipped feature নয়।"
       },
       "highlights": {
         "en": [
-          "Bangla-first ledger and daily operations flows.",
-          "Local SQLite records with auditable corrections.",
-          "Device-validated export and diagnostics.",
-          "Owner Edition is the public scope; other workflows are future work."
+          "Owner Edition designed around fast daily business entry.",
+          "Local-first business records and reliable SQLite persistence.",
+          "Posted financial records are corrected through auditable adjustments rather than destructive deletion.",
+          "Customer-facing documents keep private cost and margin data out of view.",
+          "Expanded multi-role, education and commerce experiences remain roadmap work."
         ],
         "bn": [
-          "বাংলা-প্রথম ledger ও দৈনন্দিন পরিচালনার কাজ।",
-          "Audit করা যায় এমন correction-সহ local SQLite record।",
-          "ডিভাইসে যাচাই করা export ও diagnostics।",
-          "পাবলিক scope Owner Edition; অন্য workflow ভবিষ্যতের কাজ।"
+          "দ্রুত দৈনিক business entry-কে কেন্দ্র করে তৈরি Owner Edition।",
+          "Local-first business record ও নির্ভরযোগ্য SQLite persistence।",
+          "Posted financial record destructive deletion নয়, auditযোগ্য adjustment দিয়ে সংশোধন করা হয়।",
+          "Customer-facing document-এ private cost ও margin data প্রকাশ পায় না।",
+          "বিস্তৃত multi-role, education ও commerce experience এখনো roadmap-এর কাজ।"
         ]
       },
       "stack": [
@@ -2294,55 +2236,89 @@
         "Local-first"
       ],
       "state": {
-        "en": "Public source",
-        "bn": "পাবলিক সোর্স"
+        "en": "Owner Edition · Phase 1 in progress",
+        "bn": "Owner Edition · Phase 1 চলমান"
       },
       "boundary": {
-        "en": "The public source describes the Owner Edition; future staff, customer, education, and healthcare workflows are not presented as shipped features.",
-        "bn": "Public source-এ Owner Edition-এর কথা বলা হয়েছে; ভবিষ্যতের staff, customer, শিক্ষা ও স্বাস্থ্যসেবা workflow-কে চালু feature বলা হয় না।"
+        "en": "The public implementation is focused on the Owner Edition and the project plan records Phase 1 in progress. Do not present staff/customer roles, education, healthcare, marketplace, payments, cross-device sync or production multi-tenant backend as shipped. The repository's latest reviewed CI snapshot passed Flutter tests; release readiness and device acceptance are separate gates.",
+        "bn": "Public implementation Owner Edition-কেন্দ্রিক এবং project plan-এ Phase 1 চলমান। Staff/customer role, education, healthcare, marketplace, payment, cross-device sync বা production multi-tenant backend-কে shipped বলা যাবে না। সর্বশেষ পর্যালোচিত CI snapshot-এ Flutter test পাস করেছে; release readiness ও device acceptance আলাদা gate।"
       },
       "evidence": {
-        "en": "Bangla-first business operations app with local SQLite records, auditable corrections, and device-validated export and diagnostics.",
-        "bn": "বাংলা-প্রথম business operations app; local SQLite record, audit করা যায় এমন correction, এবং ডিভাইসে যাচাই করা export ও diagnostics রয়েছে।"
+        "en": "The reviewed repository status records a successful CI build and Flutter tests for the Android app, with 94 CI tests reported in the project evidence. The Owner Edition remains the current product boundary while Phase 1 implementation continues.",
+        "bn": "পর্যালোচিত repository status-এ Android app-এর successful CI build ও Flutter test নথিবদ্ধ; project evidence-এ ৯৪টি CI test উল্লেখ আছে। Phase 1 বাস্তবায়ন চলার সময় Owner Edition-ই বর্তমান product boundary।"
       },
-      "url": "https://github.com/soobujmiah/songjog"
+      "url": "https://github.com/soobujmiah/songjog",
+      "evidenceLinks": {
+        "en": [
+          {
+            "label": "Master implementation plan",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md"
+          },
+          {
+            "label": "Phase tracker",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/docs/implementation/PHASE_TRACKER.md"
+          },
+          {
+            "label": "Repository README",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/README.md"
+          }
+        ],
+        "bn": [
+          {
+            "label": "Master implementation plan",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md"
+          },
+          {
+            "label": "Phase tracker",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/docs/implementation/PHASE_TRACKER.md"
+          },
+          {
+            "label": "Repository README",
+            "url": "https://github.com/soobujmiah/songjog/blob/main/README.md"
+          }
+        ]
+      }
     }
   ],
   "research": {
     "en": {
       "verified": [
-        "llama.cpp CPU inference on arm64 Android",
-        "Linux ARM64 Android toolchain builds validated on real hardware",
-        "Termux Linux desktop graphics through device-qualified ZINK/Turnip routes",
-        "Bangla and English software and document workflows"
+        "Ternux: CI-verified Linux desktop and management workflows; device-specific Zink/Turnip graphics evidence on the documented Adreno 825 setup",
+        "Droidnux: hardware evidence for native terminal/PTY, CPU local inference, neural embeddings and Vulkan compute primitives",
+        "Lai: v1.1.0 CI release, SDK 37 migration, diagnostic probes, tests and SBOM; CPU remains the supported inference backend",
+        "Songjog: Owner Edition foundations, auditable business-record design and successful Flutter CI/test snapshot"
       ],
       "experimental": [
-        "Adreno Vulkan AI inference, kept disabled after a driver crash",
-        "Qualcomm Hexagon / QNN inference paths, still requiring physical-device qualification",
-        "VirGL graphics compatibility across different Android devices"
+        "Ternux: HTP/QNN inference experiments and graphics compatibility beyond the documented device",
+        "Droidnux: GPU LLM offload, NPU execution, Linux guest distributions and desktop hosting",
+        "Lai: Adreno Vulkan/OpenCL inference qualification and QNN/NPU runtime research",
+        "Songjog: connected multi-role workflows, education, commerce, payments and expanded backend/synchronization phases"
       ],
       "notClaimed": [
-        "Universal Android GPU acceleration",
-        "Successful NPU inference without device evidence",
-        "Performance figures without the matching device and test conditions"
+        "Universal GPU or NPU acceleration across Android devices",
+        "Droidnux as a replacement Android operating system or a completed Linux desktop",
+        "Lai GPU/NPU inference as a supported backend before device qualification",
+        "Songjog multi-tenant production services or roadmap modules as shipped features"
       ]
     },
     "bn": {
       "verified": [
-        "arm64 Android-এ llama.cpp CPU inference",
-        "Real hardware-এ যাচাই করা Linux ARM64 Android toolchain build",
-        "Device-qualified ZINK/Turnip path দিয়ে Termux Linux desktop graphics",
-        "বাংলা ও ইংরেজি software এবং document workflow"
+        "Ternux: CI-যাচাইকৃত Linux desktop ও management workflow; নথিভুক্ত Adreno 825 setup-এ device-specific Zink/Turnip graphics evidence",
+        "Droidnux: native terminal/PTY, CPU local inference, neural embedding ও Vulkan compute primitive-এর hardware evidence",
+        "Lai: v1.1.0 CI release, SDK 37 migration, diagnostic probe, test ও SBOM; CPU-ই সমর্থিত inference backend",
+        "Songjog: Owner Edition foundation, auditযোগ্য business-record design এবং সফল Flutter CI/test snapshot"
       ],
       "experimental": [
-        "Driver crash-এর পরে বন্ধ রাখা Adreno Vulkan AI inference",
-        "Physical-device qualification বাকি থাকা Qualcomm Hexagon / QNN inference",
-        "বিভিন্ন Android device-এ VirGL graphics compatibility"
+        "Ternux: HTP/QNN inference experiment এবং নথিভুক্ত device-এর বাইরে graphics compatibility",
+        "Droidnux: GPU LLM offload, NPU execution, Linux guest distribution ও desktop hosting",
+        "Lai: Adreno Vulkan/OpenCL inference qualification এবং QNN/NPU runtime research",
+        "Songjog: connected multi-role workflow, education, commerce, payment ও বিস্তৃত backend/synchronization phase"
       ],
       "notClaimed": [
-        "সব Android device-এ GPU acceleration",
-        "Device evidence ছাড়া সফল NPU inference",
-        "নির্দিষ্ট device ও test condition ছাড়া performance figure"
+        "সব Android device-এ universal GPU বা NPU acceleration",
+        "Droidnux-কে বিকল্প Android operating system বা সম্পূর্ণ Linux desktop বলা",
+        "Device qualification-এর আগে Lai GPU/NPU inference-কে supported backend বলা",
+        "Songjog-এর multi-tenant production service বা roadmap module-কে shipped feature বলা"
       ]
     }
   }
