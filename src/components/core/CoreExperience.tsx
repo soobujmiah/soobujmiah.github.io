@@ -15,6 +15,7 @@ const nodes: Record<Lang, CoreNode[]> = {
     { id:'engineering', label:'Engineering', ring:'inner', description:"How practical needs become reliable, working software.", points:["Inspectable components","Repeatable workflows","Documented decisions"], href:'/experience/' },
     { id:'systems', label:'Systems', ring:'inner', description:"Technical foundations linking devices, software and workflows.", points:["Android and Linux","Automation and data flow","Verified integrations"], href:'/research/' },
     { id:'ternux', label:'Ternux', ring:'middle', description:"Native Termux-based Linux environment for Android.", points:["Native Termux foundation","Optional Debian desktop","Graphics and setup guides"], href:'/projects/ternux/' },
+    { id:'adt', label:'ADT', ring:'middle', description:"Native ARM64 Android development toolchain for Linux.", points:["AOSP-derived SDK and platform tools","ADB, APK build and signing workflows","Offline artifacts and device validation"], href:'/projects/adt/' },
     { id:'droidnux', label:'Droidnux', ring:'middle', description:"Native offline-first Android computing and local AI platform.", points:["Native terminal and PTY","CPU local AI and embeddings","Hardware diagnostics and policy controls"], href:'/projects/droidnux/' },
     { id:'lai', label:'Lai', ring:'middle', description:"Bangla-first private local AI and consent-driven Android automation.", points:["GGUF and llama.cpp CPU inference","Accessibility and Shizuku tools","Auditable, permission-aware automation"], href:'/projects/lai/' },
     { id:'songjog', label:'Songjog', ring:'middle', description:"Bangla-first business operations app for shops and service businesses.", points:["Owner Edition daily workflows","Local records and auditable corrections","Customer documents and private margins"], href:'/projects/songjog/' },
@@ -29,6 +30,7 @@ const nodes: Record<Lang, CoreNode[]> = {
     { id:'engineering', label:'প্রকৌশল', ring:'inner', description:"বাস্তব প্রয়োজন থেকে নির্ভরযোগ্য সফটওয়্যার তৈরির পদ্ধতি।", points:["যাচাইযোগ্য উপাদান","পুনরাবৃত্তিযোগ্য কর্মপ্রবাহ","সিদ্ধান্তের নথি"], href:'/bn/experience/' },
     { id:'systems', label:'সিস্টেম', ring:'inner', description:"ডিভাইস, সফটওয়্যার ও কর্মপ্রবাহের প্রযুক্তিগত ভিত্তি।", points:["অ্যান্ড্রয়েড ও লিনাক্স","অটোমেশন ও ডেটা প্রবাহ","যাচাইকৃত সংযোগ"], href:'/bn/research/' },
     { id:'ternux', label:'Ternux', ring:'middle', description:"নেটিভ Termux-ভিত্তিক অ্যান্ড্রয়েড লিনাক্স পরিবেশ।", points:["নেটিভ Termux ভিত্তি","ঐচ্ছিক Debian ডেস্কটপ","গ্রাফিক্স ও সেটআপ নির্দেশনা"], href:'/bn/projects/ternux/' },
+    { id:'adt', label:'ADT', ring:'middle', description:"Linux-এর জন্য native ARM64 Android development toolchain।", points:["AOSP-উৎপন্ন SDK ও platform tool","ADB, APK build ও signing workflow","Offline artifact ও device validation"], href:'/bn/projects/adt/' },
     { id:'droidnux', label:'Droidnux', ring:'middle', description:"নেটিভ offline-first Android computing ও local AI platform।", points:["Native terminal ও PTY","CPU local AI ও embeddings","Hardware diagnostics ও policy control"], href:'/bn/projects/droidnux/' },
     { id:'lai', label:'Lai', ring:'middle', description:"বাংলা-প্রথম private local AI ও সম্মতিনির্ভর Android automation।", points:["GGUF ও llama.cpp CPU inference","Accessibility ও Shizuku tool","Auditযোগ্য permission-aware automation"], href:'/bn/projects/lai/' },
     { id:'songjog', label:'Songjog', ring:'middle', description:"দোকান ও সেবা ব্যবসার বাংলা-প্রথম operations app।", points:["Owner Edition দৈনন্দিন workflow","Local record ও auditযোগ্য correction","Customer document ও private margin"], href:'/bn/projects/songjog/' },
@@ -42,19 +44,19 @@ const nodes: Record<Lang, CoreNode[]> = {
 const ringCopy = {
   en: [
     { id:'inner', number:'01', title:'Foundation', subtitle:'Identity · principles · engineering · systems', description:'The foundations: who I am, how I think, and how I build.' },
-    { id:'middle', number:'02', title:'Build ecosystem', subtitle:'Ternux · Droidnux · Lai · Songjog', description:'The projects and tools where those principles become real.' },
+    { id:'middle', number:'02', title:'Build ecosystem', subtitle:'Ternux · ADT · Droidnux · Lai · Songjog', description:'The projects and tools where those principles become real.' },
     { id:'outer', number:'03', title:'Public work', subtitle:'Services · research · evidence · contact', description:'How the work is tested, shared and connected to people.' },
   ],
   bn: [
     { id:'inner', number:'০১', title:'ভিত্তি', subtitle:'পরিচিতি · নীতি · প্রকৌশল · সিস্টেম', description:'মূল ভিত্তি: আমি কে, কীভাবে ভাবি এবং কীভাবে নির্মাণ করি।' },
-    { id:'middle', number:'০২', title:'নির্মাণের ইকোসিস্টেম', subtitle:'Ternux · Droidnux · Lai · Songjog', description:'যে প্রকল্প ও টুলে ভিত্তির ধারণাগুলো বাস্তবে রূপ নেয়।' },
+    { id:'middle', number:'০২', title:'নির্মাণের ইকোসিস্টেম', subtitle:'Ternux · ADT · Droidnux · Lai · Songjog', description:'যে প্রকল্প ও টুলে ভিত্তির ধারণাগুলো বাস্তবে রূপ নেয়।' },
     { id:'outer', number:'০৩', title:'সবার জন্য কাজ', subtitle:'সেবা · গবেষণা · প্রমাণ · যোগাযোগ', description:'কাজ কীভাবে পরীক্ষা, প্রকাশ ও মানুষের সঙ্গে যুক্ত হয়।' },
   ],
 };
 
 const copy = {
-  en: { eyebrow:'CORE / PERSONAL ENGINEERING UNIVERSE', heading:'Explore the system', intro:'Three layers. Twelve chapters. Select a satellite to explore.', identity:'Independent Software & AI Systems Engineer', identityDetail:'Identity, engineering, products and public work.', select:'Choose any satellite to explore its chapter', open:'Open full chapter', reset:'Clear selection', satellite:'SATELLITE', chapter:'CHAPTER', map:'SYSTEM MAP', legend:'HOW TO READ THE ORBITS', all:'12 chapters · 3 layers' },
-  bn: { eyebrow:'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading:'কাজের পরিসর ঘুরে দেখুন', intro:'তিনটি স্তর, বারোটি অধ্যায়। বিবরণ দেখতে স্যাটেলাইট নির্বাচন করুন।', identity:'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail:'পরিচিতি, প্রকৌশল, পণ্য ও প্রকাশ্য কাজের মানচিত্র।', select:'অধ্যায় দেখতে যেকোনো স্যাটেলাইট নির্বাচন করুন', open:'সম্পূর্ণ অধ্যায় খুলুন', reset:'নির্বাচন মুছুন', satellite:'স্যাটেলাইট', chapter:'অধ্যায়', map:'সিস্টেম মানচিত্র', legend:'কক্ষপথগুলো যেভাবে বুঝবেন', all:'১২টি অধ্যায় · ৩টি স্তর' },
+  en: { eyebrow:'CORE / PERSONAL ENGINEERING UNIVERSE', heading:'Explore the system', intro:'Three layers. Thirteen chapters. Select a satellite to explore.', identity:'Independent Software & AI Systems Engineer', identityDetail:'Identity, engineering, products and public work.', select:'Choose any satellite to explore its chapter', open:'Open full chapter', reset:'Clear selection', satellite:'SATELLITE', chapter:'CHAPTER', map:'SYSTEM MAP', legend:'HOW TO READ THE ORBITS', all:'13 chapters · 3 layers' },
+  bn: { eyebrow:'CORE / ব্যক্তিগত ইঞ্জিনিয়ারিং জগৎ', heading:'কাজের পরিসর ঘুরে দেখুন', intro:'তিনটি স্তর, তেরোটি অধ্যায়। বিবরণ দেখতে স্যাটেলাইট নির্বাচন করুন।', identity:'স্বাধীন সফটওয়্যার ও এআই সিস্টেম ইঞ্জিনিয়ার', identityDetail:'পরিচিতি, প্রকৌশল, পণ্য ও প্রকাশ্য কাজের মানচিত্র।', select:'অধ্যায় দেখতে যেকোনো স্যাটেলাইট নির্বাচন করুন', open:'সম্পূর্ণ অধ্যায় খুলুন', reset:'নির্বাচন মুছুন', satellite:'স্যাটেলাইট', chapter:'অধ্যায়', map:'সিস্টেম মানচিত্র', legend:'কক্ষপথগুলো যেভাবে বুঝবেন', all:'১৩টি অধ্যায় · ৩টি স্তর' },
 };
 
 export default function CoreExperience({ lang }: { lang: Lang }) {
