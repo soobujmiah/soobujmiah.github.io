@@ -160,6 +160,13 @@ assert('Home action groups each present one Contact and one Projects action', ((
 })());
 assert('Navigation documentation and source agree on the dark-only dock with a language switch', read('src/App.tsx').includes('className="language-switch"') && !read('src/App.tsx').includes('className="theme-toggle"') && !read('src/App.tsx').includes('className="nav-contact"') && read('index.html').includes('content="dark"'));
 assert('The final navigation dock has a horizontally scrollable compact viewport on narrow screens', read('src/core.css').includes('overflow-x:auto') && read('src/App.tsx').includes('className="language-switch"'));
+assert('The CORE orbit and bilingual project catalogue contain exactly the four selected projects in order', (() => {
+  const core = read('src/components/core/CoreExperience.tsx');
+  const ids = ['ternux', 'droidnux', 'lai', 'songjog'];
+  const en = core.slice(core.indexOf("en: ["), core.indexOf("bn: ["));
+  const positions = ids.map(id => en.indexOf(`id:'${id}'`));
+  return data.projects.map(project => project.slug).join(',') === ids.join(',') && positions.every((position, index) => position >= 0 && (index === 0 || position > positions[index - 1])) && !/id:'(?:adt|ggen)'|label:'(?:ADT|GGEN|LAI)'/.test(core);
+})());
 assert('Ternux gallery does not publish reconstructed artwork as photographic evidence', ['en', 'bn'].every(lang => (data.projects.find(project => project.slug === 'ternux')?.screenshots?.[lang]?.length ?? 0) === 0));
 assert('Ternux gallery is rendered only when localized screenshot evidence exists', read('src/App.tsx').includes('project.screenshots?.[lang]?.length') && read('src/App.tsx').includes('project-gallery-grid'));
 
