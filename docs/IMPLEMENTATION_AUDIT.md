@@ -8,8 +8,8 @@ Live site: [soobujmiah.github.io](https://soobujmiah.github.io/)
 
 - React 18, TypeScript, and Vite.
 - English and Bangla content in `src/data/site-content.json`.
-- 48 direct-load routes: 2 languages × (8 shared pages + 11 service details + 5 project details).
-- Five public projects: Ternux, ADT, LAI, GGEN, and Songjog.
+- 46 direct-load routes: 2 languages × (8 shared pages + 11 service details + 4 project details).
+- Four public projects: Ternux, Droidnux, Lai, and Songjog.
 - Eleven service detail pages and eight work-history entries.
 - Static HTML route generation, canonical URLs, reciprocal `hreflang`, sitemap, robots file, and route-aware JSON-LD.
 - GitHub Pages deployment through `.github/workflows/deploy.yml`.
@@ -35,7 +35,7 @@ npm run build
 
 The build generates the static routes and executes `scripts/verify-portfolio.mjs`. The verifier reports all registered assertions after they have been evaluated and exits non-zero if any assertion fails.
 
-## Ternux project evidence gallery
+## Project evidence galleries
 
 - Added two owner-supplied screenshots to the Ternux detail page in both languages: Debian 13/XFCE desktop and clean desktop workspace.
 - Captions identify the recorded Debian 13/XFCE session and the custom desktop workspace. The gallery intentionally avoids presenting installed-but-stopped guest profiles as active sessions.
