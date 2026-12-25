@@ -18,7 +18,7 @@ for (const lang of ['en', 'bn']) {
   for (const item of data.projects) routes.push(`${base}/projects/${item.slug}/`);
 }
 const publicSource = ['index.html', 'src/App.tsx', 'src/styles.css', 'src/core.css', 'src/components/core/CoreExperience.tsx', 'src/data/site-content.json', 'scripts/create-routes.mjs', 'public/icon.svg'].map(read).join('\n');
-const expectedProjects = ['ternux', 'droidnux', 'lai', 'songjog'];
+const expectedProjects = ['ternux', 'adt', 'droidnux', 'lai', 'songjog'];
 const baseUrl = data.site.url.replace(/\/$/, '');
 
 
@@ -31,7 +31,7 @@ assert('CORE motion has a reduced-motion fallback and visible keyboard focus', r
 assert('The primary navigation retains all public page destinations without a theme switch', ['about', 'services', 'projects', 'experience', 'research', 'evidence', 'contact'].every(key => read('src/App.tsx').includes("key: '" + key + "'")) && !read('src/App.tsx').includes('className="theme-toggle"'));
 assert('Pull requests run the existing CI workflow without uploading or deploying Pages', read('.github/workflows/deploy.yml').includes('pull_request:') && read('.github/workflows/deploy.yml').includes("if: github.event_name != 'pull_request'") && read('.github/workflows/deploy.yml').includes('branches: [main]'));
 assert('Bilingual content covers all profile pages', ['en', 'bn'].every(lang => ['home', 'about', 'services', 'experience', 'projects', 'research', 'evidence', 'contact'].every(page => data.pages[lang][page]?.title && data.pages[lang][page]?.description)));
-assert('Requested public projects are represented and removed projects stay absent', expectedProjects.length === 4 && expectedProjects.every((slug, index) => data.projects[index]?.slug === slug) && !data.projects.some(project => ['adt', 'ggen', 'datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)));
+assert('Requested public projects are represented and removed projects stay absent', expectedProjects.length === 5 && expectedProjects.every((slug, index) => data.projects[index]?.slug === slug) && !data.projects.some(project => ['ggen', 'datakhoj', 'iqra-online-mart', 'ternuxx'].includes(project.slug)));
 assert('Retired project routes redirect to the living page', ['/projects/adt/', '/projects/ggen/', '/projects/ternuxx/', '/bn/projects/adt/', '/bn/projects/ggen/', '/bn/projects/ternuxx/'].every(route => read('scripts/create-routes.mjs').includes(`'${route}'`)) && read('scripts/create-routes.mjs').includes('http-equiv="refresh"'));
 assert('Full source-file work history and time zone are represented', data.experience.length === 8 && data.experience.every(item => item.period) && data.site.timezone.en.startsWith('GMT+6'));
 assert('All GitHub profile service links target generated service slugs', ['web-development', 'software-development', 'computer-support', 'android-support', 'business-technology', 'graphics-design', 'office-administration', 'data-entry'].every(slug => data.services.some(service => service.slug === slug)));
@@ -106,7 +106,7 @@ if (!sourceOnly) {
   const dist = path.join(root, 'dist');
   assert('Production output exists', fs.existsSync(path.join(dist, 'index.html')));
   if (fs.existsSync(dist)) {
-    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 7 + data.services.length + data.projects.length) && routes.length === 46, `${routes.length} direct-load routes`);
+    assert('Generated route count matches bilingual route matrix', routes.length === 2 * (1 + 7 + data.services.length + data.projects.length) && routes.length === 48, `${routes.length} direct-load routes`);
     const routeHtml = routes.map(route => ({ route, file: path.join(dist, route.replace(/^\//, ''), 'index.html') }));
     assert('Every English and Bangla route has a static HTML entry', routeHtml.every(item => fs.existsSync(item.file)));
     const pages = routeHtml.filter(item => fs.existsSync(item.file)).map(({ route, file }) => ({ route, html: fs.readFileSync(file, 'utf8') }));
@@ -160,12 +160,12 @@ assert('Home action groups each present one Contact and one Projects action', ((
 })());
 assert('Navigation documentation and source agree on the dark-only dock with a language switch', read('src/App.tsx').includes('className="language-switch"') && !read('src/App.tsx').includes('className="theme-toggle"') && !read('src/App.tsx').includes('className="nav-contact"') && read('index.html').includes('content="dark"'));
 assert('The final navigation dock has a horizontally scrollable compact viewport on narrow screens', read('src/core.css').includes('overflow-x:auto') && read('src/App.tsx').includes('className="language-switch"'));
-assert('The CORE orbit and bilingual project catalogue contain exactly the four selected projects in order', (() => {
+assert('The CORE orbit and bilingual project catalogue contain exactly the five selected projects in order', (() => {
   const core = read('src/components/core/CoreExperience.tsx');
-  const ids = ['ternux', 'droidnux', 'lai', 'songjog'];
+  const ids = ['ternux', 'adt', 'droidnux', 'lai', 'songjog'];
   const en = core.slice(core.indexOf("en: ["), core.indexOf("bn: ["));
   const positions = ids.map(id => en.indexOf(`id:'${id}'`));
-  return data.projects.map(project => project.slug).join(',') === ids.join(',') && positions.every((position, index) => position >= 0 && (index === 0 || position > positions[index - 1])) && !/id:'(?:adt|ggen)'|label:'(?:ADT|GGEN|LAI)'/.test(core);
+  return data.projects.map(project => project.slug).join(',') === ids.join(',') && positions.every((position, index) => position >= 0 && (index === 0 || position > positions[index - 1])) && !/id:'ggen'|label:'(?:GGEN|LAI)'/.test(core);
 })());
 assert('Ternux gallery does not publish reconstructed artwork as photographic evidence', ['en', 'bn'].every(lang => (data.projects.find(project => project.slug === 'ternux')?.screenshots?.[lang]?.length ?? 0) === 0));
 assert('Ternux gallery is rendered only when localized screenshot evidence exists', read('src/App.tsx').includes('project.screenshots?.[lang]?.length') && read('src/App.tsx').includes('project-gallery-grid'));
