@@ -27,7 +27,7 @@ Information architecture: Identity; Philosophy; Ecosystem; Projects; Research; S
 
 Three concentric orbital groups, four nodes each:
 - Inner: Engineering, Software, Local AI, Systems.
-- Middle: Ternux, ADT, LAI, GGEN.
+- Middle: Ternux, Droidnux, Lai, Songjog.
 - Outer: Services, Research, Evidence, Contact.
 
 Node angles are distributed by 360 degrees divided by node count. Ring radii are 22%, 30%, and 38% of the square stage. Each ring uses one fixed radius and a fixed phase offset. Positions are calculated from node count and ring configuration, never hand-positioned independently.
@@ -74,7 +74,7 @@ The canonical source remains src/data/site-content.json. Content is reorganized 
 | Languages and skills | About / Ecosystem | Do not inflate proficiency |
 | Social channels | Contact | Preserve profile URLs and grouping |
 | Service groups and services | Services | Preserve groups, slugs, details and deliverables |
-| Projects | Project index and case studies | Preserve all five projects, links, status and boundaries |
+| Projects | Project index and case studies | Preserve the four selected projects, links, status and boundaries |
 | Experience | Experience timeline | Preserve all seven entries, dates and work details |
 | research.verified | Research / Evidence | Keep evidence context and scope |
 | research.experimental | Research / Evidence | Never present as production capability |
@@ -83,9 +83,9 @@ The canonical source remains src/data/site-content.json. Content is reorganized 
 | Project repo, evidence, boundary, state | Case studies / Evidence | Never fabricate metrics or status |
 | SEO and route metadata | Static route generator | Preserve canonical, hreflang, JSON-LD, sitemap and 404 |
 
-Ternux, ADT, LAI, GGEN and Songjog all remain represented. CORE highlights four projects; Songjog remains in the full project index. No benchmark, client, income, performance gain or shipped capability may be invented.
+Ternux, Droidnux, Lai and Songjog are the complete public project catalogue. Removed projects must not appear in the index, evidence list, CORE nodes or generated project routes. No benchmark, client, income, performance gain or shipped capability may be invented.
 
-Preserve the 50-route bilingual matrix: 2 home routes, 14 shared page routes, 22 service-detail routes and 12 project-detail routes. Keep the retired Ternuxx redirect and Google Search Console verification assets.
+Preserve the 46-route bilingual matrix: 2 home routes, 14 shared page routes, 22 service-detail routes and 8 project-detail routes. Redirect retired ADT, GGEN and Ternuxx detail URLs to the living project index; preserve Google Search Console verification assets.
 
 Bangla UI uses Bangla labels/content; English UI uses English labels/content. Proper project names, code identifiers and standard technical terms may remain in their established form.
 
