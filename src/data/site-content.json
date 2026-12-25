@@ -530,11 +530,12 @@
         "summary": "8 roles · 2 countries · 2015 — present"
       },
       "projects": {
-        "title": "Projects — Ternux, Droidnux, Lai & Songjog",
-        "description": "Four independent engineering projects by Sobuj Miah: Ternux for Linux on Android, Droidnux for native Android computing, Lai for private local AI and automation, and Songjog for Bangla-first business operations.",
+        "title": "Projects — Ternux, ADT, Droidnux, Lai & Songjog",
+        "description": "Five independent engineering projects by Sobuj Miah: Ternux for Linux on Android, ADT for ARM64 Android development tooling, Droidnux for native Android computing, Lai for private local AI and Songjog for Bangla-first business operations.",
         "keywords": [
           "Sobuj Miah projects",
           "Ternux",
+          "ADT ARM64 Android Development Toolchain",
           "Droidnux",
           "Lai local AI",
           "Songjog business app",
@@ -544,7 +545,7 @@
         ],
         "eyebrow": "PROJECTS · SOURCE-LINKED",
         "headline": "Built to solve actual constraints.",
-        "lede": "Four focused products, each with a distinct purpose, documented capabilities and clearly stated engineering limits.",
+        "lede": "Five focused products, each with a distinct purpose, documented capabilities and clearly stated engineering limits.",
         "repoLabel": "Open repository",
         "statusLabel": "Project boundary",
         "detailsLabel": "Project details",
@@ -619,7 +620,9 @@
           "Lai evidence",
           "Songjog evidence",
           "verified results",
-          "evidence page"
+          "evidence page",
+          "ADT ARM64 evidence",
+          "Android toolchain evidence"
         ],
         "eyebrow": "EVIDENCE · SOURCES AND SCOPE",
         "headline": "What the public evidence supports.",
@@ -788,20 +791,20 @@
         "summary": "৮টি দায়িত্ব · ২টি দেশ · ২০১৫ — বর্তমান"
       },
       "projects": {
-        "title": "প্রকল্প — Ternux, Droidnux, Lai ও Songjog",
-        "description": "সবুজ মিয়ার চারটি স্বতন্ত্র প্রকৌশল প্রকল্প: Android-এ Linux-এর জন্য Ternux, native Android computing-এর জন্য Droidnux, private local AI ও automation-এর জন্য Lai এবং বাংলা-প্রথম business operations-এর জন্য Songjog।",
+        "title": "প্রকল্প — Ternux, ADT, Droidnux, Lai ও Songjog",
+        "description": "সবুজ মিয়ার পাঁচটি স্বতন্ত্র প্রকৌশল প্রকল্প: Android-এ Linux-এর জন্য Ternux, ARM64 Android development tooling-এর জন্য ADT, native Android computing-এর জন্য Droidnux, private local AI-এর জন্য Lai এবং বাংলা-প্রথম business operations-এর জন্য Songjog।",
         "keywords": [
           "Ternux প্রকল্প",
+          "ADT ARM64 Android Development Toolchain",
           "Droidnux",
           "Lai লোকাল এআই",
           "Songjog ব্যবসা অ্যাপ",
           "অ্যান্ড্রয়েডে লিনাক্স",
-          "নেটিভ অ্যান্ড্রয়েড কম্পিউটিং",
-          "বাংলা-প্রথম সফটওয়্যার"
+          "নেটিভ অ্যান্ড্রয়েড কম্পিউটিং"
         ],
         "eyebrow": "প্রকল্প · সোর্স-লিংকসহ",
         "headline": "বাস্তব সীমাবদ্ধতা মেটাতে তৈরি।",
-        "lede": "চারটি নির্দিষ্ট পণ্য—প্রতিটির আলাদা উদ্দেশ্য, নথিবদ্ধ সুবিধা এবং প্রকৌশলগত সীমা স্পষ্টভাবে উল্লেখ করা হয়েছে।",
+        "lede": "পাঁচটি নির্দিষ্ট পণ্য—প্রতিটির আলাদা উদ্দেশ্য, নথিবদ্ধ সুবিধা এবং প্রকৌশলগত সীমা স্পষ্টভাবে উল্লেখ করা হয়েছে।",
         "repoLabel": "Repository দেখুন",
         "statusLabel": "প্রকল্পের সীমা",
         "detailsLabel": "প্রকল্পের বিবরণ",
@@ -870,7 +873,9 @@
           "Droidnux প্রমাণ",
           "Lai প্রমাণ",
           "Songjog প্রমাণ",
-          "যাচাইকৃত ফলাফল"
+          "যাচাইকৃত ফলাফল",
+          "ADT ARM64 evidence",
+          "Android toolchain evidence"
         ],
         "eyebrow": "প্রমাণ · সোর্স ও কাজের পরিধি",
         "headline": "পাবলিক প্রমাণে যা সমর্থিত।",
@@ -1478,13 +1483,13 @@
       "work": {
         "en": [
           "Build and maintain practical digital solutions across web, Android, Linux, and local business workflows.",
-          "Develop and validate Ternux, Droidnux, Lai, and Songjog across Android, ARM64/Linux environments, on-device AI, native tooling, and business workflows.",
+          "Develop and validate Ternux, ADT, Droidnux, Lai, and Songjog across Linux ARM64 toolchains, Android, on-device AI, native tooling, and business workflows.",
           "Provide technical support, computer troubleshooting, web services, SEO, and digital operations support for individuals, offices, and small businesses.",
           "Develop and test solutions with real-device validation and practical constraints in mind."
         ],
         "bn": [
           "ওয়েব, অ্যান্ড্রয়েড, লিনাক্স এবং স্থানীয় ব্যবসার কর্মপ্রবাহের জন্য ব্যবহারিক ডিজিটাল সমাধান তৈরি ও রক্ষণাবেক্ষণ।",
-          "Ternux, Droidnux, Lai ও Songjog তৈরি ও যাচাই; Android, ARM64/Linux environment, on-device AI, native tooling এবং business workflow নিয়ে কাজ।",
+          "Ternux, ADT, Droidnux, Lai ও Songjog তৈরি ও যাচাই; Linux ARM64 toolchain, Android, on-device AI, native tooling এবং business workflow নিয়ে কাজ।",
           "ব্যক্তি, অফিস ও ছোট ব্যবসার জন্য প্রযুক্তিগত সহায়তা, কম্পিউটার troubleshooting, ওয়েব সেবা, SEO এবং ডিজিটাল পরিচালনায় সহায়তা।",
           "বাস্তব ডিভাইসে পরীক্ষা ও ব্যবহারিক সীমাবদ্ধতা বিবেচনা করে সমাধান তৈরি ও যাচাই।"
         ]
@@ -1966,6 +1971,121 @@
       }
     },
     {
+      "slug": "adt",
+      "name": "ADT",
+      "category": {
+        "en": "Android · ARM64 development toolchain",
+        "bn": "অ্যান্ড্রয়েড · ARM64 ডেভেলপমেন্ট টুলচেইন"
+      },
+      "role": {
+        "en": "Creator & maintainer",
+        "bn": "নির্মাতা ও রক্ষণাবেক্ষক"
+      },
+      "metaTitle": {
+        "en": "ADT — ARM64 Android Development Toolchain",
+        "bn": "ADT — ARM64 Android Development Toolchain"
+      },
+      "metaDescription": {
+        "en": "ADT builds native ARM64 Android SDK build-tools and platform-tools for Linux, with ADB, APK signing and installation workflows, offline artifacts and real-device validation.",
+        "bn": "ADT Linux-এর জন্য native ARM64 Android SDK build-tools ও platform-tools তৈরি করে; এতে ADB, APK signing ও installation workflow, offline artifact এবং real-device validation রয়েছে।"
+      },
+      "keywords": [
+        "ADT",
+        "ARM64 Android Development Toolchain",
+        "Android SDK ARM64",
+        "AOSP build tools",
+        "platform tools",
+        "ADB ARM64",
+        "APK signing",
+        "Termux PRoot Debian",
+        "Linux ARM64 Android development",
+        "offline Android SDK"
+      ],
+      "summary": {
+        "en": "A native ARM64 Android development toolchain for Linux, built from AOSP sources with SDK tools, ADB, APK workflows and device-tested evidence.",
+        "bn": "AOSP source থেকে তৈরি Linux-এর native ARM64 Android development toolchain; SDK tool, ADB, APK workflow ও device-tested evidence-সহ।"
+      },
+      "overview": {
+        "en": "ADT is an ARM64 Android development toolchain for Linux environments, including Termux + PRoot Debian on Android devices. It adapts official AOSP tooling for aarch64/glibc hosts, providing native SDK build-tools and platform-tools, ADB/fastboot, APK packaging and signing workflows, and offline-installable verified artifacts. Its CLI-first setup also manages supporting JDK, CMake, Ninja, NDK shims and Android SDK components. ADT owns the Android development/toolchain layer; Ternux separately provides the Linux desktop/workspace layer. They are complementary, not the same product.",
+        "bn": "ADT হলো Linux environment-এর জন্য ARM64 Android development toolchain; Android device-এর Termux + PRoot Debian-ও এর লক্ষ্য পরিবেশ। এটি official AOSP tooling-কে aarch64/glibc host-এর জন্য অভিযোজিত করে native SDK build-tools ও platform-tools, ADB/fastboot, APK packaging ও signing workflow এবং offline-installable verified artifact সরবরাহ করে। CLI-first setup-এর মাধ্যমে JDK, CMake, Ninja, NDK shim ও Android SDK component-ও পরিচালনা করে। ADT Android development/toolchain layer-এর দায়িত্বে; Ternux আলাদাভাবে Linux desktop/workspace layer দেয়। তারা পরিপূরক, একই পণ্য নয়।"
+      },
+      "highlights": {
+        "en": [
+          "Native ARM64 SDK build-tools and platform-tools adapted from official AOSP sources for Linux ARM64/glibc.",
+          "ADB and fastboot workflows for APK installation, inspection, debugging and physical-device validation.",
+          "APK packaging, alignment and signing workflows with supporting JDK, CMake, Ninja and NDK shims.",
+          "Offline-installable, versioned artifacts with checksums and documented validation status.",
+          "CLI-first guided and unattended setup, doctor diagnostics and component/version tracking."
+        ],
+        "bn": [
+          "Linux ARM64/glibc-এর জন্য official AOSP source থেকে অভিযোজিত native ARM64 SDK build-tools ও platform-tools।",
+          "APK install, inspection, debugging ও physical-device validation-এর জন্য ADB ও fastboot workflow।",
+          "Supporting JDK, CMake, Ninja ও NDK shim-সহ APK packaging, alignment ও signing workflow।",
+          "Checksum ও documented validation status-সহ offline-installable versioned artifact।",
+          "CLI-first guided ও unattended setup, doctor diagnostics এবং component/version tracking।"
+        ]
+      },
+      "stack": [
+        "AOSP",
+        "ARM64",
+        "Linux",
+        "Bash",
+        "ADB",
+        "Fastboot",
+        "Android SDK",
+        "JDK",
+        "CMake",
+        "Ninja",
+        "NDK",
+        "Flutter",
+        "Gradle"
+      ],
+      "state": {
+        "en": "v37.0.0 released · ARM64 toolchain and real-device APK pipeline evidence",
+        "bn": "v37.0.0 প্রকাশিত · ARM64 toolchain ও real-device APK pipeline-এর প্রমাণ"
+      },
+      "boundary": {
+        "en": "The public repository records verified build-tools 35.0.2, 36.0.0 and 37.0.0, plus platform-tools 35.0.2 and 37.0.0. The documented end-to-end Flutter/Gradle APK build, install and runtime validation was completed on one physical Android 16 / API 36 ARM64 device through Termux + PRoot Debian. Do not generalize that device evidence to every ARM64 host. Some NDK host binaries require ARM64 shims in PRoot; GUI/X11 support is optional, not the canonical path.",
+        "bn": "Public repository-তে build-tools 35.0.2, 36.0.0 ও 37.0.0 এবং platform-tools 35.0.2 ও 37.0.0 verified হিসেবে নথিবদ্ধ। Termux + PRoot Debian-এর মাধ্যমে একটি physical Android 16 / API 36 ARM64 device-এ Flutter/Gradle APK build, install ও runtime validation-এর end-to-end প্রমাণ রয়েছে। এই device evidence সব ARM64 host-এর ক্ষেত্রে সাধারণীকরণ করা যাবে না। PRoot-এ কিছু NDK host binary চালাতে ARM64 shim প্রয়োজন; GUI/X11 support ঐচ্ছিক, canonical workflow নয়।"
+      },
+      "evidence": {
+        "en": "The ADT repository documents verified ARM64 build-tools and platform-tools releases, offline-installable artifacts and a closed real-device validation record. The documented physical-device test built a Flutter/Gradle APK, installed it through ADB, confirmed arm64-v8a selection, launched the app and observed no matching crash/ANR output during the recorded test. Evidence is specific to the documented Redmi Turbo 4 Pro / Android 16 / Termux + PRoot Debian environment.",
+        "bn": "ADT repository-তে verified ARM64 build-tools ও platform-tools release, offline-installable artifact এবং closed real-device validation record নথিবদ্ধ। নথিভুক্ত physical-device test-এ Flutter/Gradle APK build, ADB দিয়ে install, arm64-v8a selection নিশ্চিত, app launch এবং test চলাকালে matching crash/ANR output না পাওয়ার তথ্য রয়েছে। এই প্রমাণ নথিভুক্ত Redmi Turbo 4 Pro / Android 16 / Termux + PRoot Debian environment-এর জন্য নির্দিষ্ট।"
+      },
+      "url": "https://github.com/soobujmiah/adt",
+      "website": "https://soobujmiah.github.io/adt/",
+      "evidenceLinks": {
+        "en": [
+          {
+            "label": "Real-device build validation",
+            "url": "https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md"
+          },
+          {
+            "label": "Version and artifact status",
+            "url": "https://github.com/soobujmiah/adt/blob/main/versions.json"
+          },
+          {
+            "label": "ADT README and toolchain guide",
+            "url": "https://github.com/soobujmiah/adt#readme"
+          }
+        ],
+        "bn": [
+          {
+            "label": "Real-device build validation",
+            "url": "https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md"
+          },
+          {
+            "label": "Version ও artifact status",
+            "url": "https://github.com/soobujmiah/adt/blob/main/versions.json"
+          },
+          {
+            "label": "ADT README ও toolchain guide",
+            "url": "https://github.com/soobujmiah/adt#readme"
+          }
+        ]
+      }
+    },
+    {
       "slug": "droidnux",
       "name": "Droidnux",
       "category": {
@@ -2286,12 +2406,14 @@
     "en": {
       "verified": [
         "Ternux: CI-verified Linux desktop and management workflows; device-specific Zink/Turnip graphics evidence on the documented Adreno 825 setup",
+        "ADT: verified ARM64 AOSP-derived build-tools/platform-tools releases and documented physical-device APK build/install/runtime validation",
         "Droidnux: hardware evidence for native terminal/PTY, CPU local inference, neural embeddings and Vulkan compute primitives",
         "Lai: v1.1.0 CI release, SDK 37 migration, diagnostic probes, tests and SBOM; CPU remains the supported inference backend",
         "Songjog: Owner Edition foundations, auditable business-record design and successful Flutter CI/test snapshot"
       ],
       "experimental": [
         "Ternux: HTP/QNN inference experiments and graphics compatibility beyond the documented device",
+        "ADT: broader host/device compatibility beyond the documented ARM64 validation environments and optional GUI/X11 workflows",
         "Droidnux: GPU LLM offload, NPU execution, Linux guest distributions and desktop hosting",
         "Lai: Adreno Vulkan/OpenCL inference qualification and QNN/NPU runtime research",
         "Songjog: connected multi-role workflows, education, commerce, payments and expanded backend/synchronization phases"
@@ -2300,18 +2422,21 @@
         "Universal GPU or NPU acceleration across Android devices",
         "Droidnux as a replacement Android operating system or a completed Linux desktop",
         "Lai GPU/NPU inference as a supported backend before device qualification",
-        "Songjog multi-tenant production services or roadmap modules as shipped features"
+        "Songjog multi-tenant production services or roadmap modules as shipped features",
+        "ADT as a universal drop-in replacement for Google's x86_64 SDK host binaries on every Linux ARM64 environment"
       ]
     },
     "bn": {
       "verified": [
         "Ternux: CI-যাচাইকৃত Linux desktop ও management workflow; নথিভুক্ত Adreno 825 setup-এ device-specific Zink/Turnip graphics evidence",
+        "ADT: verified ARM64 AOSP-উৎপন্ন build-tools/platform-tools release এবং নথিভুক্ত physical-device APK build/install/runtime validation",
         "Droidnux: native terminal/PTY, CPU local inference, neural embedding ও Vulkan compute primitive-এর hardware evidence",
         "Lai: v1.1.0 CI release, SDK 37 migration, diagnostic probe, test ও SBOM; CPU-ই সমর্থিত inference backend",
         "Songjog: Owner Edition foundation, auditযোগ্য business-record design এবং সফল Flutter CI/test snapshot"
       ],
       "experimental": [
         "Ternux: HTP/QNN inference experiment এবং নথিভুক্ত device-এর বাইরে graphics compatibility",
+        "ADT: নথিভুক্ত ARM64 validation environment-এর বাইরের host/device compatibility এবং ঐচ্ছিক GUI/X11 workflow",
         "Droidnux: GPU LLM offload, NPU execution, Linux guest distribution ও desktop hosting",
         "Lai: Adreno Vulkan/OpenCL inference qualification এবং QNN/NPU runtime research",
         "Songjog: connected multi-role workflow, education, commerce, payment ও বিস্তৃত backend/synchronization phase"
@@ -2320,7 +2445,8 @@
         "সব Android device-এ universal GPU বা NPU acceleration",
         "Droidnux-কে বিকল্প Android operating system বা সম্পূর্ণ Linux desktop বলা",
         "Device qualification-এর আগে Lai GPU/NPU inference-কে supported backend বলা",
-        "Songjog-এর multi-tenant production service বা roadmap module-কে shipped feature বলা"
+        "Songjog-এর multi-tenant production service বা roadmap module-কে shipped feature বলা",
+        "ADT-কে প্রতিটি Linux ARM64 environment-এ Google-এর x86_64 SDK host binary-এর universal drop-in replacement বলা"
       ]
     }
   }
