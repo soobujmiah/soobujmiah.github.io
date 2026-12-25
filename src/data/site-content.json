@@ -615,8 +615,9 @@
           "portfolio claims",
           "project sources",
           "Ternux evidence",
-          "ADT evidence",
-          "LAI evidence",
+          "Droidnux evidence",
+          "Lai evidence",
+          "Songjog evidence",
           "verified results",
           "evidence page"
         ],
@@ -866,8 +867,9 @@
           "পোর্টফোলিওর দাবি",
           "প্রকল্পের সোর্স",
           "Ternux প্রমাণ",
-          "ADT প্রমাণ",
-          "LAI প্রমাণ",
+          "Droidnux প্রমাণ",
+          "Lai প্রমাণ",
+          "Songjog প্রমাণ",
           "যাচাইকৃত ফলাফল"
         ],
         "eyebrow": "প্রমাণ · সোর্স ও কাজের পরিধি",
@@ -1476,13 +1478,13 @@
       "work": {
         "en": [
           "Build and maintain practical digital solutions across web, Android, Linux, and local business workflows.",
-          "Develop and validate Ternux, ADT, LAI, and GGEN, working across Android development, ARM64/Linux environments, on-device AI, native tooling, and automation.",
+          "Develop and validate Ternux, Droidnux, Lai, and Songjog across Android, ARM64/Linux environments, on-device AI, native tooling, and business workflows.",
           "Provide technical support, computer troubleshooting, web services, SEO, and digital operations support for individuals, offices, and small businesses.",
           "Develop and test solutions with real-device validation and practical constraints in mind."
         ],
         "bn": [
           "ওয়েব, অ্যান্ড্রয়েড, লিনাক্স এবং স্থানীয় ব্যবসার কর্মপ্রবাহের জন্য ব্যবহারিক ডিজিটাল সমাধান তৈরি ও রক্ষণাবেক্ষণ।",
-          "Ternux, ADT, LAI ও GGEN তৈরি ও যাচাই; Android development, ARM64/Linux environment, on-device AI, native tooling এবং automation নিয়ে কাজ।",
+          "Ternux, Droidnux, Lai ও Songjog তৈরি ও যাচাই; Android, ARM64/Linux environment, on-device AI, native tooling এবং business workflow নিয়ে কাজ।",
           "ব্যক্তি, অফিস ও ছোট ব্যবসার জন্য প্রযুক্তিগত সহায়তা, কম্পিউটার troubleshooting, ওয়েব সেবা, SEO এবং ডিজিটাল পরিচালনায় সহায়তা।",
           "বাস্তব ডিভাইসে পরীক্ষা ও ব্যবহারিক সীমাবদ্ধতা বিবেচনা করে সমাধান তৈরি ও যাচাই।"
         ]
