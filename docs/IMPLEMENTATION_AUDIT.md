@@ -8,8 +8,8 @@ Live site: [soobujmiah.github.io](https://soobujmiah.github.io/)
 
 - React 18, TypeScript, and Vite.
 - English and Bangla content in `src/data/site-content.json`.
-- 46 direct-load routes: 2 languages × (8 shared pages + 11 service details + 4 project details).
-- Four public projects: Ternux, Droidnux, Lai, and Songjog.
+- 48 direct-load routes: 2 languages × (8 shared pages + 11 service details + 5 project details).
+- Five public projects: Ternux, ADT, Droidnux, Lai, and Songjog.
 - Eleven service detail pages and eight work-history entries.
 - Static HTML route generation, canonical URLs, reciprocal `hreflang`, sitemap, robots file, and route-aware JSON-LD.
 - GitHub Pages deployment through `.github/workflows/deploy.yml`.
