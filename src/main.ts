@@ -81,10 +81,11 @@ function setupNavigation() {
   const nav = document.querySelector<HTMLElement>('#primary-nav');
   if (!menuButton || !nav) return;
 
+  const isBangla = document.documentElement.lang === 'bn';
   const closeMenu = (returnFocus = false) => {
     nav.classList.remove('is-open');
     menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open navigation');
+    menuButton.setAttribute('aria-label', isBangla ? 'নেভিগেশন খুলুন' : 'Open navigation');
     if (returnFocus) menuButton.focus();
   };
 
@@ -92,7 +93,7 @@ function setupNavigation() {
     const open = !nav.classList.contains('is-open');
     nav.classList.toggle('is-open', open);
     menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    menuButton.setAttribute('aria-label', open ? (isBangla ? 'নেভিগেশন বন্ধ করুন' : 'Close navigation') : (isBangla ? 'নেভিগেশন খুলুন' : 'Open navigation'));
   });
 
   nav.querySelectorAll('a').forEach((link) => {
