@@ -14,15 +14,16 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
     return;
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-  renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
+  renderer.setSize(Math.max(canvas.clientWidth, 1), Math.max(canvas.clientHeight, 1), false);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.1;
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2(0x07100e, 0.038);
-  const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 90);
+  scene.fog = new THREE.FogExp2(0x07100e, 0.032);
+  const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
   camera.position.set(0, 1.5, 12);
+  const lookTarget = { x: 0, y: 0.15, z: -2.2 };
   const world = new THREE.Group();
   scene.add(world);
 
@@ -56,6 +57,46 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
     frame.position.z = -i * 0.22;
     portal.add(frame);
   }
+
+  const shaderMaterial = new THREE.ShaderMaterial({
+    transparent: true,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+    uniforms: { uTime: { value: 0 }, uScroll: { value: 0 }, uColor: { value: new THREE.Color(0x2bdc91) } },
+    vertexShader: `
+      varying vec2 vUv;
+      varying float vWave;
+      uniform float uTime;
+      uniform float uScroll;
+      void main() {
+        vUv = uv;
+        vec3 p = position;
+        float wave = sin(p.y * 3.2 + uTime * 0.7 + uScroll * 2.0) * 0.035;
+        p.z += wave;
+        vWave = wave;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
+      }
+    `,
+    fragmentShader: `
+      varying vec2 vUv;
+      varying float vWave;
+      uniform float uTime;
+      uniform float uScroll;
+      uniform vec3 uColor;
+      void main() {
+        float radial = 1.0 - smoothstep(0.08, 0.72, length((vUv - 0.5) * vec2(1.0, 0.72)));
+        float scan = 0.5 + 0.5 * sin(vUv.y * 115.0 - uTime * 1.8);
+        float edge = smoothstep(0.02, 0.18, vUv.x) * (1.0 - smoothstep(0.82, 0.98, vUv.x));
+        float alpha = radial * edge * (0.07 + scan * 0.11) * (0.75 + uScroll * 0.25);
+        vec3 color = uColor * (0.65 + scan * 0.6 + abs(vWave) * 3.0);
+        gl_FragColor = vec4(color, alpha);
+      }
+    `
+  });
+  const membrane = new THREE.Mesh(new THREE.PlaneGeometry(3.1, 4.5, 32, 48), shaderMaterial);
+  membrane.position.set(0, 0.22, -3.25);
+  portal.add(membrane);
+
   const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.42, 2), new THREE.MeshStandardMaterial({ color: 0x2bdc91, emissive: 0x0b6d45, emissiveIntensity: 2.2, metalness: 0.38, roughness: 0.2 }));
   core.position.set(0, 0.35, -1.2);
   portal.add(core);
@@ -71,8 +112,25 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
     pillar.rotation.y = -angle;
     architecture.add(pillar);
   }
-  const points = new Float32Array(360 * 3);
-  for (let i = 0; i < 360; i++) {
+
+  const projectObjects = new THREE.Group();
+  projectObjects.position.set(0, -0.1, -4.6);
+  world.add(projectObjects);
+  const projectColors = [0x3c9b77, 0x6aa18b, 0x40d39a, 0xb2a47a];
+  for (let i = 0; i < 4; i++) {
+    const group = new THREE.Group();
+    const base = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.9, 0.12), darkMetal);
+    const accent = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.018, 6, 48), new THREE.MeshBasicMaterial({ color: projectColors[i] }));
+    accent.position.z = 0.09;
+    const node = new THREE.Mesh(new THREE.IcosahedronGeometry(0.12 + i * 0.018, 1), new THREE.MeshStandardMaterial({ color: projectColors[i], emissive: projectColors[i], emissiveIntensity: 0.55, metalness: 0.45, roughness: 0.3 }));
+    node.position.z = 0.2;
+    group.add(base, accent, node);
+    group.position.set((i - 1.5) * 1.35, 0, 0);
+    projectObjects.add(group);
+  }
+
+  const points = new Float32Array(320 * 3);
+  for (let i = 0; i < 320; i++) {
     const radius = 5 + Math.random() * 11;
     const angle = Math.random() * Math.PI * 2;
     points[i * 3] = Math.cos(angle) * radius;
@@ -81,7 +139,8 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
   }
   const particleGeometry = new THREE.BufferGeometry();
   particleGeometry.setAttribute('position', new THREE.BufferAttribute(points, 3));
-  const particles = new THREE.Points(particleGeometry, new THREE.PointsMaterial({ color: 0x71cba6, size: 0.018, transparent: true, opacity: 0.52, sizeAttenuation: true }));
+  const particleMaterial = new THREE.PointsMaterial({ color: 0x71cba6, size: 0.018, transparent: true, opacity: 0.52, sizeAttenuation: true });
+  const particles = new THREE.Points(particleGeometry, particleMaterial);
   world.add(particles);
 
   const ambient = new THREE.AmbientLight(0x9bc9b3, 0.72);
@@ -91,24 +150,41 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
   rim.position.set(0, 1, -3);
   scene.add(ambient, key, rim);
 
-  const state = { progress: 0 };
+  const motion = { scroll: 0, cameraX: 0, cameraY: 1.5, cameraZ: 12, targetX: 0, targetY: 0.15, targetZ: -2.2 };
   if (!reducedMotion) {
-    gsap.to(state, { progress: 1, ease: 'none', scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: 1 } });
-    gsap.to(camera.position, { x: 0.8, y: 1.15, z: 9.4, ease: 'none', scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: 1 } });
+    const timeline = gsap.timeline({
+      scrollTrigger: { trigger: 'main', start: 'top top', end: 'bottom bottom', scrub: 1 }
+    });
+    timeline.to(motion, { scroll: 0.2, cameraX: 0.7, cameraY: 1.1, cameraZ: 9.2, targetX: 0.1, targetY: 0.2, targetZ: -2.6, duration: 1 });
+    timeline.to(motion, { scroll: 0.42, cameraX: -1.1, cameraY: 1.2, cameraZ: 10.8, targetX: -0.3, targetY: 0.0, targetZ: -3.1, duration: 1 });
+    timeline.to(motion, { scroll: 0.65, cameraX: 1.4, cameraY: 0.9, cameraZ: 11.6, targetX: 0.5, targetY: -0.1, targetZ: -3.6, duration: 1 });
+    timeline.to(motion, { scroll: 0.88, cameraX: 0.2, cameraY: 1.0, cameraZ: 12.2, targetX: 0.0, targetY: 0.0, targetZ: -3.0, duration: 1 });
+    timeline.to(motion, { scroll: 1, cameraX: 0, cameraY: 1.25, cameraZ: 13.2, targetX: 0, targetY: 0.15, targetZ: -2.4, duration: 0.5 });
   }
 
   let frame = 0;
-  let visible = true;
+  let visible = false;
+  const clock = new THREE.Clock();
   const render = () => {
     if (!visible) return;
     frame = requestAnimationFrame(render);
+    const elapsed = clock.getElapsedTime();
     if (!reducedMotion) {
-      const t = performance.now() * 0.00018;
-      portal.rotation.y = Math.sin(t) * 0.08 + state.progress * 0.42;
-      core.rotation.x += 0.0018;
-      core.rotation.y += 0.0025;
+      camera.position.set(motion.cameraX, motion.cameraY, motion.cameraZ);
+      camera.lookAt(motion.targetX, motion.targetY, motion.targetZ);
+      portal.rotation.y = Math.sin(elapsed * 0.18) * 0.08 + motion.scroll * 0.42;
+      core.rotation.x = elapsed * 0.18;
+      core.rotation.y = elapsed * 0.25;
       rings.forEach((ring, index) => { ring.rotation.z += (index % 2 ? -1 : 1) * 0.00022; });
-      particles.rotation.y = t * 0.08;
+      particles.rotation.y = elapsed * 0.014;
+      projectObjects.children.forEach((object, index) => {
+        object.rotation.y = Math.sin(elapsed * 0.45 + index) * 0.12;
+        object.position.y = Math.sin(elapsed * 0.7 + index * 1.3) * 0.08;
+      });
+      shaderMaterial.uniforms.uTime.value = elapsed;
+      shaderMaterial.uniforms.uScroll.value = motion.scroll;
+    } else {
+      camera.lookAt(0, 0.15, -2.2);
     }
     renderer.render(scene, camera);
   };
@@ -127,13 +203,20 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
     if (!visible && frame) { cancelAnimationFrame(frame); frame = 0; }
   });
   visibilityObserver.observe(canvas);
+  resize();
   render();
   window.addEventListener('pagehide', () => {
     cancelAnimationFrame(frame);
     resizeObserver.disconnect();
     visibilityObserver.disconnect();
+    ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+    scene.traverse((object) => {
+      if (object instanceof THREE.Mesh || object instanceof THREE.Points) {
+        object.geometry.dispose();
+        const materials = Array.isArray(object.material) ? object.material : [object.material];
+        materials.forEach((material) => material.dispose());
+      }
+    });
     renderer.dispose();
-    particleGeometry.dispose();
-    [emerald, darkMetal, glow].forEach((material) => material.dispose());
   }, { once: true });
 }
