@@ -15,7 +15,7 @@ This repository is the canonical source of truth for the new Sobuj Miah portfoli
 - **Zero paid services:** no credits, paid APIs, subscriptions, premium plugins/assets, hosted paid GPU or GPU rental. Check actual free entitlement before any external operation; stop if payment is required.
 - Blender is the primary 3D authoring tool; Three.js/WebGL2 is the browser runtime; GSAP may choreograph camera/section motion.
 - Use real geometry, a genuine rig, named animation clips and validated GLB. Do not substitute a static portrait, stock avatar, CSS-only figure or photo plane.
-- Build and verify a mobile-first vertical slice before expanding all five sections.
+- The five-section foundation is implemented; verify changes at desktop, tablet and mobile widths, including reduced motion and the no-WebGL fallback.
 - Exactly five single-page sections: Home, About, Projects, Services, Contact.
 - Exactly four portfolio projects, in this order: Ternux, ADT, DroidNux, Songjog.
 - LAI is excluded from the public portfolio.
@@ -41,3 +41,23 @@ This repository is the canonical source of truth for the new Sobuj Miah portfoli
 
 ## Source of truth
 The newest owner-approved direction in `docs/PORTFOLIO_DIRECTION_2027-01-01.md` overrides conflicting earlier documents. The master prompt remains authoritative for approved content and information architecture where not superseded. When repository evidence conflicts with an old progress note, inspect and record the discrepancy; do not blindly trust stale status.
+
+## Current implementation state — 2027-01-01
+
+- Implemented and verified: five-section Vite/TypeScript/Three.js site, procedural WebGL2 environment with custom shader and scroll choreography, responsive layout, keyboard/menu/reduced-motion behavior, no-WebGL fallback, content/SEO tests, ESLint, CI workflow, and 40/40 Playwright+axe checks at desktop/tablet/mobile. See `docs/QA_EVIDENCE_2027-01-01.md`.
+- Not implemented/blocked: personal Digital Twin mesh, rig, animation, GLB and integration. No owner reference photographs were found and Blender is not installed in the sandbox. Do not fabricate a likeness or substitute a fictional/stock human. See `docs/DIGITAL_TWIN_FREE_PIPELINE.md` and `assets-source/`.
+- Google Search Console verification token is not available; do not invent one. Production deployment has not been performed.
+- Release gates: do not merge PR #1; do not deploy to production; keep all work on `feat/immersive-portfolio-foundation`; no paid services.
+
+## Verification commands
+
+```bash
+npm ci
+npm run typecheck
+npm run lint
+npm test
+npm run build
+npm run qa
+```
+
+`npm run qa` requires Playwright Chromium (`npx playwright install chromium`) and writes a git-ignored `qa/report.json` and screenshots.
