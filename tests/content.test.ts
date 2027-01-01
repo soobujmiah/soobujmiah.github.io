@@ -53,7 +53,7 @@ describe('approved public content', () => {
   });
 
   it('keeps each project linked to its repository', () => {
-    expect(projects.map(([, , href]) => href)).toEqual([
+    expect(projects.map(([, , , href]) => href)).toEqual([
       'https://github.com/soobujmiah/ternux',
       'https://github.com/soobujmiah/adt',
       'https://github.com/soobujmiah/droidnux',
