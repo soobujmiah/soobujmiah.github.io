@@ -15,7 +15,7 @@ function render(page, locale) {
   const alternate = locale === 'bn' ? page.en : page.bn;
   const nav = pages.map((item) => `<a href="${item[locale]}"${item.key === page.key ? ' aria-current="page"' : ''}>${item.title[index]}</a>`).join('');
   const projectMarkup = page.key === 'projects'
-    ? `<div class="route-grid">${projects.map(([name, summary, href], i) => `<article class="route-card${i === 2 ? ' route-card--featured' : ''}"><span class="route-number">0${i + 1}</span><h2>${escapeHtml(name)}</h2><p>${escapeHtml(summary)}</p><a href="${href}" target="_blank" rel="noreferrer">${locale === 'bn' ? 'রিপোজিটরি দেখুন' : 'View repository'} ↗</a></article>`).join('')}</div>`
+    ? `<div class="route-grid">${projects.map(([name, summaryEn, summaryBn, href], i) => `<article class="route-card${i === 2 ? ' route-card--featured' : ''}"><span class="route-number">0${i + 1}</span><h2>${escapeHtml(name)}</h2><p>${escapeHtml(locale === 'bn' ? summaryBn : summaryEn)}</p><a href="${href}" target="_blank" rel="noreferrer">${locale === 'bn' ? 'রিপোজিটরি দেখুন' : 'View repository'} ↗</a></article>`).join('')}</div>`
     : '';
   const channelMarkup = page.key === 'contact'
     ? `<ul class="route-channels">${channels.map(([name, handle, href]) => `<li><a href="${href}"${href.startsWith('mailto:') ? '' : ' target="_blank" rel="noreferrer"'}><strong>${escapeHtml(name)}</strong><span>${escapeHtml(handle)}</span><b aria-hidden="true">↗</b></a></li>`).join('')}</ul>`
