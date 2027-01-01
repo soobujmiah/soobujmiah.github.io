@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { pages, projects, channels, origin } from '../scripts/page-data.mjs';
+import { pages, projects, channels, serviceDescriptions, origin } from '../scripts/page-data.mjs';
 
 describe('bilingual route architecture', () => {
   it('defines exactly five page types in each locale', () => {
@@ -59,6 +59,16 @@ describe('approved public content', () => {
       'https://github.com/soobujmiah/droidnux',
       'https://github.com/soobujmiah/songjog'
     ]);
+  });
+
+
+  it('provides seven scoped service descriptions in both locales', () => {
+    expect(serviceDescriptions).toHaveLength(7);
+    for (const [english, bangla] of serviceDescriptions) {
+      expect(english.length).toBeGreaterThan(40);
+      expect(bangla).toMatch(/[\\u0980-\\u09FF]/);
+      expect(bangla.length).toBeGreaterThan(40);
+    }
   });
 
   it('publishes only the seven approved contact channels', () => {
