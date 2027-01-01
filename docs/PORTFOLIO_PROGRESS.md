@@ -4,7 +4,7 @@
 **Repository:** https://github.com/soobujmiah/soobujmiah.github.io  
 **Default branch observed:** `main`  
 **Baseline recorded:** 2027-01-01  
-**Current overall status:** <badge>Documentation baseline saved; implementation not started</badge>
+**Current overall status:** Documentation baseline saved; implementation not started.
 
 > This file is the live handoff record. Update it whenever work advances. Do not infer implementation progress from the existence of this plan.
 
@@ -90,7 +90,7 @@ Only these seven channels may appear. Do not add other social networks.
 | Date | Check | Result | Evidence / notes |
 |---|---|---|---|
 | 2027-01-01 | Connected GitHub repository lookup | Passed | Repository `soobujmiah/soobujmiah.github.io`, default branch `main` |
-| 2027-01-01 | Root listing | Passed | Only `README.md` was listed at baseline |
+| 2027-01-01 | Root listing | Passed | Only `README.md` was listed at baseline |\n| 2027-01-01 | Documentation write and read-back | Passed | `AGENTS.md`, `README.md`, `docs/README.md`, `docs/PORTFOLIO_MASTER_PROMPT.md`, and `docs/PORTFOLIO_PROGRESS.md` fetched successfully from `main` after creation |
 | 2027-01-01 | Application build/test | Not run | No application implementation audited or built |
 | 2027-01-01 | Live website/deployment | Not checked | No deployment claim |
 
