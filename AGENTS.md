@@ -1,56 +1,56 @@
 # Portfolio Repository Agent Instructions
 
-This repository is the canonical source of truth for the new Sobuj Miah portfolio.
+This repository is the canonical source of truth for the Sobuj Miah portfolio.
 
 ## Required reading order
-1. Read `docs/PORTFOLIO_DIRECTION_2027-01-01.md` first. It is the newest owner-approved direction and overrides conflicting earlier character or paid-service instructions.
-2. Read `docs/PORTFOLIO_MASTER_PROMPT.md` for the approved professional content and information architecture, applying the newer direction document wherever they conflict.
+1. Read `docs/PORTFOLIO_DIRECTION_2027-01-01.md` first. It is the latest owner-approved direction.
+2. Read `docs/PORTFOLIO_MASTER_PROMPT.md` for historical content context only; the current direction overrides its single-page and JAZARI instructions.
 3. Read `docs/README.md` for the documentation map.
-4. Read `docs/DIGITAL_TWIN_FREE_PIPELINE.md` for the free-only personal Digital Twin production workflow.
+4. Read `docs/DIGITAL_TWIN_FREE_PIPELINE.md` for the free-only personal Digital Twin workflow.
 5. Read `docs/PORTFOLIO_PROGRESS.md` before every work session and update it as work advances.
-6. Read `docs/PORTFOLIO_AUDIT_2027-01-01.md` as the initial repository audit baseline, then refresh the audit against current state.
+6. Read `docs/PORTFOLIO_AUDIT_2027-01-01.md` for the initial audit and refresh against current state.
 
 ## Persistent direction
-- The primary presenter is the owner's realistic personal 3D Digital Twin, based on owner-provided photographs. The fictional JAZARI robot concept is cancelled and must not be built or used as the site's identity.
+- Exactly 10 route pages: Home, About, Projects, Services and Contact in English, plus equivalent five Bangla routes. Contact is a separate page in each language.
+- English pages use English UI and copy only. Bangla pages use Bangla-script UI and copy only, except proper project/brand names and unavoidable technical identifiers.
+- Every route has a language switch to its equivalent page, correct document language, canonical URL and reciprocal hreflang alternates.
+- The primary presenter is the owner's realistic personal 3D Digital Twin, based on owner-provided photographs. The fictional JAZARI robot/mascot is cancelled.
 - **Zero paid services:** no credits, paid APIs, subscriptions, premium plugins/assets, hosted paid GPU or GPU rental. Check actual free entitlement before any external operation; stop if payment is required.
 - Blender is the primary 3D authoring tool; Three.js/WebGL2 is the browser runtime; GSAP may choreograph camera/section motion.
 - Use real geometry, a genuine rig, named animation clips and validated GLB. Do not substitute a static portrait, stock avatar, CSS-only figure or photo plane.
-- The five-section foundation is implemented; verify changes at desktop, tablet and mobile widths, including reduced motion and the no-WebGL fallback.
-- Exactly five single-page sections: Home, About, Projects, Services, Contact.
-- Exactly four portfolio projects, in this order: Ternux, ADT, DroidNux, Songjog.
-- LAI is excluded from the public portfolio.
+- Exactly four projects, in this order: Ternux, ADT, DroidNux, Songjog.
+- LAI is excluded from public portfolio content.
 - DroidNux is the primary current engineering focus; Songjog is the next business/product focus.
-- Include Office Administration & Business Operations as a concise professional capability, based on real experience, without overstating authority or credentials.
+- Include Office Administration & Business Operations as a concise professional capability, without overstating authority or credentials.
 - Include Windows and Linux computer support plus Android device support, distinct from Android app development.
 - Public contact channels are limited to GitHub, LinkedIn, Telegram, DEV Community, About.me, email and WhatsApp. Verify exact destinations before publishing.
 - Do not invent profile URLs, contact details, project capabilities, metrics, client claims, certifications, education or completion status.
-- Do not use or reconstruct any previous portfolio design, content, structure or implementation. This is a clean-slate build.
+- Do not reuse the previous portfolio design, content, structure or implementation as the visual concept. The current feature-branch foundation may be audited and selectively reused as engineering infrastructure; it is not a binding design reference.
 
 ## Execution and progress discipline
-- Inspect repository, project files, dependencies and deployment configuration before implementation.
+- Inspect the complete repository, project files, dependencies, tests, CI and deployment configuration before implementation.
 - Work in small, coherent milestones; continue autonomously through dependent steps when safe and within the user's authorization.
 - Ask only when an owner decision, missing private information or consequential ambiguity blocks correct work.
 - Keep `docs/PORTFOLIO_PROGRESS.md` current: milestone, status, changed paths, evidence, blockers, decisions needed and next action.
 - Mark a milestone verified only when its stated tests/checks have actually run and passed. Clearly distinguish not run, blocked, failed and passed.
-- Run appropriate tests, lint/build checks, link checks, accessibility checks and responsive/performance checks after changes.
-- Do not merge, publish externally, change DNS, alter account settings or perform destructive operations without required owner authorisation.
+- Run tests, lint/build checks, link checks, accessibility checks and responsive/performance checks after changes.
+- Do not merge PR #1, deploy to production, change DNS, alter account settings or publish externally without required owner authorisation.
 - Keep credentials, tokens, private contact data and secrets out of the repository.
 - Preserve semantic HTML, accessibility, keyboard operation, reduced-motion support and a functional non-WebGL fallback.
-- Prefer progressive enhancement: the page must remain readable and navigable if WebGL, 3D assets or animation fail.
+- Prefer progressive enhancement: pages must remain readable and navigable if WebGL, 3D assets or animation fail.
 - Keep implementation maintainable; avoid unnecessary frameworks and giant monolithic files.
 
 ## Source of truth
-The newest owner-approved direction in `docs/PORTFOLIO_DIRECTION_2027-01-01.md` overrides conflicting earlier documents. The master prompt remains authoritative for approved content and information architecture where not superseded. When repository evidence conflicts with an old progress note, inspect and record the discrepancy; do not blindly trust stale status.
+`docs/PORTFOLIO_DIRECTION_2027-01-01.md` is authoritative. Historical master prompts and old progress notes do not override it. When repository evidence conflicts with a progress note, inspect and record the discrepancy; do not blindly trust stale status.
 
-## Current implementation state — 2027-01-01
-
-- Implemented and verified: five-section Vite/TypeScript/Three.js site, procedural WebGL2 environment with custom shader and scroll choreography, responsive layout, keyboard/menu/reduced-motion behavior, no-WebGL fallback, content/SEO tests, ESLint, CI workflow, and 40/40 Playwright+axe checks at desktop/tablet/mobile. See `docs/QA_EVIDENCE_2027-01-01.md`.
-- Not implemented/blocked: personal Digital Twin mesh, rig, animation, GLB and integration. No owner reference photographs were found and Blender is not installed in the sandbox. Do not fabricate a likeness or substitute a fictional/stock human. See `docs/DIGITAL_TWIN_FREE_PIPELINE.md` and `assets-source/`.
-- Google Search Console verification token is not available; do not invent one. Production deployment has not been performed.
-- Release gates: do not merge PR #1; do not deploy to production; keep all work on `feat/immersive-portfolio-foundation`; no paid services.
+## Current implementation state — 2027-01-02 audit
+- Existing feature branch `feat/immersive-portfolio-foundation` contains a five-section single-page implementation, procedural Three.js environment, tests and CI. It is a reusable engineering baseline, not the approved final IA.
+- Existing branch is 19 commits ahead of `main`, PR #1 is open/draft, and the latest observed GitHub Actions run passed. No merge or deployment is authorised.
+- Current code and tests do not implement the required 10 bilingual routes. Existing tests explicitly assert the obsolete single-page structure and must be replaced.
+- The personal Digital Twin has no mesh, rig, animation or GLB. Owner reference photographs are not present in the public repository. Keep them private.
+- Google Search Console verification token is not available in repository evidence; do not invent one.
 
 ## Verification commands
-
 ```bash
 npm ci
 npm run typecheck
@@ -59,5 +59,4 @@ npm test
 npm run build
 npm run qa
 ```
-
-`npm run qa` requires Playwright Chromium (`npx playwright install chromium`) and writes a git-ignored `qa/report.json` and screenshots.
+Playwright Chromium must be installed before local browser QA. CI installs it with `npx playwright install --with-deps chromium`.
