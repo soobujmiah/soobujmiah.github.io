@@ -130,7 +130,7 @@ Do not add a sixth primary section. Do not split About, Projects or Services int
 
 **Headline:**
 
-# Meet My Maintainer.
+# An Independent Software and System Engineer.
 
 **Supporting copy:**
 
@@ -571,3 +571,23 @@ At each session close, write a durable handoff in `docs/PORTFOLIO_PROGRESS.md`:
 - next exact action.
 
 A new agent/session must be able to continue from repository files without relying on chat history. This master prompt and progress file are therefore mandatory project artifacts, not optional notes.
+
+
+---
+
+## 14. Mandatory 3D production specification — superseding implementation detail
+
+The detailed production requirements are maintained in **[docs/JAZARI_3D_PRODUCTION_SPEC.md](JAZARI_3D_PRODUCTION_SPEC.md)**. This specification is mandatory and is part of this master prompt. Read it completely before designing or implementing the character, environment, 3D assets, animation or cinematic motion.
+
+The 3D specification takes precedence over any vague or generic interpretation of “cinematic”, “immersive”, “robot”, “environment” or “animation” in earlier sections. In particular:
+- JAZARI must be a real, articulated humanoid 3D model with editable Blender source, rig and named animation clips.
+- The Engineering Nexus must be a real 3D environment built from meshes, materials, lighting and depth layers.
+- The browser experience must use actual Three.js/WebGL2 rendering and purposeful GLSL effects, with camera choreography and scroll timelines.
+- GSAP/ScrollTrigger is the preferred choreography layer when compatible with the audited architecture; optional tools must not become unnecessary dependencies.
+- The repository must contain source assets, optimized GLB exports, scripts, storyboards, fallback assets and a licence/provenance manifest.
+- A screenshot, CSS mockup, stock image or generic robot graphic does not satisfy the 3D acceptance criteria.
+- The experience must remain usable on Android/mobile through progressive enhancement, adaptive quality, touch controls, reduced-motion support and a non-WebGL fallback.
+
+The Home headline must use the professional identity **“An Independent Software and System Engineer”**. JAZARI introduces and guides the visitor; do not describe the human engineer as JAZARI's “maintainer” in the primary hero headline.
+
+The initial repository audit is recorded in [docs/PORTFOLIO_AUDIT_2027-01-01.md](PORTFOLIO_AUDIT_2027-01-01.md). Its findings are a dated baseline and must be refreshed before implementation.
