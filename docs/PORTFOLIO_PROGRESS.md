@@ -16,7 +16,7 @@
 | M3 — Digital Twin | **Blocked** | No owner reference photographs and no Blender in the sandbox. Pipeline, intake checklist, storyboard and export/GLB helpers were added; no mesh, rig, animation, GLB or integration exists. |
 | M4 — Content | Complete and verified | Four projects, seven service categories, Android app development distinct from device support, no fabricated credentials or placeholders. Public URLs checked HTTP 200 during the session. |
 | M5 — Quality assurance | Complete for feasible checks | `npm ci`, typecheck, ESLint, 20/20 Vitest tests, production build and 40/40 Playwright+axe checks pass. Real-device, Lighthouse and a valid-GLB validation remain outstanding. |
-| M6 — Documentation and release readiness | Documentation complete; PR description update pending | README, AGENTS, docs map, asset manifest, Digital Twin pipeline, progress and QA evidence updated. PR #1 remains open/unmerged; no deploy. |
+| M6 — Documentation and release readiness | Documentation complete; PR description updated | README, AGENTS, docs map, asset manifest, Digital Twin pipeline, progress and QA evidence updated. PR #1 is open/draft and its description now records actual implementation, verification evidence and blockers. No merge and no deploy. |
 | M7 — Production deployment | Not started / not permitted | No deployment, DNS, account setting or Search Console verification change was made. |
 
 ## Current state
