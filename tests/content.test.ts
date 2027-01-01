@@ -39,11 +39,13 @@ describe('bilingual route architecture', () => {
 
   it('uses reciprocal English and Bangla alternate routes in the generator', () => {
     const generator = readFileSync(resolve(process.cwd(), 'scripts/generate-pages.mjs'), 'utf8');
-    expect(generator).toContain('hreflang="en"');
-    expect(generator).toContain('hreflang="bn"');
-    expect(generator).toContain('hreflang="x-default"');
+    const renderer = readFileSync(resolve(process.cwd(), 'scripts/render-route.mjs'), 'utf8');
+    const routeImplementation = `${generator}\\n${renderer}`;
+    expect(routeImplementation).toContain('hreflang="en"');
+    expect(routeImplementation).toContain('hreflang="bn"');
+    expect(routeImplementation).toContain('hreflang="x-default"');
     expect(generator).toContain('sitemap.xml');
-    expect(generator).toContain('canonical');
+    expect(routeImplementation).toContain('canonical');
   });
 });
 
