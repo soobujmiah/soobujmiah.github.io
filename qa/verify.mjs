@@ -61,7 +61,7 @@ try {
     if (key === 'services') check(`seven services ${path}`, state.serviceCount === 7, `count=${state.serviceCount}`);
     if (key === 'contact') check(`seven contact channels ${path}`, state.channelCount === 7, `count=${state.channelCount}`);
     const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
-    check(`axe accessibility ${path}`, axe.violations.length === 0, JSON.stringify(axe.violations.map(({ id, impact, nodes }) => ({ id, impact, nodes: nodes.length }))));
+    check(`axe accessibility ${path}`, axe.violations.length === 0, JSON.stringify(axe.violations.map(({ id, impact, nodes }) => ({ id, impact, nodes: nodes.map((node) => ({ target: node.target, summary: node.failureSummary })) }))));
     check(`no runtime errors ${path}`, errors.length === 0, errors.join(' | '));
     if (path === '/') await page.screenshot({ path: 'qa/screenshots/home-mobile.png' });
     if (path === '/bn/') await page.screenshot({ path: 'qa/screenshots/home-bangla-mobile.png' });
