@@ -21,7 +21,7 @@ Language integrity is mandatory: English routes use English UI/copy; Bangla rout
 - Default branch: `main`.
 - Active implementation branch: `feat/immersive-portfolio-foundation`.
 - Draft PR #1 is open and unmerged.
-- The branch contains ten statically generated bilingual routes. GitHub Actions run 53197797147 passed the current route, content, build and browser QA checks (97/97).
+- The branch contains ten statically generated bilingual routes. GitHub Actions run 53198915387 passed typecheck, lint, 11 tests, production build and 107/107 browser QA checks, including all ten direct Vite development routes.
 - The procedural Three.js/WebGL2 environment is reusable engineering infrastructure. It is not a personal Digital Twin.
 - The personal Digital Twin is not built; no model, rig, animation or GLB is present.
 - Route-specific SEO metadata and a ten-route hreflang sitemap are generated during build. No production deployment or Search Console verification change has been made.
@@ -38,7 +38,7 @@ Public contact channels are limited to GitHub, LinkedIn, Telegram, DEV Community
 
 ## Technology and budget policy
 
-Current stack: Vite, TypeScript, Three.js/WebGL2, GSAP, Vitest, Playwright, axe-core and ESLint. Bilingual page content lives in `scripts/page-data.mjs`; `scripts/generate-pages.mjs` emits static route HTML and the sitemap.
+Current stack: Vite, TypeScript, Three.js/WebGL2, GSAP, Vitest, Playwright, axe-core and ESLint. Bilingual page content lives in `scripts/page-data.mjs`; `scripts/render-route.mjs` is shared by the Vite development middleware and `scripts/generate-pages.mjs`, which emits static route HTML and the sitemap.
 
 **Zero paid services:** no paid APIs, generation credits, subscriptions, paid assets/plugins, hosted GPU services or GPU rental. Raw personal reference photographs must remain private and must never be committed to this public repository.
 
