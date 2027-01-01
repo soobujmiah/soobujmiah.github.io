@@ -39,7 +39,7 @@ try {
     const pageData = pages.find((item) => item[locale] === path);
     const index = locale === 'bn' ? 1 : 0;
     const actualLang = html.match(/<html lang="([^"]+)">/)?.[1] ?? 'missing';
-    const actualHeading = html.match(/<h1>([\\s\\S]*?)<\\/h1>/)?.[1] ?? 'missing';
+    const actualHeading = html.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? 'missing';
     check(`Vite development direct route ${path}`, response.status === 200 && actualLang === locale && actualHeading === pageData.heading[index], `status=${response.status}, lang=${actualLang}, heading=${actualHeading}`);
   }
 
