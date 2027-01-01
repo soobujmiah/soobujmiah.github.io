@@ -1,16 +1,12 @@
-# Portfolio Project Documentation
+# Portfolio Documentation
 
-This directory is the persistent working record for the clean-slate JAZARI portfolio.
+## Current source of truth
+- [Portfolio Direction — Personal Digital Twin & Free-Only Build](PORTFOLIO_DIRECTION_2027-01-01.md) — newest owner-approved direction; supersedes fictional JAZARI and all paid-service paths.
+- [Digital Twin Free Pipeline](DIGITAL_TWIN_FREE_PIPELINE.md) — open-source reconstruction and modelling milestones.
+- [Asset Manifest](ASSET_MANIFEST.md) — provenance, licence and status of source/runtime assets.
+- [Portfolio Progress](PORTFOLIO_PROGRESS.md) — current milestones, evidence, blockers and next action.
 
-| File | Purpose | Update rule |
-|---|---|---|
-| [PORTFOLIO_MASTER_PROMPT.md](PORTFOLIO_MASTER_PROMPT.md) | Canonical creative direction, complete content, architecture, implementation requirements and acceptance criteria | Change only when the owner approves a durable direction change |
-| [PORTFOLIO_PROGRESS.md](PORTFOLIO_PROGRESS.md) | Current milestone, implementation status, evidence, blockers and next actions | Update during every work session |
-| [PORTFOLIO_AUDIT_2027-01-01.md](PORTFOLIO_AUDIT_2027-01-01.md) | Evidence-based initial repository audit and current gaps | Refresh when repository state changes |
-| [JAZARI_3D_PRODUCTION_SPEC.md](JAZARI_3D_PRODUCTION_SPEC.md) | Detailed character, Blender, environment, mesh, rig, animation, WebGL, shader and cinematic pipeline | Follow during design and implementation; owner-approved changes only |
-| [README.md](README.md) | This documentation index | Update when documentation structure changes |
-
-Repository-level [AGENTS.md](../AGENTS.md) instructs every coding agent to read these documents before work.
-
-## Session handoff contract
-At session start, read `AGENTS.md`, this index, the master prompt and progress file. Inspect the actual repository state before acting. At session end, update progress with exact paths, commands, test outcomes and the next actionable step. Do not claim completion without evidence.
+## Historical / supporting documents
+- [Portfolio Master Prompt](PORTFOLIO_MASTER_PROMPT.md) — approved professional content and structure; apply the newer direction document where they conflict.
+- [Initial Repository Audit](PORTFOLIO_AUDIT_2027-01-01.md) — baseline audit of the documentation-only repository.
+- [JAZARI 3D Production Spec](JAZARI_3D_PRODUCTION_SPEC.md) — historical concept specification; fictional JAZARI character is cancelled and this document must not be used to create a robot.
