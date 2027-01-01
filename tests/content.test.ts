@@ -66,7 +66,7 @@ describe('approved public content', () => {
     expect(serviceDescriptions).toHaveLength(7);
     for (const [english, bangla] of serviceDescriptions) {
       expect(english.length).toBeGreaterThan(40);
-      expect(bangla).toMatch(/[\\u0980-\\u09FF]/);
+      expect(bangla).toMatch(/[ঀ-৿]/);
       expect(bangla.length).toBeGreaterThan(40);
     }
   });
