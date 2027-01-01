@@ -3,77 +3,644 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#07100e" />
-    <meta name="description" content="Sobuj Miah — An Independent Software and System Engineer. Practical software, Android, AI and systems engineering." />
+    <title>Sobuj Miah — An Independent Software and System Engineer</title>
+    <meta
+      name="description"
+      content="Sobuj Miah is an independent software and system engineer based in Bangladesh. Practical work across Android, software systems, AI, Linux and digital operations."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Sobuj Miah — Independent Software and System Engineer" />
-    <meta property="og:description" content="Exploring systems. Building practical technology. Documenting what works." />
+    <meta property="og:site_name" content="Sobuj Miah" />
+    <meta property="og:title" content="Sobuj Miah — An Independent Software and System Engineer" />
+    <meta
+      property="og:description"
+      content="Exploring systems. Building practical technology. Documenting what works."
+    />
+    <meta property="og:url" content="https://soobujmiah.github.io/" />
+    <meta property="og:image" content="https://soobujmiah.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sobuj Miah — An Independent Software and System Engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sobuj Miah — An Independent Software and System Engineer" />
+    <meta
+      name="twitter:description"
+      content="Exploring systems. Building practical technology. Documenting what works."
+    />
+    <meta name="twitter:image" content="https://soobujmiah.github.io/og-image.png" />
     <link rel="canonical" href="https://soobujmiah.github.io/" />
-    <title>Sobuj Miah — Independent Software and System Engineer</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sobuj Miah",
+        "jobTitle": "An Independent Software and System Engineer",
+        "description": "Independent software and system engineer working across Android, software systems, AI, Linux and digital operations.",
+        "email": "mailto:soobujmiah@gmail.com",
+        "sameAs": [
+          "https://github.com/soobujmiah",
+          "https://linkedin.com/in/soobujmiah",
+          "https://t.me/soobujmiah",
+          "https://dev.to/soobujmiah",
+          "https://about.me/soobujmiah"
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
     <div class="site-shell">
       <header class="topbar">
-        <a class="wordmark" href="#home" aria-label="Sobuj Miah home"><span class="wordmark-mark">S<span>.</span></span><span class="wordmark-name">SOBUJ MIAH</span></a>
-        <nav class="primary-nav" aria-label="Primary navigation">
-          <a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        <a class="wordmark" href="#home" aria-label="S. SOBUJ MIAH — home">
+          <span class="wordmark-mark">S<span>.</span></span>
+          <span class="wordmark-name">SOBUJ MIAH</span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
         </nav>
-        <a class="topbar-contact" href="#contact">Start a conversation <span>↗</span></a>
-        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+
+        <div class="topbar-actions">
+          <a class="topbar-contact" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <span aria-hidden="true"></span><span aria-hidden="true"></span>
+          </button>
+        </div>
       </header>
-      <main id="main">
-        <div class="hero-scene" aria-hidden="true"><canvas id="world-canvas"></canvas><div class="scene-vignette"></div><div class="scene-horizon"></div></div>
+
+      <main id="main" tabindex="-1">
+        <div class="world-layer" aria-hidden="true">
+          <canvas id="world-canvas"></canvas>
+          <div class="scene-loader" id="scene-loader">
+            <span class="loader-mark"></span>
+            <span class="loader-label">Initializing the Engineering Nexus</span>
+          </div>
+          <div class="scene-fallback" id="scene-fallback">
+            <span class="fallback-ring"></span>
+            <span class="fallback-copy">The Engineering Nexus</span>
+          </div>
+        </div>
+
         <section class="hero section" id="home" aria-labelledby="hero-title">
+          <div class="hero-scrim" aria-hidden="true"></div>
+
           <div class="hero-copy">
-            <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT ENGINEERING PRACTICE <span class="eyebrow-index">01 / 05</span></p>
-            <h1 id="hero-title">An Independent<br/><em>Software and</em><br/>System Engineer<span class="title-period">.</span></h1>
-            <p class="hero-intro">I’m Sobuj Miah. I explore practical problems across software, Android, AI and computing systems — then build, test and document solutions that work.</p>
-            <div class="hero-actions"><a class="button button-primary" href="#about">Explore my approach <span>↗</span></a><a class="text-link" href="#projects">Discover the work <span>↓</span></a></div>
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Independent engineering practice</span>
+              <span class="eyebrow-index">01 / 05</span>
+            </p>
+
+            <h1 id="hero-title">
+              An Independent<br />
+              <em>Software and</em><br />
+              System Engineer<span class="title-period" aria-hidden="true">.</span>
+            </h1>
+
+            <div class="identity-reveal">
+              <p class="identity-name">Sobuj Miah</p>
+              <p class="identity-role">An Independent Software and System Engineer</p>
+              <p class="identity-line" aria-hidden="true"></p>
+            </div>
+
+            <p class="hero-intro">
+              I explore practical problems across software, Android, AI and computing systems —
+              then build, test and document solutions that hold up.
+            </p>
+            <p class="hero-micro">Exploring systems. Building practical technology. Documenting what works.</p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">
+                Explore the Engineering Universe <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="#about">
+                Meet the Maintainer <span aria-hidden="true">↓</span>
+              </a>
+            </div>
           </div>
-          <div class="hero-side-note"><span>FIELD NOTES / 2027</span><span>SOFTWARE · SYSTEMS · PRACTICE</span></div>
-          <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>INDEPENDENT ENGINEERING / 2027</span></div>
-          <div class="scene-label"><span class="scene-label-line"></span><span>THE ENGINEERING NEXUS</span></div>
+
+          <div class="hero-side-note" aria-hidden="true">
+            <span>Field notes / 2027</span>
+            <span>Software · Systems · Practice</span>
+          </div>
+
+          <div class="hero-bottom">
+            <span>Scroll to explore</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+            <span>Independent engineering / 2027</span>
+            <button class="motion-toggle" type="button" aria-pressed="false">
+              <span class="motion-icon" aria-hidden="true"></span>
+              <span class="motion-label">Pause 3D motion</span>
+            </button>
+          </div>
+
+          <div class="scene-label" aria-hidden="true">
+            <span class="scene-label-line"></span>
+            <span>The Engineering Nexus</span>
+          </div>
+
+          <p class="hero-stage-note">A full-body digital double is in development. The environment below is the current visual layer.</p>
         </section>
+
         <section class="about section content-section" id="about" aria-labelledby="about-title">
-          <div class="section-index"><span>02</span><span>THE PERSON BEHIND THE SYSTEMS</span></div>
+          <div class="section-index">
+            <span>02</span>
+            <span>The person behind the systems</span>
+          </div>
+
           <div class="about-layout">
-            <div class="section-heading"><p class="eyebrow">ABOUT / THE MAINTAINER</p><h2 id="about-title">Technology is useful<br/>when it <em>solves something.</em></h2></div>
-            <div class="about-copy"><p class="lead">I am Sobuj Miah, an independent software and system engineer based in Bangladesh.</p><p>My work moves between practical software development, Android computing, AI experimentation, Linux environments and digital operations. I learn by working close to the system: understanding constraints, testing assumptions and documenting what holds up.</p><p>Alongside technical work, I bring practical experience in office administration and day-to-day operational coordination — including documentation, records, communication and workflow support.</p><div class="principle"><span>ENGINEERING PRINCIPLE</span><blockquote>Understand the real problem. Respect the constraints. Build something dependable.</blockquote></div></div>
+            <div class="section-heading">
+              <p class="eyebrow">About / the maintainer</p>
+              <h2 id="about-title">
+                Behind the Systems,<br />
+                There Is a <em>Human.</em>
+              </h2>
+            </div>
+
+            <div class="about-copy">
+              <p class="lead">
+                I am Sobuj Miah, an independent software and system engineer based in Bangladesh.
+                I work across practical software development, Android computing, AI experimentation,
+                Linux environments and digital operations.
+              </p>
+              <p>
+                My approach is grounded in hands-on learning: understand the real problem, respect
+                the system's constraints, build a maintainable solution, test it, resolve failures,
+                verify the result and document the process so it can be reproduced.
+              </p>
+              <p>
+                A self-directed, hands-on learner focused on understanding systems deeply and turning
+                practical requirements into dependable solutions.
+              </p>
+              <p>
+                Alongside technical work, I have practical experience in office administration and
+                day-to-day operational coordination, including documentation, records, communication
+                and workflow support.
+              </p>
+
+              <div class="principle">
+                <span>Engineering principle</span>
+                <blockquote>
+                  Technology should solve real problems. Good engineering respects constraints, protects
+                  user data, records evidence and makes useful results reproducible.
+                </blockquote>
+              </div>
+
+              <div class="about-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <p>
+                  <strong>Digital double.</strong> A full-body model based on owner-supplied references is
+                  in development. The 3D environment is the current visual layer; no likeness is claimed
+                  until an approved model is integrated and reviewed.
+                </p>
+              </div>
+            </div>
           </div>
-          <div class="method-strip"><div class="method-intro"><span>MY WORKING METHOD</span><p>Seven deliberate stages.<br/>No skipped evidence.</p></div><ol class="method-list"><li><b>01</b><span>Understand</span></li><li><b>02</b><span>Architect</span></li><li><b>03</b><span>Build</span></li><li><b>04</b><span>Test</span></li><li><b>05</b><span>Diagnose<br/>& Resolve</span></li><li><b>06</b><span>Verify</span></li><li><b>07</b><span>Document</span></li></ol></div>
+
+          <div class="domains" aria-label="Professional domains">
+            <p class="domains-label">Professional domains</p>
+            <ul>
+              <li>Android engineering and device ecosystems</li>
+              <li>Software architecture and development tooling</li>
+              <li>Local AI, LLM experimentation and automation</li>
+              <li>Linux, ARM64 and cross-platform computer environments</li>
+              <li>Web and digital solutions</li>
+              <li>Office administration and operational coordination</li>
+            </ul>
+          </div>
+
+          <div class="method-strip">
+            <div class="method-intro">
+              <span>My working method</span>
+              <p>Seven deliberate stages.<br />No skipped evidence.</p>
+            </div>
+            <ol class="method-list">
+              <li>
+                <b>01</b>
+                <span><strong>Understand</strong><br />Problem, requirements, context and constraints.</span>
+              </li>
+              <li>
+                <b>02</b>
+                <span><strong>Architect</strong><br />System boundaries, architecture and strategy.</span>
+              </li>
+              <li>
+                <b>03</b>
+                <span><strong>Build</strong><br />Implement in small, coherent changes.</span>
+              </li>
+              <li>
+                <b>04</b>
+                <span><strong>Test</strong><br />Run relevant tests; find failures and regressions.</span>
+              </li>
+              <li>
+                <b>05</b>
+                <span><strong>Diagnose &amp; Resolve</strong><br />Find root causes; correct identified problems.</span>
+              </li>
+              <li>
+                <b>06</b>
+                <span><strong>Verify</strong><br />Confirm acceptance criteria with repeatable checks.</span>
+              </li>
+              <li>
+                <b>07</b>
+                <span><strong>Document</strong><br />Record decisions, commands, results and procedures.</span>
+              </li>
+            </ol>
+          </div>
         </section>
+
         <section class="projects section content-section" id="projects" aria-labelledby="projects-title">
-          <div class="section-index"><span>03</span><span>SELECTED ENGINEERING WORK</span></div>
-          <div class="projects-heading"><div><p class="eyebrow">PROJECTS / THE ENGINEERING UNIVERSE</p><h2 id="projects-title">Ideas become<br/><em>working systems.</em></h2></div><p class="projects-intro">A progression through Android-centred computing, development tooling, integrated systems and practical business software.</p></div>
+          <div class="section-index">
+            <span>03</span>
+            <span>Selected engineering work</span>
+          </div>
+
+          <div class="projects-heading">
+            <div>
+              <p class="eyebrow">Projects / the engineering universe</p>
+              <h2 id="projects-title">
+                Ideas Become<br />
+                <em>Systems.</em>
+              </h2>
+            </div>
+            <p class="projects-intro">
+              Each project grows from a practical need. Together, they reflect an evolving journey from
+              Android-based computing to development tooling, integrated Android systems and business
+              software.
+            </p>
+          </div>
+
           <div class="project-list">
-            <article class="project-row"><div class="project-number">01 <span>—</span></div><div class="project-main"><h3>TERNUX</h3><p class="project-subtitle">From Android to a Linux workstation.</p><p>Exploring Linux tools and development workflows inside an Android-centred environment, with Termux, PRoot and Debian/ARM64 at its foundation.</p><div class="tag-list"><span>ANDROID COMPUTING</span><span>LINUX</span><span>DEVELOPMENT ENVIRONMENTS</span></div></div><a class="project-link" href="https://github.com/soobujmiah/ternux" target="_blank" rel="noreferrer" aria-label="Open Ternux repository">↗</a></article>
-            <article class="project-row"><div class="project-number">02 <span>—</span></div><div class="project-main"><h3>ADT</h3><p class="project-subtitle">Building Android software, on Android.</p><p>An Android development toolchain direction shaped around ARM64 and practical build, device and development workflows.</p><div class="tag-list"><span>ANDROID TOOLING</span><span>ARM64</span><span>BUILD WORKFLOWS</span></div></div><a class="project-link" href="https://github.com/soobujmiah/adt" target="_blank" rel="noreferrer" aria-label="Open ADT repository">↗</a></article>
-            <article class="project-row project-featured"><div class="project-number">03 <span>—</span><small>PRIMARY FOCUS</small></div><div class="project-main"><h3>DroidNux</h3><p class="project-subtitle">A computing environment built around Android.</p><p>An evolving Android computing environment bringing together local AI, development tools, assistants, automation and practical system utilities.</p><div class="tag-list"><span>ANDROID SYSTEMS</span><span>LOCAL AI</span><span>RUNTIME ENGINEERING</span></div></div><a class="project-link" href="https://github.com/soobujmiah/droidnux" target="_blank" rel="noreferrer" aria-label="Open DroidNux repository">↗</a></article>
-            <article class="project-row"><div class="project-number">04 <span>—</span></div><div class="project-main"><h3>SONGJOG</h3><p class="project-subtitle">Connecting business operations through software.</p><p>A business software initiative focused on accessible, structured digital workflows for everyday operations.</p><div class="tag-list"><span>BUSINESS SOFTWARE</span><span>WORKFLOWS</span><span>BANGLA-FIRST UX</span></div></div><a class="project-link" href="https://github.com/soobujmiah/songjog" target="_blank" rel="noreferrer" aria-label="Open Songjog repository">↗</a></article>
+            <article class="project-row" data-project="ternux">
+              <div class="project-number">
+                <span>01</span>
+                <small>Historical</small>
+              </div>
+              <div class="project-main">
+                <div class="project-title-line">
+                  <h3>Ternux</h3>
+                  <span class="status-pill"><span aria-hidden="true"></span>Implemented</span>
+                </div>
+                <h4>From Android to a Linux Workstation.</h4>
+                <p>
+                  My engineering journey is rooted in Android. As development requirements grew, I needed
+                  Linux tools and a more capable computing environment. Exploring Termux, PRoot and
+                  Linux-based workflows led to Ternux — an effort to make practical Linux and development
+                  environments usable within an Android-centred workflow.
+                </p>
+                <div class="tag-list">
+                  <span>Android-based computing</span>
+                  <span>Termux</span>
+                  <span>PRoot</span>
+                  <span>Linux userlands</span>
+                  <span>Debian / ARM64</span>
+                </div>
+                <dl class="project-meta">
+                  <div><dt>Status</dt><dd>Implemented · active</dd></div>
+                  <div><dt>Technology</dt><dd>Termux, PRoot, Xfce via Termux:X11, GTK/TUI/browser control</dd></div>
+                  <div><dt>Repository</dt><dd><a href="https://github.com/soobujmiah/ternux" target="_blank" rel="noreferrer">github.com/soobujmiah/ternux <span aria-hidden="true">↗</span></a></dd></div>
+                </dl>
+              </div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/soobujmiah/ternux" target="_blank" rel="noreferrer" aria-label="Open the Ternux repository">↗</a>
+                <button class="focus-button" type="button" data-focus-project="ternux" aria-pressed="false">Focus in 3D</button>
+              </div>
+              <details class="project-details">
+                <summary>Verified capabilities &amp; limitations</summary>
+                <ul>
+                  <li>No-root Termux host with four maintained Linux guest profiles: Debian, Ubuntu, Kali and Alpine.</li>
+                  <li>Xfce desktop through Termux:X11, with native GTK, terminal UI and loopback browser control sharing one command surface.</li>
+                  <li>Graphics routes include Zink/Turnip, VirGL and software rendering; availability varies by device and configuration.</li>
+                  <li>Pinned, resumable installer; base install needs roughly 4–4.6 GB of storage.</li>
+                  <li>The stable Termux APT channel is unavailable, so the supported route is the pinned source installer.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project-row" data-project="adt">
+              <div class="project-number">
+                <span>02</span>
+                <small>Historical</small>
+              </div>
+              <div class="project-main">
+                <div class="project-title-line">
+                  <h3>ADT</h3>
+                  <span class="status-pill"><span aria-hidden="true"></span>Implemented</span>
+                </div>
+                <h4>Building Android Software, On Android.</h4>
+                <p>
+                  As the Android-based development environment evolved, I needed practical tools to build
+                  and manage Android software within that environment. This need led to ADT — an Android
+                  development toolchain shaped around ARM64 and practical Android development workflows.
+                </p>
+                <div class="tag-list">
+                  <span>Android tooling</span>
+                  <span>ARM64</span>
+                  <span>Build workflows</span>
+                  <span>ADB</span>
+                </div>
+                <dl class="project-meta">
+                  <div><dt>Status</dt><dd>Implemented · device-verified</dd></div>
+                  <div><dt>Technology</dt><dd>Native aarch64 build-tools/platform-tools from AOSP; signing, ADB and APK pipeline</dd></div>
+                  <div><dt>Repository</dt><dd><a href="https://github.com/soobujmiah/adt" target="_blank" rel="noreferrer">github.com/soobujmiah/adt <span aria-hidden="true">↗</span></a></dd></div>
+                </dl>
+              </div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/soobujmiah/adt" target="_blank" rel="noreferrer" aria-label="Open the ADT repository">↗</a>
+                <button class="focus-button" type="button" data-focus-project="adt" aria-pressed="false">Focus in 3D</button>
+              </div>
+              <details class="project-details">
+                <summary>Verified capabilities &amp; limitations</summary>
+                <ul>
+                  <li>Release v37.0.0 with offline-installable, verified artifacts for native ARM64 build and platform tools.</li>
+                  <li>End-to-end APK pipeline — package, sign, install via ADB, select the ARM64 ABI and execute native code — verified on a Redmi Turbo 4 Pro running Android 16 / API 36.</li>
+                  <li>Build-tools 35.0.2, 36.0.0 and 37.0.0 have tracked artifact and execution evidence; platform-tools 35.0.2 was used in device validation.</li>
+                  <li>The bundled x86_64 NDK host compiler does not execute under PRoot; ADT ships shims and uses Termux Clang for Android-targeted native builds.</li>
+                  <li>Network access is required for cmdline-tools and Android platforms; build-tools and platform-tools install offline.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project-row project-featured" data-project="droidnux">
+              <div class="project-number">
+                <span>03</span>
+                <small>Primary focus</small>
+              </div>
+              <div class="project-main">
+                <div class="project-title-line">
+                  <h3>DroidNux</h3>
+                  <span class="status-pill status-pill--active"><span aria-hidden="true"></span>In Progress</span>
+                </div>
+                <h4>A Computing Environment Built Around Android.</h4>
+                <p>
+                  DroidNux represents the next evolution of my Android engineering journey. The long-term
+                  direction is an integrated Android computing environment bringing together local AI,
+                  assistants, agents, development tools, hosting capabilities and practical system
+                  utilities.
+                </p>
+                <div class="tag-list">
+                  <span>Android workstation</span>
+                  <span>Local AI / LLM runtime</span>
+                  <span>Assistant</span>
+                  <span>Agent orchestration</span>
+                  <span>Development tooling</span>
+                </div>
+                <dl class="project-meta">
+                  <div><dt>Status</dt><dd>In Progress · primary current focus</dd></div>
+                  <div><dt>Technology</dt><dd>Kotlin / Jetpack Compose, native Android sandbox, llama.cpp CPU inference, agent policy broker</dd></div>
+                  <div><dt>Repository</dt><dd><a href="https://github.com/soobujmiah/droidnux" target="_blank" rel="noreferrer">github.com/soobujmiah/droidnux <span aria-hidden="true">↗</span></a></dd></div>
+                </dl>
+              </div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/soobujmiah/droidnux" target="_blank" rel="noreferrer" aria-label="Open the DroidNux repository">↗</a>
+                <button class="focus-button" type="button" data-focus-project="droidnux" aria-pressed="false">Focus in 3D</button>
+              </div>
+              <details class="project-details">
+                <summary>Verified capabilities &amp; open gaps</summary>
+                <ul>
+                  <li>Offline-first native Android application with a capability broker, private workspace and opt-in networking.</li>
+                  <li>Pinned llama.cpp v1.2.0 CPU inference with user-supplied GGUF models, lexical hashing and neural embeddings.</li>
+                  <li>211-feature catalog, with 39 features historically verified on a Redmi Turbo 4 Pro running Android 16.</li>
+                  <li>Core, Robolectric, lint and APK checks pass in recent CI; emulator instrumentation runs are evidence-only, not device qualification.</li>
+                  <li>Security validation remains open, including legacy plaintext remote credentials and real Keystore/DataStore execution.</li>
+                  <li>Vision/OCR, speech/audio, image/multimodal, NPU execution, Linux desktop/guest GUI and hosting are not started; GPU LLM parity and speed remain open.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project-row" data-project="songjog">
+              <div class="project-number">
+                <span>04</span>
+                <small>Next focus</small>
+              </div>
+              <div class="project-main">
+                <div class="project-title-line">
+                  <h3>Songjog</h3>
+                  <span class="status-pill"><span aria-hidden="true"></span>In Progress</span>
+                </div>
+                <h4>Connecting Business Operations Through Software.</h4>
+                <p>
+                  Songjog is a business software initiative focused on practical digital operations,
+                  helping organize everyday business activities through accessible and structured software
+                  experiences.
+                </p>
+                <div class="tag-list">
+                  <span>Business workflows</span>
+                  <span>Financial records</span>
+                  <span>Customer management</span>
+                  <span>Bengali-first UX</span>
+                </div>
+                <dl class="project-meta">
+                  <div><dt>Status</dt><dd>In Progress · foundation / Phase 1</dd></div>
+                  <div><dt>Technology</dt><dd>Android-first, Bengali-first business ledger and operations app (Owner Edition)</dd></div>
+                  <div><dt>Repository</dt><dd><a href="https://github.com/soobujmiah/songjog" target="_blank" rel="noreferrer">github.com/soobujmiah/songjog <span aria-hidden="true">↗</span></a></dd></div>
+                </dl>
+              </div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/soobujmiah/songjog" target="_blank" rel="noreferrer" aria-label="Open the Songjog repository">↗</a>
+                <button class="focus-button" type="button" data-focus-project="songjog" aria-pressed="false">Focus in 3D</button>
+              </div>
+              <details class="project-details">
+                <summary>Documented foundation &amp; scope</summary>
+                <ul>
+                  <li>Product foundation and implementation plan for an Owner Edition: fast daily entry, financial records, customer documents and private cost/margin data.</li>
+                  <li>Bengali-first and English-first are designed as mutually pure UI modes; user-entered business data is not treated as UI translation content.</li>
+                  <li>Posted financial records are corrected through auditable adjustments, returns and refunds rather than destructive deletion.</li>
+                  <li>Offline operation must remain useful within the configured entitlement policy.</li>
+                  <li>Multi-role, education, commerce and connected-backend capabilities are planned, not evidence of implemented functionality.</li>
+                </ul>
+              </details>
+            </article>
           </div>
-          <p class="evidence-note"><span>↗</span> Project descriptions communicate direction and focus. Implementation status is intentionally not overstated; consult each repository for current evidence.</p>
+
+          <p class="evidence-note">
+            <span aria-hidden="true">↗</span>
+            Project descriptions summarize public repository evidence recorded on 2027-01-01. Status labels are
+            deliberately limited to Implemented or In Progress; consult each repository for current evidence.
+          </p>
         </section>
+
         <section class="services section content-section" id="services" aria-labelledby="services-title">
-          <div class="section-index"><span>04</span><span>CAPABILITIES / PRACTICAL SUPPORT</span></div>
-          <div class="services-heading"><p class="eyebrow">SERVICES / WHAT I CAN HELP BUILD</p><h2 id="services-title">From a technical<br/>problem to a <em>clear next step.</em></h2><p>Practical support across software, computing environments and digital operations. Scope is defined around the actual requirement.</p></div>
+          <div class="section-index">
+            <span>04</span>
+            <span>Capabilities / practical support</span>
+          </div>
+
+          <div class="services-heading">
+            <p class="eyebrow">Services / what I can help build</p>
+            <h2 id="services-title">
+              Engineering Ideas Into<br />
+              <em>Practical Solutions.</em>
+            </h2>
+            <p>
+              I work across software, computing environments and practical digital operations. The right
+              solution depends on the problem, the platform and the environment in which it must work.
+            </p>
+          </div>
+
           <div class="service-grid">
-            <article><span>01 / SOFTWARE</span><h3>Software & Web Development</h3><p>Websites, application interfaces, practical automation and maintainable software features.</p></article>
-            <article><span>02 / ANDROID</span><h3>Android Development</h3><p>Android application engineering, build workflows, device integration and development tooling.</p></article>
-            <article><span>03 / AI SYSTEMS</span><h3>Local AI & LLM Integration</h3><p>Local model experimentation, inference workflows, AI-assisted tools and system integration.</p></article>
-            <article><span>04 / COMPUTING</span><h3>Linux & Development Environments</h3><p>Termux, Linux userlands, ARM64 workflows, shell tooling and developer environment setup.</p></article>
-            <article><span>05 / TECHNICAL SUPPORT</span><h3>Windows, Linux & Android Support</h3><p>Practical computer troubleshooting and Android device support, distinct from app development.</p></article>
-            <article><span>06 / DIGITAL OPERATIONS</span><h3>Office & Workflow Support</h3><p>Documentation, records organisation, operational coordination and practical workflow improvement.</p></article>
-            <article><span>07 / CONSULTING</span><h3>Technical Research & Planning</h3><p>Feasibility checks, architecture exploration, tool evaluation and evidence-led implementation planning.</p></article>
+            <article>
+              <span aria-hidden="true">01</span>
+              <h3>Android Software Development</h3>
+              <p>Android applications, mobile-first software, application architecture, device integration and maintainable development workflows.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">02</span>
+              <h3>Android Device Support &amp; Troubleshooting</h3>
+              <p>Practical support for Android phones and tablets: setup, configuration, performance and storage issues, connectivity, application problems, device troubleshooting, backup guidance and everyday technical assistance. Distinct from app development; no unauthorized unlocking, security-control bypass or unsupported hardware repair.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">03</span>
+              <h3>Computer &amp; Operating System Solutions</h3>
+              <p>Broad technical support across Windows and Linux: setup, configuration, software installation, drivers, development environments, common system troubleshooting, performance, networking basics and practical maintenance. Includes Linux and development environments. Not specialist hardware repair, enterprise infrastructure or certification claims.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">04</span>
+              <h3>Web Development &amp; Digital Solutions</h3>
+              <p>Responsive websites, landing pages, business websites, frontend development, content structure, website maintenance and practical digital presence solutions.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">05</span>
+              <h3>AI &amp; Automation Systems</h3>
+              <p>AI integration, local AI experimentation, LLM-based workflows, task automation and privacy-conscious system design. Experimental work is scoped explicitly and kept separate from production-ready claims.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">06</span>
+              <h3>Office Administration &amp; Business Operations</h3>
+              <p>Practical administrative and operational support: documentation, record organization, communication coordination, office workflow improvement and routine process organization. A concise capability grounded in real work, not an inflated management credential.</p>
+            </article>
+            <article>
+              <span aria-hidden="true">07</span>
+              <h3>Technical Consultation &amp; Support</h3>
+              <p>Technology selection, software and system troubleshooting, setup guidance, technical assessment and practical problem-solving.</p>
+            </article>
+          </div>
+
+          <div class="services-cta">
+            <p>Have a requirement that fits one of these areas?</p>
+            <a class="button button-primary" href="#contact">Discuss a Project <span aria-hidden="true">↗</span></a>
           </div>
         </section>
+
         <section class="contact section content-section" id="contact" aria-labelledby="contact-title">
-          <div class="section-index"><span>05</span><span>OPEN A CONNECTION</span></div>
-          <div class="contact-layout"><div><p class="eyebrow">CONTACT / LET’S TALK</p><h2 id="contact-title">Have a real problem<br/>to <em>work through?</em></h2><p class="contact-copy">For software, systems, technical support or a practical collaboration, start with a clear description of what you need.</p><a class="button button-primary" href="https://github.com/soobujmiah" target="_blank" rel="noreferrer">Connect on GitHub <span>↗</span></a></div><div class="contact-aside"><span>PUBLIC PROFILE</span><a href="https://github.com/soobujmiah" target="_blank" rel="noreferrer">GitHub <b>↗</b></a><p>Additional contact destinations will be published after their exact URLs and public details are verified.</p></div></div>
-          <footer class="site-footer"><a class="footer-mark" href="#home">S<span>.</span></a><span>© 2027 SOBUJ MIAH</span><span>BUILT WITH INTENT · VERIFIED BY EVIDENCE</span><a href="#home">BACK TO TOP ↑</a></footer>
+          <div class="section-index">
+            <span>05</span>
+            <span>Open a connection</span>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-main">
+              <p class="eyebrow">Contact / let's talk</p>
+              <h2 id="contact-title">
+                Every Great System<br />
+                Begins With a <em>Conversation.</em>
+              </h2>
+              <p class="contact-copy">
+                Have an idea, a technical challenge or a project worth building? Let's connect, understand
+                the requirements and explore a practical way forward.
+              </p>
+              <div class="contact-actions">
+                <a class="button button-primary" href="mailto:soobujmiah@gmail.com">
+                  Start a Conversation <span aria-hidden="true">↗</span>
+                </a>
+                <a class="text-link" href="https://github.com/soobujmiah" target="_blank" rel="noreferrer">
+                  Explore My GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-channels" aria-labelledby="channels-title">
+              <p class="channels-label" id="channels-title">Public channels</p>
+              <ul>
+                <li>
+                  <a href="https://github.com/soobujmiah" target="_blank" rel="noreferrer">
+                    <span class="channel-name">GitHub</span>
+                    <span class="channel-handle">github.com/soobujmiah</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://linkedin.com/in/soobujmiah" target="_blank" rel="noreferrer">
+                    <span class="channel-name">LinkedIn</span>
+                    <span class="channel-handle">/in/soobujmiah</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://t.me/soobujmiah" target="_blank" rel="noreferrer">
+                    <span class="channel-name">Telegram</span>
+                    <span class="channel-handle">@soobujmiah</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://dev.to/soobujmiah" target="_blank" rel="noreferrer">
+                    <span class="channel-name">DEV Community</span>
+                    <span class="channel-handle">dev.to/soobujmiah</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://about.me/soobujmiah" target="_blank" rel="noreferrer">
+                    <span class="channel-name">About.me</span>
+                    <span class="channel-handle">about.me/soobujmiah</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:soobujmiah@gmail.com">
+                    <span class="channel-name">Email</span>
+                    <span class="channel-handle">soobujmiah@gmail.com</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://wa.me/8801617040846" target="_blank" rel="noreferrer">
+                    <span class="channel-name">WhatsApp</span>
+                    <span class="channel-handle">wa.me/8801617040846</span>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              </ul>
+              <p class="channels-note">
+                Public profiles and the published email only. No private phone numbers, addresses or
+                employer data are published.
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-closing" aria-label="Closing statement">
+            <span>Built to explore.</span>
+            <span>Designed to connect.</span>
+            <span>Introducing the maintainer — Sobuj Miah.</span>
+          </div>
+
+          <footer class="site-footer">
+            <a class="footer-mark" href="#home">S<span>.</span></a>
+            <span>&copy; 2027 Sobuj Miah</span>
+            <span>Built with intent · Verified by evidence</span>
+            <a href="#home">Back to top ↑</a>
+          </footer>
         </section>
       </main>
     </div>
+
+    <noscript>
+      <p class="noscript">The 3D background needs JavaScript. All portfolio content, links and navigation remain available in this page.</p>
+    </noscript>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
