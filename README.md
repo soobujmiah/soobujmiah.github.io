@@ -21,7 +21,7 @@ Language integrity is mandatory: English routes use English UI/copy; Bangla rout
 - Default branch: `main`.
 - Active implementation branch: `feat/immersive-portfolio-foundation`.
 - Draft PR #1 is open and unmerged.
-- The branch now contains the first implementation of ten statically generated bilingual routes; CI validation is pending.
+- The branch contains ten statically generated bilingual routes. GitHub Actions run 53197797147 passed the current route, content, build and browser QA checks (97/97).
 - The procedural Three.js/WebGL2 environment is reusable engineering infrastructure. It is not a personal Digital Twin.
 - The personal Digital Twin is not built; no model, rig, animation or GLB is present.
 - Route-specific SEO metadata and a ten-route hreflang sitemap are generated during build. No production deployment or Search Console verification change has been made.
