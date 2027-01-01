@@ -1,9 +1,8 @@
 # Portfolio Progress
 
-**Active branch:** feat/immersive-portfolio-foundation
-**Last fully verified implementation head:** 1876f360a5c607f421fff08964d4984ac6dc13fb
-**Latest workflow-only revision:** e01d17b39a8af45ff620f500689adccb7db85fe6 — Node 24 action migration; CI pending
-**CI:** [Run 53198114910 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198114910)
+**Active branch:** `feat/immersive-portfolio-foundation`
+**Latest CI-verified code head:** `6f5adbee8621c47464533a411f89b963d76eca1c`
+**CI:** [Run 53198915387 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198915387)
 **Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, unmerged, draft.
 **Release boundary:** no merge, production deployment, DNS or account-setting changes.
 **Budget policy:** zero paid services, credits, subscriptions, paid assets or GPU rental.
@@ -13,60 +12,65 @@
 | Milestone | Status | Evidence / remaining work |
 |---|---|---|
 | M0 — Full repository audit | Complete for GitHub-visible repository state | Repository metadata, branches, PR, tree, source, dependencies, tests, CI, docs and asset pipeline inspected. See audit record. |
-| M1 — Policy and architecture reconciliation | Implemented | Current direction and agent policy specify five English + five Bangla pages, separate Contact pages, personal Digital Twin and zero-paid constraints. Historical JAZARI/single-page specs are superseded. |
-| M2 — 10-route static architecture | **CI verified** | Build generated all ten static HTML routes. Playwright returned HTTP 200 for every route and validated one H1, five navigation links and page metadata. |
-| M3 — Bilingual content and language integrity | Expanded first-pass content; CI verified | About copy now has multiple paragraphs and seven service categories have detailed English/Bangla descriptions. Project summaries and UI labels remain locale-specific. Native-language editorial review is still required. |
-| M4 — SEO and language alternates | **CI verified** | Ten canonical URLs, reciprocal en/bn/x-default alternates, route-specific title/description and a ten-entry sitemap were checked in browser QA. Search Console token remains unavailable; none was invented. |
-| M5 — Cinematic environment and interaction | Foundation retained; responsive QA passed | Existing procedural Three.js/WebGL2 environment is reused as a background layer. It is not represented as a Digital Twin. Browser QA passed responsive overflow checks at 390, 834 and 1440 px for the tested routes. Physical-device performance remains unmeasured. |
+| M1 — Policy and architecture reconciliation | Implemented | Current direction specifies five English + five Bangla pages, separate Contact pages, personal Digital Twin and zero-paid constraints. Historical JAZARI/single-page specs are superseded. |
+| M2 — Ten-route static and development architecture | **CI verified** | Build generated ten static HTML routes. Playwright returned HTTP 200 for every production route and every direct Vite development route, with correct locale and H1. |
+| M3 — Bilingual content and language integrity | First-pass content implemented; editorial review pending | Locale-specific copy, navigation, detailed seven-service descriptions, project summaries, skip link, menu labels and fallback text are present. A native-language editorial pass is still required. |
+| M4 — SEO and language alternates | **CI verified** | Ten canonical URLs, reciprocal `en`/`bn`/`x-default` alternates, route-specific title/description and a ten-entry sitemap were checked in browser QA. Search Console token remains unavailable; none was invented. |
+| M5 — Cinematic environment and interaction | Foundation retained; responsive QA passed | Existing procedural Three.js/WebGL2 environment is reused as a background layer. It is not represented as a Digital Twin. Headless responsive checks passed; physical-device performance remains unmeasured. |
 | M6 — Personal Digital Twin | Blocked on private references and modelling toolchain | No mesh, rig, animation or GLB exists. Request private reference photos only when modelling is ready; do not commit raw photos to this public repository. |
-| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53198114910 passed typecheck, lint, 11 Vitest tests, production build and 97/97 Playwright/axe checks. The workflow action-version migration is a subsequent workflow-only change and is awaiting its own CI run. |
+| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53198915387 passed typecheck, lint, 11 Vitest tests, production build and 107/107 Playwright/axe checks. See `docs/QA_EVIDENCE_2027-01-02.md`. |
 | M8 — Merge and production deployment | Not authorised | PR #1 remains open/draft. No merge or deployment. |
 
-## Changes made in the current continuation
+## Changes made in the latest continuation
 
-- Added scripts/page-data.mjs as the shared bilingual page/project/contact data source.
-- Added scripts/generate-pages.mjs to emit ten static HTML routes and a reciprocal hreflang sitemap after Vite build.
+- Added `scripts/page-data.mjs` as the shared bilingual page/project/contact/service data source.
+- Added `scripts/render-route.mjs` as the shared HTML renderer for production generation and development requests.
+- Added `scripts/generate-pages.mjs` to emit ten static HTML routes and a reciprocal hreflang sitemap after Vite build.
+- Added Vite development middleware that renders direct bilingual URLs before the SPA fallback.
 - Replaced the obsolete single-page HTML source with a static route template while retaining the existing procedural 3D environment foundation.
 - Added responsive route-page, project-card, service-card and contact-channel styling.
 - Updated the build command to run the static route generator.
-- Replaced single-page Vitest assumptions with ten-route, locale, project, contact and SEO-generator invariants.
-- Replaced old single-page Playwright checks with direct-route, locale, canonical/hreflang, sitemap, responsive and axe accessibility checks.
+- Replaced single-page Vitest assumptions with ten-route, locale, project, contact, service and SEO invariants.
+- Expanded Playwright/axe QA to check both production routes and all ten direct Vite development routes.
 - Localized Bangla navigation state, page controls, project summaries, service labels and no-JavaScript fallback copy.
-- Expanded About copy in both languages and added detailed descriptions for all seven service categories; added a dedicated bilingual service-description invariant.
-- Corrected the accessible-name mismatch detected by the first browser QA run; the subsequent 97/97 run passed axe on all ten routes.
-- No dependencies were added or removed. No paid service was used.
+- Expanded About copy in both languages and added detailed descriptions for all seven service categories.
+- Corrected accessible-name mismatch and direct-route rendering defects discovered by browser QA.
+- Updated GitHub Actions `checkout` and `setup-node` to Node 24-compatible releases.
+- No application dependencies were added or removed. No paid service was used.
 
 ## Verification evidence
 
-- Latest complete implementation CI: 53198114910, commit 1876f360a5c607f421fff08964d4984ac6dc13fb, conclusion success. It includes the expanded bilingual About and service content.
-- npm ci: passed; audit reported zero vulnerabilities.
-- npm run typecheck: passed.
-- npm run lint: passed.
-- npm test: 11/11 passed.
-- npm run build: passed; generated ten static routes and reciprocal language alternates.
-- npm run qa: 97/97 passed.
-- All ten routes returned HTTP 200, had the expected document language, route-specific canonical URL, three hreflang alternates, five navigation links and one H1.
-- All ten routes passed axe accessibility with zero violations and had no browser runtime errors.
+- CI run: 53198915387, commit 6f5adbee8621c47464533a411f89b963d76eca1c, conclusion success.
+- `npm ci`: passed.
+- `npm run typecheck`: passed.
+- `npm run lint`: passed.
+- `npm test`: 11/11 passed.
+- `npm run build`: passed; generated ten static routes and reciprocal language alternates.
+- `npm run qa`: 107/107 passed.
+- All ten production routes returned HTTP 200, had the expected document language, route-specific canonical URL, three hreflang alternates, five navigation links and one H1.
+- All ten production routes passed axe accessibility with zero violations and had no browser runtime errors.
+- All ten direct Vite development routes returned HTTP 200 with the correct locale and page heading.
 - Four project cards, seven service cards and seven contact channels passed their count checks.
-- All ten routes passed mobile-width overflow checks at 390 px. Home, Projects, Services and Contact passed 834 px and 1440 px responsive overflow checks.
+- All ten production routes passed mobile-width overflow checks at 390 px. Home, Projects, Services and Contact passed 834 px and 1440 px responsive overflow checks.
 - Bangla mobile menu opened and closed with Escape.
 - Sitemap contained ten routes and reciprocal English/Bangla alternates.
-- The first post-implementation QA run failed on a label-content-name mismatch. Navigation and wordmark accessible-name handling was corrected; the subsequent 97/97 run passed.
+- The first development-route QA exposed that Vite's SPA fallback returned generic content. Middleware was added ahead of fallback and all ten direct-route checks passed in the final CI run.
+- The first middleware QA iteration had an invalid diagnostic regex; corrected before the final successful run.
 
 ## Limitations and open gates
 
-- The 3D chunk remains approximately 620.45 kB (174.86 kB gzip); Vite emits the existing large-chunk warning. It is not yet optimised further.
-- The CI browser uses headless Chromium/SwiftShader. No physical Android GPU, thermal, frame-rate or touch-feel validation has been performed.
+- The 3D chunk remains approximately 620.45 kB (174.86 kB gzip); Vite emits the existing large-chunk warning. Optimisation requires measured profiling.
+- CI uses headless Chromium/SwiftShader. No physical Android GPU, thermal, frame-rate, battery or touch-feel testing has been performed.
 - Lighthouse has not been run. No production deployment or live-host verification was performed.
 - The personal Digital Twin has no mesh, rig, animation or GLB; private owner references are still required at the modelling stage.
 - Search Console verification remains blocked because no owner-verified token was found.
-- The content is a first-pass bilingual draft and requires editorial review, particularly service descriptions and project detail depth.
+- The content is a first-pass bilingual draft and requires native-language editorial review, especially About, project detail depth and service wording.
 
 ## Next actions
 
-1. Expand and editorially review About, Projects and Services copy in both languages without inventing claims.
+1. Editorially review About, Projects and Services copy in both languages without inventing claims.
 2. Review visual output and motion behaviour on a real Android device; inspect GPU/thermal cost before enabling heavy scene defaults.
-3. Improve the development workflow so direct route URLs render in the local Vite development server, not only in generated production output.
-4. Optimise or justify the 620 kB Three.js scene chunk with measured evidence.
+3. Profile the Three.js scene chunk and reduce initial visualisation cost only where measurements justify it.
+4. Add page-specific project evidence and clearly scoped case-study detail without fabricated metrics or delivery claims.
 5. Continue Digital Twin modelling only after private reference intake and free-toolchain checks.
 6. Keep PR #1 open/draft; merge and deploy only after explicit owner approval.
