@@ -44,9 +44,9 @@ This repository is the canonical source of truth for the Sobuj Miah portfolio.
 `docs/PORTFOLIO_DIRECTION_2027-01-01.md` is authoritative. Historical master prompts and old progress notes do not override it. When repository evidence conflicts with a progress note, inspect and record the discrepancy; do not blindly trust stale status.
 
 ## Current implementation state — 2027-01-02 audit
-- Existing feature branch `feat/immersive-portfolio-foundation` contains a five-section single-page implementation, procedural Three.js environment, tests and CI. It is a reusable engineering baseline, not the approved final IA.
+- Existing feature branch `feat/immersive-portfolio-foundation` now contains a static ten-route bilingual architecture, procedural Three.js environment, route data/generator, revised tests and browser QA. CI validation of this new architecture is pending.
 - Existing branch is 19 commits ahead of `main`, PR #1 is open/draft, and the latest observed GitHub Actions run passed. No merge or deployment is authorised.
-- Current code and tests do not implement the required 10 bilingual routes. Existing tests explicitly assert the obsolete single-page structure and must be replaced.
+- The new route data and generator implement the ten bilingual routes. Vitest and Playwright checks have been rewritten for the new architecture; await CI before claiming verification.
 - The personal Digital Twin has no mesh, rig, animation or GLB. Owner reference photographs are not present in the public repository. Keep them private.
 - Google Search Console verification token is not available in repository evidence; do not invent one.
 
