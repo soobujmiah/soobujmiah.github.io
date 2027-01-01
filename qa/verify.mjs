@@ -38,7 +38,9 @@ try {
     const html = await response.text();
     const pageData = pages.find((item) => item[locale] === path);
     const index = locale === 'bn' ? 1 : 0;
-    check(`Vite development direct route ${path}`, response.status === 200 && html.includes(`<html lang="${locale}">`) && html.includes(`<h1>${pageData.heading[index]}</h1>`), `status=${response.status}`);
+    const actualLang = html.match(/<html lang="([^"]+)">/)?.[1] ?? 'missing';
+    const actualHeading = html.match(/<h1>([\\s\\S]*?)<\\/h1>/)?.[1] ?? 'missing';
+    check(`Vite development direct route ${path}`, response.status === 200 && actualLang === locale && actualHeading === pageData.heading[index], `status=${response.status}, lang=${actualLang}, heading=${actualHeading}`);
   }
 
   const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
