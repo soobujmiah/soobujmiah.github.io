@@ -1,3 +1,5 @@
+> **CANCELLED CONCEPT — HISTORICAL ONLY:** The fictional JAZARI robot specification was superseded by the owner's later direction for a personal face-based 3D Digital Twin. Do not create, commission, generate or integrate a JAZARI robot from this document. Current requirements are in [PORTFOLIO_DIRECTION_2027-01-01.md](PORTFOLIO_DIRECTION_2027-01-01.md).
+
 # JAZARI — 3D Character, Environment & Cinematic Web Production Specification
 
 **Status:** Proposed implementation specification; owner direction to use real 3D production rather than decorative template effects.
