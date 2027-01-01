@@ -4,12 +4,17 @@ This repository is the canonical source of truth for the new Sobuj Miah portfoli
 
 ## Required reading order
 1. Read `docs/PORTFOLIO_MASTER_PROMPT.md` before planning or changing portfolio work.
-2. Read `docs/PORTFOLIO_PROGRESS.md` before every work session and update it as work advances.
-3. Read `docs/README.md` for the documentation map.
+2. Read `docs/README.md` for the documentation map.
+3. Read `docs/JAZARI_3D_PRODUCTION_SPEC.md` completely before design or asset implementation.
+4. Read `docs/PORTFOLIO_PROGRESS.md` before every work session and update it as work advances.
+5. Read `docs/PORTFOLIO_AUDIT_2027-01-01.md` as the initial repository audit baseline, then refresh the audit against current state.
 4. Follow the acceptance criteria, non-negotiable decisions, and evidence rules in the master prompt.
 
 ## Persistent direction
-- Build the approved JAZARI concept; do not rename the character or reinterpret the concept without owner approval.
+- Build the approved JAZARI concept using real 3D assets and cinematic WebGL production as specified in `docs/JAZARI_3D_PRODUCTION_SPEC.md`; do not replace it with a generic template, static portrait, CSS-only robot, or fake 3D effect.
+- Commit editable Blender source, validated GLB exports, environment assets, animation clips, shaders, camera choreography, asset manifests and fallbacks to the repository. Use Cinema 4D only if already available and properly licensed; Blender is the primary tool.
+- Use Three.js/WebGL2 and purposeful GLSL effects, with GSAP ScrollTrigger for deterministic camera/section choreography where supported by the architecture audit.
+- Build and verify a mobile-first vertical slice before expanding all five sections.
 - Exactly five single-page sections: Home, About, Projects, Services, Contact.
 - Exactly four portfolio projects, in this order: Ternux, ADT, DroidNux, Songjog.
 - LAI is excluded from the public portfolio and must not be reintroduced as a project, service, card, or active product.
