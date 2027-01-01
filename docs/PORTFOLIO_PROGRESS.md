@@ -1,94 +1,56 @@
 # Portfolio Progress
 
 **Active branch:** `feat/immersive-portfolio-foundation`
-**Latest site commit:** `e34621a` — feat: rebuild immersive portfolio with responsive 3D and QA assets
-**Latest QA/CI commit:** `9f6611a` — test: add Playwright/axe QA harness and CI
-**Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, not merged
-**Budget policy:** Free/open-source only. No credits, paid APIs, subscriptions, paid assets or GPU rental.
+**Audit baseline:** `68617f0cf57f0ff8f4bf195d2961ac0db2e501ae` (2027-01-02)
+**Latest governance commits:** portfolio direction, agent policy, documentation map and refreshed audit were updated after the baseline audit.
+**Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, unmerged, draft.
+**Budget policy:** Zero paid services, credits, subscriptions, paid assets or GPU rental.
 
-## Milestones
+## Current milestone status
 
 | Milestone | Status | Evidence / note |
 |---|---|---|
-| M0 — Repository audit | Complete | Re-inspected branch, source, dependencies, docs and PR state. `main` was documentation-only; the feature branch contained the cinematic foundation. |
-| M1 — Website foundation | Complete and verified | Five sections, four projects in order, seven services, seven channels, responsive layout, semantic HTML, metadata and reduced motion. |
-| M2 — Immersive 3D environment | Complete for the environment scope | Existing procedural scene was improved, modularised and kept lazy; custom shader, per-project camera focus, mobile camera, DPR cap, pause/resume and WebGL fallback. The environment is not a Digital Twin. |
-| M3 — Digital Twin | **Blocked** | No owner reference photographs and no Blender in the sandbox. Pipeline, intake checklist, storyboard and export/GLB helpers were added; no mesh, rig, animation, GLB or integration exists. |
-| M4 — Content | Complete and verified | Four projects, seven service categories, Android app development distinct from device support, no fabricated credentials or placeholders. Public URLs checked HTTP 200 during the session. |
-| M5 — Quality assurance | Complete for feasible checks | `npm ci`, typecheck, ESLint, 20/20 Vitest tests, production build and 40/40 Playwright+axe checks pass. Real-device, Lighthouse and a valid-GLB validation remain outstanding. |
-| M6 — Documentation and release readiness | Documentation complete; PR description updated | README, AGENTS, docs map, asset manifest, Digital Twin pipeline, progress and QA evidence updated. PR #1 is open/draft and its description now records actual implementation, verification evidence and blockers. No merge and no deploy. |
-| M7 — Production deployment | Not started / not permitted | No deployment, DNS, account setting or Search Console verification change was made. |
+| M0 — Full repository audit | Complete for GitHub-visible repository state | Inspected metadata/permissions, both branches, recursive feature tree (34 files), PR #1, compare state, source, docs, package/lock, tests, QA harness, CI, asset pipeline and current policy. See refreshed audit. |
+| M1 — Policy and architecture reconciliation | Implemented; CI pending | Direction and AGENTS now specify 10 routes: 5 English + 5 Bangla, with Contact a separate page in each locale. Historical JAZARI/single-page docs explicitly superseded. |
+| M2 — 10-route implementation | Not started | Existing site remains the old English single-page implementation. |
+| M3 — Complete bilingual content | Not started | Existing English content can be selectively reused after review; Bangla content and strict locale separation are absent. |
+| M4 — SEO and language alternates | Not started | Existing single canonical and one-URL sitemap are insufficient. No Search Console token found. |
+| M5 — Cinematic environment and interaction refinement | Foundation exists; final review pending | Existing procedural Three.js/WebGL2 scene and shader are reusable; no Digital Twin is present. |
+| M6 — Personal Digital Twin | Blocked on private references and modelling toolchain | No model, rig, animation or GLB in the public repository. Raw owner photos must remain private. |
+| M7 — Final QA and release readiness | Not started for new architecture | Previous 20/20 tests and 40/40 browser checks apply only to the old single-page implementation. |
+| M8 — Merge and production deployment | Not authorised | PR #1 remains draft/open. No merge, deployment, DNS or account-setting change. |
 
-## Current state
+## Repository audit findings
 
-- [x] Re-audited repository: `main` at `8b356db`-era documentation baseline; feature branch contained the cinematic scene foundation.
-- [x] Confirmed repository ownership/push access and kept all work on the authorized feature branch.
-- [x] Implemented exactly five semantic sections: Home, About, Projects, Services, Contact.
-- [x] Added four projects in approved order with verified repository links and evidence/open-gaps notes.
-- [x] Added seven service groups with Android app development separate from device support; Windows/Linux and office administration are scoped without repair/certification claims.
-- [x] Added seven verified contact channels; no prohibited networks or private details.
-- [x] Evolved the Three.js/WebGL2 environment: deterministic procedural architecture, custom GLSL membrane, four project artefacts, per-project camera focus, scroll-linked dolly/pan/orbit, mobile camera/lens, DPR cap, pause/resume, reduced-motion single frame and no-WebGL fallback.
-- [x] Added lazy scene loading so the initial app bundle stays small; loader/fallback states handled.
-- [x] Added responsive CSS, keyboard skip link, mobile menu with Escape close, scroll spy, focus handling and clear contrast.
-- [x] Removed third-party font runtime dependency; system font stacks only.
-- [x] Added content/IA/SEO/structured-data Vitest suite (20 tests).
-- [x] Added Playwright + axe + performance + screenshot QA harness (`qa/verify.mjs`) and a CI workflow.
-- [x] Added favicon, apple touch icon, OG image, robots.txt and sitemap.xml.
-- [x] Added Digital Twin pipeline assets: private intake guide, storyboard, Blender export helper and GLB validator. No model assets.
-- [x] Updated README, AGENTS, docs map, asset manifest, Digital Twin pipeline and this progress record.
+- Default branch: `main`, head `413e9f8379697669fb0bf7505544ca0e851f9d5c`.
+- Active branch: `feat/immersive-portfolio-foundation`, audited head `68617f0cf57f0ff8f4bf195d2961ac0db2e501ae`.
+- Feature branch is 19 commits ahead and 0 behind `main`.
+- PR #1 is open, draft and unmerged. GitHub reported it mergeable at audit time.
+- Recursive feature tree contains 34 files. Existing source is a single 646-line HTML document, TypeScript scene/controller, a 1,836-line CSS file, tests, QA and docs.
+- Latest observed CI run at the audited head passed typecheck, lint, tests, build and Playwright/axe QA. This does not verify the required bilingual architecture.
+- Critical gap: current HTML and tests implement one English page with five sections, not the approved 10 route pages.
+- Policy drift was found in older docs: single-page and JAZARI instructions conflicted with the later owner-approved bilingual/personal Digital Twin direction. The direction, AGENTS and docs map have now been reconciled.
+- Existing 3D scene is procedural architecture only. No personal Digital Twin model, rig, animation or GLB exists.
+- Existing SEO has no reciprocal hreflang map or 10-route sitemap. Search Console token was not found and must not be invented.
+- No credentials or API tokens were observed in inspected source/configuration. No physical-device, Lighthouse or production deployment evidence exists.
 
-## Changed paths
+## Work completed in this session
 
-- `index.html`, `src/main.ts`, `src/scene.ts`, `src/shaders.ts`, `src/style.css`
-- `package.json`, `package-lock.json`, `vitest.config.ts`, `eslint.config.js`, `.gitignore`
-- `tests/content.test.ts`, `qa/verify.mjs`, `.github/workflows/ci.yml`
-- `public/favicon.svg`, `public/apple-touch-icon.png`, `public/og-image.png`, `public/robots.txt`, `public/sitemap.xml`
-- `assets-source/README.md`, `assets-source/references/README.md`, `assets-source/storyboards/home-awakening.md`, `assets-source/scripts/blender/export_gltf.py`, `assets-source/scripts/validate_glb.py`
-- `README.md`, `AGENTS.md`, `docs/README.md`, `docs/ASSET_MANIFEST.md`, `docs/DIGITAL_TWIN_FREE_PIPELINE.md`, `docs/QA_EVIDENCE_2027-01-01.md`, `docs/PORTFOLIO_PROGRESS.md`
-
-## Verification evidence
-
-| Check | Command | Result |
-|---|---|---|
-| Dependency install | `npm ci` | Pass; lockfile install completed |
-| TypeScript | `npm run typecheck` | Pass, 0 errors |
-| Lint | `npm run lint` (`eslint src`) | Pass, 0 errors/warnings |
-| Content/IA/SEO tests | `npm test` | 20/20 pass |
-| Production build | `npm run build` | Pass |
-| Browser/axe/performance QA | `npm run qa` | 40/40 pass, 0 failures |
-
-Build sizes:
-
-```
-dist/index.html              33.66 kB   (7.71 kB gzip)
-dist/assets/index-*.css      24.12 kB   (5.81 kB gzip)
-dist/assets/index-*.js        5.84 kB   (2.38 kB gzip)
-dist/assets/scene-*.js      620.45 kB  (174.86 kB gzip)  [lazy Three.js chunk]
-```
-
-The lazy scene chunk exceeds Vite's 500 kB warning because it contains Three.js; it is not in the initial critical path. Initial app JS remains 5.84 kB.
-
-Browser QA results:
-
-- Desktop/tablet/mobile: console clean, no page errors, no horizontal overflow, semantic counts `1 H1 / 5 sections / 4 projects / 7 services / 7 channels`, anchors resolve, anchor offset clears the fixed header (104/104/80 px).
-- axe-core: 0 violations at all three viewports.
-- Mobile menu opens, `aria-expanded="true"`, and closes on Escape.
-- Reduced motion freezes animation, reveals content and produces no page errors.
-- Forced WebGL failure shows the designed fallback and keeps all sections/content usable without page errors.
-- Performance (headless, software WebGL, not a real-device benchmark): LCP 124/160/132 ms, CLS 0, load 34/65.6/48.9 ms, transfer 180 KB.
-
-## Limitations and blockers
-
-- **Digital Twin:** blocked on private reference photographs and written consent/rights, plus a Blender/free authoring environment. Blender is not installed in the sandbox. No model, rig, animation or GLB exists; the site explicitly says so.
-- **Search Console:** no verified token in the repository; none was invented. Verification/deployment not performed.
-- **Production:** not deployed; PR #1 is open and unmerged.
-- **Environment:** headless Chromium with software WebGL is not a physical mobile GPU; frame rate/thermal/touch feel were not measured. Lighthouse was not run; native PerformanceObserver metrics were used instead.
-- **GLB validator:** syntax-checked, but no valid model exists to exercise it. It is a container/consistency checker, not a full glTF validator.
-- **No real-device or Lighthouse CI** evidence yet.
+- Re-read repository instructions and current direction/progress.
+- Inspected repository metadata, permissions, branches, PR state and branch comparison.
+- Inspected the full recursive tree and reviewed source, package manifest, tests, QA, CI, asset scripts, pipeline, and documentation.
+- Refreshed `docs/PORTFOLIO_AUDIT_2027-01-01.md` with the 2027-01-02 audit.
+- Updated `docs/PORTFOLIO_DIRECTION_2027-01-01.md` to the approved 10-route bilingual architecture.
+- Updated `AGENTS.md` and `docs/README.md` to prevent the superseded single-page/JAZARI instructions from being reused.
+- No source implementation, dependency, deployment, merge or DNS changes have yet been made.
+- A local clone attempt was unavailable because the execution environment could not resolve GitHub; repository inspection and documentation updates were performed through the connected GitHub integration.
 
 ## Next actions
 
-1. Owner supplies private reference photographs and written consent/rights; then run M0–M5 of the Digital Twin pipeline and inspect the result visually.
-2. If desired, recover the Search Console verification token from the owner's authoritative source and add it only then.
-3. Owner reviews PR #1; merge only with explicit approval, and deploy only with separate explicit approval.
-4. Optional: add Lighthouse/performance budgets and real-device/physical-GPU testing before calling the experience production-ready.
+1. Implement maintainable static routes for all 10 pages, with page-equivalent language switching and strict language integrity.
+2. Replace obsolete single-page tests with route, locale, content, canonical/hreflang and sitemap assertions.
+3. Add browser QA for every route at desktop/tablet/mobile and both locales.
+4. Re-run CI and record exact results.
+5. Continue visual/3D refinement without substituting a fake Digital Twin.
+6. Request private reference photos only when the modelling stage is ready.
+7. Keep PR #1 open/draft; do not merge or deploy without the required owner approval.
