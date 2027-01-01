@@ -2,8 +2,10 @@ import { spawn } from 'node:child_process';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
+import { pages } from '../scripts/page-data.mjs';
 
 const BASE_URL = process.env.QA_URL ?? 'http://localhost:4173';
+const DEV_URL = process.env.QA_DEV_URL ?? 'http://localhost:4174';
 const RESULTS = [];
 const check = (name, pass, detail = '') => {
   RESULTS.push({ name, pass: Boolean(pass), detail });
@@ -16,6 +18,7 @@ const routes = [
   ['/bn/services/', 'bn', 'services'], ['/bn/contact/', 'bn', 'contact']
 ];
 const server = spawn('./node_modules/.bin/vite', ['preview', '--port', '4173', '--strictPort'], { stdio: 'ignore', env: process.env });
+const devServer = spawn('./node_modules/.bin/vite', ['--host', '127.0.0.1', '--port', '4174', '--strictPort'], { stdio: 'ignore', env: process.env });
 
 try {
   await mkdir('qa/screenshots', { recursive: true });
@@ -24,6 +27,20 @@ try {
     try { if ((await fetch(BASE_URL)).ok) break; } catch { /* wait */ }
     await new Promise((resolve) => setTimeout(resolve, 250));
   }
+
+  const devStarted = Date.now();
+  while (Date.now() - devStarted < 20000) {
+    try { if ((await fetch(DEV_URL)).ok) break; } catch { /* wait */ }
+    await new Promise((resolve) => setTimeout(resolve, 250));
+  }
+  for (const [path, locale] of routes) {
+    const response = await fetch(new URL(path, DEV_URL));
+    const html = await response.text();
+    const pageData = pages.find((item) => item[locale] === path);
+    const index = locale === 'bn' ? 1 : 0;
+    check(`Vite development direct route ${path}`, response.status === 200 && html.includes(`<html lang="${locale}">`) && html.includes(`<h1>${pageData.heading[index]}</h1>`), `status=${response.status}`);
+  }
+
   const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] });
   for (const [path, locale, key] of routes) {
     const context = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
@@ -92,6 +109,7 @@ try {
   check('QA execution', false, error instanceof Error ? error.message : String(error));
 } finally {
   server.kill('SIGTERM');
+  devServer.kill('SIGTERM');
 }
 const failures = RESULTS.filter((item) => !item.pass);
 await writeFile('qa/report.json', JSON.stringify({ generatedAt: new Date().toISOString(), baseUrl: BASE_URL, results: RESULTS, failures: failures.length }, null, 2));
