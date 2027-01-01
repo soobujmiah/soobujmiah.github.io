@@ -44,10 +44,10 @@ export const pages = [
 ];
 
 export const projects = [
-  ['Ternux', 'Android-centred Linux and development environments', 'https://github.com/soobujmiah/ternux'],
-  ['ADT', 'ARM64 Android development tooling and build workflows', 'https://github.com/soobujmiah/adt'],
-  ['DroidNux', 'Integrated Android computing environment · primary engineering focus', 'https://github.com/soobujmiah/droidnux'],
-  ['Songjog', 'Bengali-first business operations software · next product focus', 'https://github.com/soobujmiah/songjog']
+  ['Ternux', 'Android-centred Linux and development environments', 'অ্যান্ড্রয়েডভিত্তিক লিনাক্স ও উন্নয়ন পরিবেশ', 'https://github.com/soobujmiah/ternux'],
+  ['ADT', 'ARM64 Android development tooling and build workflows', 'ARM64 পরিবেশের অ্যান্ড্রয়েড উন্নয়ন সরঞ্জাম ও নির্মাণপ্রবাহ', 'https://github.com/soobujmiah/adt'],
+  ['DroidNux', 'Integrated Android computing environment · primary engineering focus', 'সমন্বিত অ্যান্ড্রয়েড কম্পিউটিং পরিবেশ · প্রধান প্রকৌশল অগ্রাধিকার', 'https://github.com/soobujmiah/droidnux'],
+  ['Songjog', 'Bengali-first business operations software · next product focus', 'বাংলা-প্রথম ব্যবসায়িক কার্যক্রমের সফটওয়্যার · পরবর্তী পণ্য অগ্রাধিকার', 'https://github.com/soobujmiah/songjog']
 ];
 
 export const channels = [
