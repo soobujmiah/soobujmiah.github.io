@@ -1,0 +1,61 @@
+export const origin = 'https://soobujmiah.github.io';
+
+export const pages = [
+  {
+    key: 'home', en: '/', bn: '/bn/', title: ['The Awakening', 'নতুন যাত্রা'],
+    description: ['Sobuj Miah — an independent software and system engineer building practical technology across Android, software, AI and computing systems.', 'সবুজ মিয়া — অ্যান্ড্রয়েড, সফটওয়্যার, কৃত্রিম বুদ্ধিমত্তা ও কম্পিউটিং সিস্টেমে ব্যবহারিক প্রযুক্তি নির্মাণে স্বাধীন সফটওয়্যার ও সিস্টেম প্রকৌশলী।'],
+    heading: ['An Independent Software and System Engineer.', 'একজন স্বাধীন সফটওয়্যার ও সিস্টেম প্রকৌশলী।'],
+    lead: ['Exploring systems. Building practical technology. Documenting what works.', 'সিস্টেম অনুসন্ধান, ব্যবহারিক প্রযুক্তি নির্মাণ এবং কার্যকর সমাধানের প্রমাণভিত্তিক নথি।'],
+    body: ['I work across software development, Android computing, AI experimentation, Linux environments and digital operations. My approach is practical: understand the problem, respect constraints, build, test and document.', 'আমি সফটওয়্যার উন্নয়ন, অ্যান্ড্রয়েড কম্পিউটিং, কৃত্রিম বুদ্ধিমত্তা, লিনাক্স পরিবেশ এবং ডিজিটাল কার্যক্রম নিয়ে কাজ করি। বাস্তব সমস্যা বোঝা, সীমাবদ্ধতা মানা, নির্মাণ, পরীক্ষা ও নথিবদ্ধ করাই আমার কাজের পদ্ধতি।'],
+    cta: ['Explore projects', 'প্রকল্পগুলো দেখুন']
+  },
+  {
+    key: 'about', en: '/about/', bn: '/bn/about/', title: ['Meet the Maintainer', 'নির্মাতার পরিচয়'],
+    description: ['About Sobuj Miah, his engineering approach, working principles and professional domains.', 'সবুজ মিয়ার পরিচয়, প্রকৌশলচিন্তা, কাজের নীতি ও পেশাগত ক্ষেত্র।'],
+    heading: ['Behind the Systems, There Is a Human.', 'সিস্টেমের পেছনে আছেন একজন মানুষ।'],
+    lead: ['I am Sobuj Miah, an independent software and system engineer based in Bangladesh.', 'আমি সবুজ মিয়া, বাংলাদেশভিত্তিক একজন স্বাধীন সফটওয়্যার ও সিস্টেম প্রকৌশলী।'],
+    body: ['I am a self-directed, hands-on learner working across practical software development, Android computing, AI experimentation, Linux environments and digital operations. I approach engineering by understanding requirements, respecting system boundaries, implementing maintainable changes, testing outcomes and documenting evidence.', 'আমি নিজ উদ্যোগে হাতে-কলমে শিখি এবং ব্যবহারিক সফটওয়্যার উন্নয়ন, অ্যান্ড্রয়েড কম্পিউটিং, কৃত্রিম বুদ্ধিমত্তা, লিনাক্স পরিবেশ ও ডিজিটাল কার্যক্রমে কাজ করি। প্রয়োজন বোঝা, সিস্টেমের সীমা মানা, রক্ষণাবেক্ষণযোগ্য সমাধান তৈরি, পরীক্ষা এবং প্রমাণ নথিবদ্ধ করাকে গুরুত্ব দিই।'],
+    cta: ['View selected work', 'নির্বাচিত কাজ দেখুন']
+  },
+  {
+    key: 'projects', en: '/projects/', bn: '/bn/projects/', title: ['The Engineering Universe', 'প্রকৌশলের জগৎ'],
+    description: ['Selected engineering projects: Ternux, ADT, DroidNux and Songjog.', 'নির্বাচিত প্রকৌশল প্রকল্প: Ternux, ADT, DroidNux এবং Songjog।'],
+    heading: ['Ideas Become Systems.', 'ধারণা থেকে তৈরি হয় সিস্টেম।'],
+    lead: ['Four projects, each shaped around a practical engineering or product need.', 'ব্যবহারিক প্রকৌশল ও পণ্যের প্রয়োজন থেকে গড়ে ওঠা চারটি প্রকল্প।'],
+    body: ['Ternux — Android-centred Linux and development environments. ADT — Android development tooling for ARM64 workflows. DroidNux — an integrated Android computing environment and the primary current engineering focus. Songjog — Bengali-first business operations software and the next product focus.', 'Ternux — অ্যান্ড্রয়েডভিত্তিক লিনাক্স ও উন্নয়ন পরিবেশ। ADT — ARM64 পরিবেশের জন্য অ্যান্ড্রয়েড উন্নয়ন সরঞ্জাম। DroidNux — সমন্বিত অ্যান্ড্রয়েড কম্পিউটিং পরিবেশ এবং প্রধান চলমান প্রকৌশল প্রকল্প। Songjog — বাংলা-প্রথম ব্যবসায়িক কার্যক্রমের সফটওয়্যার এবং পরবর্তী পণ্য অগ্রাধিকার।'],
+    cta: ['Open a connection', 'যোগাযোগ করুন']
+  },
+  {
+    key: 'services', en: '/services/', bn: '/bn/services/', title: ['What We Can Build or Offer', 'যে সেবা ও সমাধান দিতে পারি'],
+    description: ['Practical software, Android, computer, web, AI, administration and technical support services.', 'সফটওয়্যার, অ্যান্ড্রয়েড, কম্পিউটার, ওয়েব, কৃত্রিম বুদ্ধিমত্তা, প্রশাসনিক ও কারিগরি সহায়তা।'],
+    heading: ['Practical Solutions, Built With Intent.', 'উদ্দেশ্যপূর্ণভাবে তৈরি ব্যবহারিক সমাধান।'],
+    lead: ['Work is scoped to real requirements, available evidence and practical constraints.', 'বাস্তব প্রয়োজন, প্রমাণ এবং ব্যবহারিক সীমাবদ্ধতা অনুযায়ী কাজের পরিধি নির্ধারণ করা হয়।'],
+    body: ['Android application development; Android device setup and troubleshooting; Windows and Linux computer solutions; web development; AI and automation systems; office administration and business operations; technical consultation and support. Device support is separate from application development. Specialist hardware repair, enterprise infrastructure and formal certification are not claimed.', 'অ্যান্ড্রয়েড অ্যাপ তৈরি; অ্যান্ড্রয়েড ডিভাইস সেটআপ ও সমস্যা সমাধান; উইন্ডোজ ও লিনাক্স কম্পিউটার সমাধান; ওয়েব উন্নয়ন; কৃত্রিম বুদ্ধিমত্তা ও স্বয়ংক্রিয়করণ; অফিস প্রশাসন ও ব্যবসায়িক কার্যক্রম; কারিগরি পরামর্শ ও সহায়তা। ডিভাইস সহায়তা অ্যাপ উন্নয়ন থেকে আলাদা। বিশেষায়িত হার্ডওয়্যার মেরামত, এন্টারপ্রাইজ অবকাঠামো বা আনুষ্ঠানিক সনদের দাবি করা হয় না।'],
+    cta: ['Discuss a requirement', 'প্রয়োজন নিয়ে কথা বলুন']
+  },
+  {
+    key: 'contact', en: '/contact/', bn: '/bn/contact/', title: ['Open a Connection', 'যোগাযোগের পথ'],
+    description: ['Contact Sobuj Miah through verified public professional channels.', 'যাচাইকৃত পেশাগত যোগাযোগমাধ্যমে সবুজ মিয়ার সঙ্গে যোগাযোগ করুন।'],
+    heading: ['Every Great System Begins With a Conversation.', 'প্রতিটি ভালো সিস্টেমের শুরু একটি আলোচনা দিয়ে।'],
+    lead: ['Have an idea, a technical challenge or a project worth building? Start a conversation.', 'কোনো ধারণা, কারিগরি সমস্যা বা নির্মাণযোগ্য প্রকল্প আছে? আলোচনা শুরু করুন।'],
+    body: ['Choose a public channel below. Only the listed professional profiles and published email are provided here.', 'নিচের প্রকাশ্য যোগাযোগমাধ্যম থেকে বেছে নিন। এখানে শুধু তালিকাভুক্ত পেশাগত প্রোফাইল ও প্রকাশিত ইমেইল দেওয়া হয়েছে।'],
+    cta: ['Send an email', 'ইমেইল পাঠান']
+  }
+];
+
+export const projects = [
+  ['Ternux', 'Android-centred Linux and development environments', 'https://github.com/soobujmiah/ternux'],
+  ['ADT', 'ARM64 Android development tooling and build workflows', 'https://github.com/soobujmiah/adt'],
+  ['DroidNux', 'Integrated Android computing environment · primary engineering focus', 'https://github.com/soobujmiah/droidnux'],
+  ['Songjog', 'Bengali-first business operations software · next product focus', 'https://github.com/soobujmiah/songjog']
+];
+
+export const channels = [
+  ['GitHub', 'github.com/soobujmiah', 'https://github.com/soobujmiah'],
+  ['LinkedIn', 'linkedin.com/in/soobujmiah', 'https://linkedin.com/in/soobujmiah'],
+  ['Telegram', '@soobujmiah', 'https://t.me/soobujmiah'],
+  ['DEV Community', 'dev.to/soobujmiah', 'https://dev.to/soobujmiah'],
+  ['About.me', 'about.me/soobujmiah', 'https://about.me/soobujmiah'],
+  ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
+  ['WhatsApp', 'wa.me/8801617040846', 'https://wa.me/8801617040846']
+];
