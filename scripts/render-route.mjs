@@ -1,4 +1,4 @@
-import { serviceDescriptions, projects, channels, origin } from './page-data.mjs';
+import { pages, serviceDescriptions, projects, channels, origin } from './page-data.mjs';
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const routeUrl = (path) => new URL(path, origin).href;
