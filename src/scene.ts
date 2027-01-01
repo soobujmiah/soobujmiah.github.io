@@ -98,7 +98,7 @@ export function createEngineeringScene(canvas: HTMLCanvasElement): void {
     frame = requestAnimationFrame(render);
     if (!reducedMotion) {
       const t = performance.now() * 0.00018;
-      portal.rotation.y = Math.sin(t) * 0.08;
+      portal.rotation.y = Math.sin(t) * 0.08 + state.progress * 0.42;
       core.rotation.x += 0.0018;
       core.rotation.y += 0.0025;
       rings.forEach((ring, index) => { ring.rotation.z += (index % 2 ? -1 : 1) * 0.00022; });
