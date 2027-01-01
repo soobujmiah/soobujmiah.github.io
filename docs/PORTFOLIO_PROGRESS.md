@@ -1,9 +1,9 @@
 # Portfolio Progress
 
 **Active branch:** feat/immersive-portfolio-foundation
-**Last fully verified implementation head:** 93950bcb2b4ac7c6e322983efd3ac1664669a672
-**Current content revision:** f28fb20963a1877e570d27262d57939590ea8d6d — follow-up CI pending
-**CI:** [Run 53197797147 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53197797147)
+**Last fully verified implementation head:** 1876f360a5c607f421fff08964d4984ac6dc13fb
+**Latest workflow-only revision:** e01d17b39a8af45ff620f500689adccb7db85fe6 — Node 24 action migration; CI pending
+**CI:** [Run 53198114910 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198114910)
 **Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, unmerged, draft.
 **Release boundary:** no merge, production deployment, DNS or account-setting changes.
 **Budget policy:** zero paid services, credits, subscriptions, paid assets or GPU rental.
@@ -15,11 +15,11 @@
 | M0 — Full repository audit | Complete for GitHub-visible repository state | Repository metadata, branches, PR, tree, source, dependencies, tests, CI, docs and asset pipeline inspected. See audit record. |
 | M1 — Policy and architecture reconciliation | Implemented | Current direction and agent policy specify five English + five Bangla pages, separate Contact pages, personal Digital Twin and zero-paid constraints. Historical JAZARI/single-page specs are superseded. |
 | M2 — 10-route static architecture | **CI verified** | Build generated all ten static HTML routes. Playwright returned HTTP 200 for every route and validated one H1, five navigation links and page metadata. |
-| M3 — Bilingual content and language integrity | Expanded first-pass content; latest CI pending | About copy now has multiple paragraphs and seven service categories have detailed English/Bangla descriptions. Project summaries and UI labels remain locale-specific. Native-language editorial review is still required. |
+| M3 — Bilingual content and language integrity | Expanded first-pass content; CI verified | About copy now has multiple paragraphs and seven service categories have detailed English/Bangla descriptions. Project summaries and UI labels remain locale-specific. Native-language editorial review is still required. |
 | M4 — SEO and language alternates | **CI verified** | Ten canonical URLs, reciprocal en/bn/x-default alternates, route-specific title/description and a ten-entry sitemap were checked in browser QA. Search Console token remains unavailable; none was invented. |
 | M5 — Cinematic environment and interaction | Foundation retained; responsive QA passed | Existing procedural Three.js/WebGL2 environment is reused as a background layer. It is not represented as a Digital Twin. Browser QA passed responsive overflow checks at 390, 834 and 1440 px for the tested routes. Physical-device performance remains unmeasured. |
 | M6 — Personal Digital Twin | Blocked on private references and modelling toolchain | No mesh, rig, animation or GLB exists. Request private reference photos only when modelling is ready; do not commit raw photos to this public repository. |
-| M7 — Tests and release QA | Previous revision CI verified; latest follow-up pending | GitHub Actions run 53197797147 passed typecheck, lint, 10 Vitest tests, production build and 97/97 Playwright/axe checks. A new service-description invariant was added; its 11-test CI run is pending. See docs/QA_EVIDENCE_2027-01-02.md for the last fully verified revision. |
+| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53198114910 passed typecheck, lint, 11 Vitest tests, production build and 97/97 Playwright/axe checks. The workflow action-version migration is a subsequent workflow-only change and is awaiting its own CI run. |
 | M8 — Merge and production deployment | Not authorised | PR #1 remains open/draft. No merge or deployment. |
 
 ## Changes made in the current continuation
@@ -38,12 +38,11 @@
 
 ## Verification evidence
 
-- Last complete CI run: 53197797147, commit 93950bcb2b4ac7c6e322983efd3ac1664669a672, conclusion success.
-- Current follow-up revision: f28fb20963a1877e570d27262d57939590ea8d6d. CI is pending; the new service-description test must pass before the content expansion is marked verified.
+- Latest complete implementation CI: 53198114910, commit 1876f360a5c607f421fff08964d4984ac6dc13fb, conclusion success. It includes the expanded bilingual About and service content.
 - npm ci: passed; audit reported zero vulnerabilities.
 - npm run typecheck: passed.
 - npm run lint: passed.
-- npm test: 10/10 passed.
+- npm test: 11/11 passed.
 - npm run build: passed; generated ten static routes and reciprocal language alternates.
 - npm run qa: 97/97 passed.
 - All ten routes returned HTTP 200, had the expected document language, route-specific canonical URL, three hreflang alternates, five navigation links and one H1.
