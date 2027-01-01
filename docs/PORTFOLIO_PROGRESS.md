@@ -1,6 +1,7 @@
 # Portfolio Progress
 
 **Active branch:** `feat/immersive-portfolio-foundation`
+**Latest implementation commit:** `5af2b0d6dcdb0a5305531474a040a1d8ef41dba1`
 **Current milestone:** M1 — Web foundation and spatial environment
 **Budget policy:** Free/open-source only. No credits, paid APIs, subscriptions, paid assets or GPU rental.
 
@@ -9,26 +10,48 @@
 - [x] Re-audited repository tree: documentation-only baseline before this branch.
 - [x] Confirmed repository is public and owner has push/admin permissions.
 - [x] Created an isolated implementation branch from `main`.
-- [x] Created first Vite + TypeScript + Three.js website foundation.
+- [x] Created a Vite + TypeScript + Three.js website foundation.
 - [x] Implemented exactly five semantic primary sections: Home, About, Projects, Services, Contact.
 - [x] Added four projects in approved order: Ternux, ADT, DroidNux, Songjog.
 - [x] Added seven service groups with Android app development separate from device support.
-- [x] Added an original procedural 3D architectural environment using real Three.js geometry.
-- [x] Added responsive styling, keyboard skip link, mobile navigation, reduced-motion handling and WebGL progressive enhancement.
+- [x] Added an original procedural 3D architectural environment using actual Three.js geometry, with scroll-linked portal/camera movement.
+- [x] Added responsive styling, keyboard skip link, mobile navigation, reduced-motion handling and a graceful no-WebGL visual fallback.
+- [x] Removed third-party Google Fonts runtime dependency; current typography uses local system font stacks.
 - [x] Added a free/open-source personal Digital Twin production direction that supersedes the fictional JAZARI concept.
-- [ ] Install dependencies and run typecheck/build.
+- [x] Updated repository agent instructions to enforce the new Digital Twin and zero-paid-service direction.
+- [ ] Install dependencies and run TypeScript validation and production build.
 - [ ] Browser runtime, responsive, accessibility and WebGL fallback checks.
 - [ ] Verify all public social/contact URLs and recover the Search Console verification token from its authoritative owner-controlled source.
 - [ ] Build personal head/full-body mesh, rig and animation using free tools.
-- [ ] Integrate the approved digital twin and finish cinematic camera choreography.
+- [ ] Integrate the approved Digital Twin and finish cinematic camera choreography.
 - [ ] Add CI and deployment verification after build is confirmed.
 
-## Evidence and limitations
+## Changed paths
 
-The repository source was committed on this branch. No local or remote build/test has yet been executed. The website must not be described as deployed or verified. The 3D scene currently contains actual procedural architecture and geometry but no human model; the personal digital twin remains unbuilt.
+- `index.html`
+- `package.json`
+- `tsconfig.json`
+- `tsconfig.node.json`
+- `vite.config.ts`
+- `.gitignore`
+- `src/main.ts`
+- `src/scene.ts`
+- `src/style.css`
+- `AGENTS.md`
+- `docs/README.md`
+- `docs/PORTFOLIO_DIRECTION_2027-01-01.md`
+- `docs/DIGITAL_TWIN_FREE_PIPELINE.md`
+- `docs/ASSET_MANIFEST.md`
+- `docs/PORTFOLIO_PROGRESS.md`
+
+## Verification evidence and limitations
+
+The GitHub branch and source files have been created. The current implementation has not yet been installed, built, typechecked or executed in a browser. No test or CI result is claimed. A free execution environment was not used because the available hosted sandbox is explicitly billed compute; no paid compute was started.
+
+The 3D scene currently contains original procedural architecture and geometry but no human model. The owner's personal Digital Twin remains unbuilt. No paid generation was run. The prior Higgsfield image-to-3D attempt was blocked by a zero-credit workspace; it is not part of this free-only implementation.
 
 The Google Search Console verification token is not present in the inspected repository files. It must be recovered from the owner's verified source before deployment; do not invent or replace it.
 
 ## Next action
 
-Run dependency installation, TypeScript validation and production build in a free, isolated environment. Fix all resulting errors before expanding the scene or deploying.
+Perform a source-level review, correct any implementation defects, then run dependency installation, TypeScript validation and production build only in a genuinely free environment. After a successful build, continue to the personal Digital Twin modelling pipeline.
