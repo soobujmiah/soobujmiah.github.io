@@ -14,7 +14,7 @@ export const pages = [
     description: ['About Sobuj Miah, his engineering approach, working principles and professional domains.', 'সবুজ মিয়ার পরিচয়, প্রকৌশলচিন্তা, কাজের নীতি ও পেশাগত ক্ষেত্র।'],
     heading: ['Behind the Systems, There Is a Human.', 'সিস্টেমের পেছনে আছেন একজন মানুষ।'],
     lead: ['I am Sobuj Miah, an independent software and system engineer based in Bangladesh.', 'আমি সবুজ মিয়া, বাংলাদেশভিত্তিক একজন স্বাধীন সফটওয়্যার ও সিস্টেম প্রকৌশলী।'],
-    body: ['I am a self-directed, hands-on learner working across practical software development, Android computing, AI experimentation, Linux environments and digital operations. I approach engineering by understanding requirements, respecting system boundaries, implementing maintainable changes, testing outcomes and documenting evidence.', 'আমি নিজ উদ্যোগে হাতে-কলমে শিখি এবং ব্যবহারিক সফটওয়্যার উন্নয়ন, অ্যান্ড্রয়েড কম্পিউটিং, কৃত্রিম বুদ্ধিমত্তা, লিনাক্স পরিবেশ ও ডিজিটাল কার্যক্রমে কাজ করি। প্রয়োজন বোঝা, সিস্টেমের সীমা মানা, রক্ষণাবেক্ষণযোগ্য সমাধান তৈরি, পরীক্ষা এবং প্রমাণ নথিবদ্ধ করাকে গুরুত্ব দিই।'],
+    body: ['I am a self-directed, hands-on learner working across practical software development, Android computing, AI experimentation, Linux environments and digital operations.\\n\\nI approach engineering by understanding requirements, respecting system boundaries, implementing maintainable changes, testing outcomes and documenting evidence.\\n\\nAlongside technical work, I have practical experience in office administration and day-to-day operational coordination, including documentation, records, communication and workflow support.', 'আমি নিজ উদ্যোগে হাতে-কলমে শিখি এবং ব্যবহারিক সফটওয়্যার উন্নয়ন, অ্যান্ড্রয়েড কম্পিউটিং, কৃত্রিম বুদ্ধিমত্তা, লিনাক্স পরিবেশ ও ডিজিটাল কার্যক্রমে কাজ করি।\\n\\nপ্রয়োজন বোঝা, সিস্টেমের সীমা মানা, রক্ষণাবেক্ষণযোগ্য সমাধান তৈরি, পরীক্ষা এবং প্রমাণ নথিবদ্ধ করাকে গুরুত্ব দিই।\\n\\nকারিগরি কাজের পাশাপাশি নথিপত্র, রেকর্ড, যোগাযোগের সমন্বয় এবং দৈনন্দিন দাপ্তরিক কার্যক্রমে বাস্তব অভিজ্ঞতা রয়েছে।'],
     cta: ['View selected work', 'নির্বাচিত কাজ দেখুন']
   },
   {
@@ -58,4 +58,14 @@ export const channels = [
   ['About.me', 'about.me/soobujmiah', 'https://about.me/soobujmiah'],
   ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
   ['WhatsApp', 'wa.me/8801617040846', 'https://wa.me/8801617040846']
+];
+
+export const serviceDescriptions = [
+  ['Native Android application architecture, interface implementation, feature integration, testing and build/release workflows.', 'নেটিভ অ্যান্ড্রয়েড অ্যাপের কাঠামো তৈরি, ব্যবহারকারী ইন্টারফেস বাস্তবায়ন, ফিচার সংযুক্তি, পরীক্ষা এবং বিল্ড ও রিলিজ কার্যপ্রবাহ।'],
+  ['Android setup, software configuration, app issues, connectivity and practical device troubleshooting. This is separate from application development.', 'অ্যান্ড্রয়েড সেটআপ, সফটওয়্যার কনফিগারেশন, অ্যাপের সমস্যা, সংযোগ এবং ব্যবহারিক ডিভাইস সমস্যা নির্ণয়। এটি অ্যাপ উন্নয়ন থেকে আলাদা।'],
+  ['Windows and Linux setup, software installation, drivers, development environments, common system troubleshooting and practical maintenance.', 'উইন্ডোজ ও লিনাক্স সেটআপ, সফটওয়্যার ইনস্টলেশন, ড্রাইভার, উন্নয়ন পরিবেশ, সাধারণ সিস্টেম সমস্যা নির্ণয় এবং ব্যবহারিক রক্ষণাবেক্ষণ।'],
+  ['Responsive websites, landing pages, business websites, frontend implementation, content structure, SEO basics and website maintenance.', 'রেসপনসিভ ওয়েবসাইট, ল্যান্ডিং পেজ, ব্যবসায়িক ওয়েবসাইট, ফ্রন্টএন্ড বাস্তবায়ন, কনটেন্ট কাঠামো, প্রাথমিক এসইও এবং ওয়েবসাইট রক্ষণাবেক্ষণ।'],
+  ['Local AI and LLM experimentation, model-runtime integration, agent workflows and privacy-conscious automation. Experimental scope is distinguished from production-ready delivery.', 'স্থানীয় এআই ও এলএলএম পরীক্ষা, মডেল রানটাইম সংযুক্তি, এজেন্ট কার্যপ্রবাহ এবং গোপনীয়তাসচেতন স্বয়ংক্রিয়করণ। পরীক্ষামূলক কাজকে উৎপাদন-প্রস্তুত সেবার দাবি থেকে আলাদা রাখা হয়।'],
+  ['Document preparation, record organisation, communication coordination and routine office workflow support.', 'নথি প্রস্তুত, রেকর্ড গোছানো, যোগাযোগের সমন্বয় এবং নিয়মিত দাপ্তরিক কার্যপ্রবাহে সহায়তা।'],
+  ['Requirement analysis, technology selection, software and system troubleshooting, setup guidance and practical technical assessment.', 'প্রয়োজন বিশ্লেষণ, প্রযুক্তি নির্বাচন, সফটওয়্যার ও সিস্টেম সমস্যা নির্ণয়, সেটআপ নির্দেশনা এবং ব্যবহারিক কারিগরি মূল্যায়ন।']
 ];
