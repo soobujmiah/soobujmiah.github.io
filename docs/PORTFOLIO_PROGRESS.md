@@ -122,5 +122,6 @@ For each future session, append:
 - **Reference research:** Unseen Studio was reviewed for immersive interaction principles. Its live site exposes drag-to-explore, project filters, click-and-hold and sound controls. We will create an original JAZARI experience, not copy its design or assets.
 - **New documents:** `docs/PORTFOLIO_AUDIT_2027-01-01.md` and `docs/JAZARI_3D_PRODUCTION_SPEC.md`.
 - **Master prompt correction:** Hero headline corrected to the canonical professional title; detailed 3D specification made mandatory.
+- **Documentation read-back:** Passed; all six canonical instruction/spec/audit/progress documents were fetched again from `main` after the updates.
 - **Next exact action:** Read the new production spec, audit the available local toolchain and choose the smallest viable architecture; then build and verify one mobile-first cinematic vertical slice.
 
