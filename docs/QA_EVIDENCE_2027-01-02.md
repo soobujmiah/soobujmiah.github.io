@@ -4,8 +4,8 @@
 
 - Repository: soobujmiah/soobujmiah.github.io
 - Branch: feat/immersive-portfolio-foundation
-- Commit: 93950bcb2b4ac7c6e322983efd3ac1664669a672
-- Workflow run: [53197797147](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53197797147)
+- Commit: 1876f360a5c607f421fff08964d4984ac6dc13fb
+- Workflow run: [53198114910](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53197797147)
 - Result: **success**
 - Node.js: 22.24.0
 - npm: 10.9.9
@@ -17,7 +17,7 @@
 | npm ci | Pass; 0 vulnerabilities reported |
 | npm run typecheck | Pass |
 | npm run lint | Pass |
-| npm test | 10/10 pass |
+| npm test | 11/11 pass |
 | npm run build | Pass; ten static routes generated |
 | npm run qa | 97/97 pass |
 
@@ -51,6 +51,11 @@ Additional checks:
 ## Findings and fixes
 
 The first route QA run reported label-content-name-mismatch on all ten pages. The visible wordmark and navigation landmark had overriding accessible names that did not match their visible labels. Those overriding labels were removed, the route generator was adjusted to preserve the locale-specific navigation, and the subsequent CI run passed axe on all ten routes.
+
+## Additional content coverage
+
+- About page contains expanded multi-paragraph professional/engineering approach content in both languages.
+- Services page contains seven scoped, locale-specific descriptions; the content invariant checks both language entries.
 
 ## Limitations
 
