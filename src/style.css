@@ -2174,3 +2174,69 @@ html[lang="bn"] .language-switch { letter-spacing: 0; }
   .route-channels { border-left: 0; }
   .route-channels li { padding-left: 0.5rem; }
 }
+
+/* Professional experience timeline on the About route. */
+.experience-section {
+  margin-top: 4.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+.experience-heading {
+  display: grid;
+  grid-template-columns: minmax(130px, 0.55fr) minmax(0, 1.45fr);
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+.experience-heading h2 {
+  max-width: 760px;
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+.experience-list {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.experience-item {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) minmax(150px, 0.42fr);
+  gap: 1.3rem;
+  padding: 1.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.experience-number {
+  color: var(--green);
+  font: 0.62rem var(--mono);
+  padding-top: 0.3rem;
+}
+.experience-main h3 {
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  line-height: 1.3;
+}
+.experience-company {
+  margin-top: 0.35rem;
+  color: var(--green);
+  font-size: 0.88rem;
+}
+.experience-detail {
+  max-width: 720px;
+  margin-top: 0.8rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.experience-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--muted-dim);
+  font: 0.62rem var(--mono);
+  line-height: 1.6;
+  text-align: right;
+}
+html[lang="bn"] .experience-meta { font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif; }
+@media (max-width: 760px) {
+  .experience-heading { grid-template-columns: 1fr; gap: 1rem; }
+  .experience-item { grid-template-columns: 30px minmax(0, 1fr); gap: 0.7rem; }
+  .experience-meta { grid-column: 2; flex-direction: row; flex-wrap: wrap; text-align: left; font-size: 0.58rem; }
+}
