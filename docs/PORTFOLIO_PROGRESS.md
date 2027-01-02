@@ -1,8 +1,8 @@
 # Portfolio Progress
 
 **Active branch:** `feat/immersive-portfolio-foundation`
-**Latest CI-verified code head:** `6f5adbee8621c47464533a411f89b963d76eca1c`
-**CI:** [Run 53198915387 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198915387)
+**Latest CI-verified code head:** `8043947db4b309ae1a768368e635a99262a295fd`
+**CI:** [Run 53199124473 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198915387)
 **Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, unmerged, draft.
 **Release boundary:** no merge, production deployment, DNS or account-setting changes.
 **Budget policy:** zero paid services, credits, subscriptions, paid assets or GPU rental.
@@ -18,7 +18,7 @@
 | M4 — SEO and language alternates | **CI verified** | Ten canonical URLs, reciprocal `en`/`bn`/`x-default` alternates, route-specific title/description and a ten-entry sitemap were checked in browser QA. Search Console token remains unavailable; none was invented. |
 | M5 — Cinematic environment and interaction | Foundation retained; responsive QA passed | Existing procedural Three.js/WebGL2 environment is reused as a background layer. It is not represented as a Digital Twin. Headless responsive checks passed; physical-device performance remains unmeasured. |
 | M6 — Personal Digital Twin | Blocked on private references and modelling toolchain | No mesh, rig, animation or GLB exists. Request private reference photos only when modelling is ready; do not commit raw photos to this public repository. |
-| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53198915387 passed typecheck, lint, 11 Vitest tests, production build and 107/107 Playwright/axe checks. See `docs/QA_EVIDENCE_2027-01-02.md`. |
+| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53199124473 passed typecheck, lint, 11 Vitest tests, production build and 107/107 Playwright/axe checks. See `docs/QA_EVIDENCE_2027-01-02.md`. |
 | M8 — Merge and production deployment | Not authorised | PR #1 remains open/draft. No merge or deployment. |
 
 ## Changes made in the latest continuation
@@ -40,7 +40,7 @@
 
 ## Verification evidence
 
-- CI run: 53198915387, commit 6f5adbee8621c47464533a411f89b963d76eca1c, conclusion success.
+- CI run: 53199124473, commit 8043947db4b309ae1a768368e635a99262a295fd, conclusion success. The latest job record confirms every step completed successfully, including install, typecheck, lint, Vitest, production build and Playwright/axe QA.
 - `npm ci`: passed.
 - `npm run typecheck`: passed.
 - `npm run lint`: passed.
@@ -65,6 +65,14 @@
 - The personal Digital Twin has no mesh, rig, animation or GLB; private owner references are still required at the modelling stage.
 - Search Console verification remains blocked because no owner-verified token was found.
 - The content is a first-pass bilingual draft and requires native-language editorial review, especially About, project detail depth and service wording.
+
+## Current repository state (checked 2027-01-02)
+
+- Latest feature branch head: `8043947db4b309ae1a768368e635a99262a295fd`.
+- Latest CI run 53199124473: success; all workflow steps completed successfully.
+- PR #1: open, draft, unmerged; GitHub reports mergeable.
+- Branch comparison: feature branch is 74 commits ahead and 2 commits behind `main`. The two base-branch commits are the previously documented temporary add/revert incident; the current `main` tree has no net file changes from that incident. Do not force-push or rewrite history.
+- No production deployment has been made.
 
 ## Next actions
 
