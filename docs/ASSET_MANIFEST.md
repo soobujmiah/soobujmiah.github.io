@@ -15,7 +15,7 @@
 | GSAP | npm dependency `gsap@3.14.2` | GreenSock | GSAP standard licence | Runtime dependency; motion choreography |
 | TypeScript, Vite, Vitest, Playwright, axe-core, ESLint | dev dependencies | Upstream projects | Upstream open-source licences (see `package-lock.json`) | Development only |
 | Typography | CSS system font stacks | Local operating-system fonts | n/a | Implemented; no external font request |
-| Personal Digital Twin blockout | Private hosted 3D scene, revision 2 | Procedural geometry created for Sobuj Miah using private owner photo references | Owner-directed work; no third-party model asset | 36 body/face/clothing parts; 15-bone armature; idle action. **Not likeness-approved or integrated.** |
+| Personal Digital Twin blockout | Private hosted 3D scene, revision 3 | Procedural geometry created for Sobuj Miah using private owner photo references | Owner-directed work; no third-party model asset | 51 body/face/clothing parts; 15-bone armature; idle action. **Not likeness-approved or integrated.** |
 | Digital Twin GLB export | Private hosted scene export, 946,508 bytes | Blender-compatible scene export | Owner-directed work; review required | Exists but not visually inspected, independently validated or added to public repository |
 | Private reference photographs | Not in repository | Owner | Private; do not publish raw source | Received in conversation; not committed |
 | Additional 3D models, textures, sounds, fonts | None recorded | — | — | Not present |
