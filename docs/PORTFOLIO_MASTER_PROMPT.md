@@ -1,3 +1,5 @@
+> **HISTORICAL / SUPERSEDED:** This document records an earlier single-page JAZARI concept. The current owner-approved direction is in [PORTFOLIO_DIRECTION_2027-01-01.md](PORTFOLIO_DIRECTION_2027-01-01.md): 10 route pages (five English + five Bangla), Contact separate in each language, and the owner's personal Digital Twin instead of a fictional JAZARI robot. Do not implement this historical character or single-page architecture.
+
 # JAZARI — Portfolio Master Prompt & Canonical Creative Specification
 
 **Owner:** Sobuj Miah  

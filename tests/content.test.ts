@@ -1,0 +1,90 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { pages, projects, channels, serviceDescriptions, origin } from '../scripts/page-data.mjs';
+
+describe('bilingual route architecture', () => {
+  it('defines exactly five page types in each locale', () => {
+    expect(pages.map((page) => page.key)).toEqual(['home', 'about', 'projects', 'services', 'contact']);
+    expect(pages).toHaveLength(5);
+  });
+
+  it('defines ten unique, paired, slash-normalised routes', () => {
+    const routes = pages.flatMap((page) => [page.en, page.bn]);
+    expect(routes).toHaveLength(10);
+    expect(new Set(routes).size).toBe(10);
+    expect(routes).toContain('/');
+    for (const route of routes.filter((item) => item !== '/')) expect(route.endsWith('/')).toBe(true);
+    for (const page of pages) {
+      expect(page.en).toBeTruthy();
+      expect(page.bn).toMatch(/^\/bn\//);
+    }
+  });
+
+  it('provides complete locale-specific title, description, heading and copy', () => {
+    for (const page of pages) {
+      for (const field of ['title', 'description', 'heading', 'lead', 'body', 'cta']) {
+        expect(page[field], `${page.key} missing ${field}`).toHaveLength(2);
+        expect(page[field][0].trim().length).toBeGreaterThan(0);
+        expect(page[field][1].trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('keeps Bangla page UI labels in Bangla script, apart from proper project names', () => {
+    const bn = pages.map((page) => [page.title[1], page.heading[1], page.lead[1], page.body[1], page.cta[1]].join(' ')).join(' ');
+    expect(bn).toMatch(/[\u0980-\u09FF]/);
+    expect(bn).not.toMatch(/\b(Home|About|Projects|Services|Contact|View repository|Open page)\b/);
+  });
+
+  it('uses reciprocal English and Bangla alternate routes in the generator', () => {
+    const generator = readFileSync(resolve(process.cwd(), 'scripts/generate-pages.mjs'), 'utf8');
+    const renderer = readFileSync(resolve(process.cwd(), 'scripts/render-route.mjs'), 'utf8');
+    const routeImplementation = `${generator}\\n${renderer}`;
+    expect(routeImplementation).toContain('hreflang="en"');
+    expect(routeImplementation).toContain('hreflang="bn"');
+    expect(routeImplementation).toContain('hreflang="x-default"');
+    expect(generator).toContain('sitemap.xml');
+    expect(routeImplementation).toContain('canonical');
+  });
+});
+
+describe('approved public content', () => {
+  it('lists exactly four projects in the approved order', () => {
+    expect(projects.map(([name]) => name)).toEqual(['Ternux', 'ADT', 'DroidNux', 'Songjog']);
+  });
+
+  it('keeps each project linked to its repository', () => {
+    expect(projects.map(([, , , href]) => href)).toEqual([
+      'https://github.com/soobujmiah/ternux',
+      'https://github.com/soobujmiah/adt',
+      'https://github.com/soobujmiah/droidnux',
+      'https://github.com/soobujmiah/songjog'
+    ]);
+  });
+
+
+  it('provides seven scoped service descriptions in both locales', () => {
+    expect(serviceDescriptions).toHaveLength(7);
+    for (const [english, bangla] of serviceDescriptions) {
+      expect(english.length).toBeGreaterThan(40);
+      expect(bangla).toMatch(/[ঀ-৿]/);
+      expect(bangla.length).toBeGreaterThan(40);
+    }
+  });
+
+  it('publishes only the seven approved contact channels', () => {
+    expect(channels.map(([name]) => name)).toEqual(['GitHub', 'LinkedIn', 'Telegram', 'DEV Community', 'About.me', 'Email', 'WhatsApp']);
+    expect(channels).toHaveLength(7);
+  });
+
+  it('keeps the approved canonical origin', () => {
+    expect(origin).toBe('https://soobujmiah.github.io');
+  });
+
+  it('does not include cancelled JAZARI or LAI public content', () => {
+    const content = JSON.stringify({ pages, projects, channels }).toLowerCase();
+    expect(content).not.toContain('jazari');
+    expect(content).not.toMatch(/\blai\b/);
+  });
+});

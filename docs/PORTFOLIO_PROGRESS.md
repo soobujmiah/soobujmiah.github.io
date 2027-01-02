@@ -1,127 +1,84 @@
-# Portfolio Progress & Handoff
+# Portfolio Progress
 
-**Project:** JAZARI — Sobuj Miah's cinematic engineering portfolio  
-**Repository:** https://github.com/soobujmiah/soobujmiah.github.io  
-**Default branch observed:** `main`  
-**Baseline recorded:** 2027-01-01  
-**Current overall status:** Documentation baseline + initial repository audit + detailed 3D production specification saved; application implementation not started.
+**Active branch:** `feat/immersive-portfolio-foundation`
+**Latest CI-verified code head:** `8043947db4b309ae1a768368e635a99262a295fd`
+**CI:** [Run 53199124473 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198915387)
+**Draft PR:** [#1](https://github.com/soobujmiah/soobujmiah.github.io/pull/1) — open, unmerged, draft.
+**Release boundary:** no merge, production deployment, DNS or account-setting changes.
+**Budget policy:** zero paid services, credits, subscriptions, paid assets or GPU rental.
 
-> This file is the live handoff record. Update it whenever work advances. Do not infer implementation progress from the existence of this plan.
+## Milestone status
 
-## 1. Approved baseline
-
-- [x] Clean-slate portfolio direction established.
-- [x] Exactly five sections approved: Home / The Awakening; About / Meet the Maintainer; Projects / The Engineering Universe; Services / What We Can Build or Offer; Contact / Open a Connection.
-- [x] Central male humanoid digital companion named **JAZARI**.
-- [x] JAZARI's visual language: modern, modest, Islamic-inspired through restrained geometric detailing; no exaggerated religious costume or symbols.
-- [x] Professional title: **An Independent Software and System Engineer**.
-- [x] Self-educated/autodidact may be mentioned briefly and naturally; do not foreground lack of formal education.
-- [x] Exactly four public portfolio projects, in historical sequence: **Ternux → ADT → DroidNux → Songjog**.
-- [x] Current priority is distinct from presentation order: DroidNux is the primary engineering focus; Songjog is the next business/product focus.
-- [x] LAI is excluded from the portfolio and will be phased out/archived as capabilities consolidate into DroidNux.
-- [x] Services include Android software development, Android device support, Windows/Linux computer support, web/digital solutions, AI/automation, office administration/business operations, and technical consultation.
-- [x] Exactly seven public contact channel categories: GitHub, LinkedIn, Telegram, DEV Community, About.me, email, WhatsApp.
-- [x] Engineering method: Understand → Architect → Build → Test → Diagnose & Resolve → Verify → Document.
-- [x] Small JAZARI name-origin note, discoverable but visually secondary.
-- [x] Documentation and persistent agent instructions established.
-
-## 2. Milestone tracker
-
-| ID | Milestone | Status | Evidence |
-|---|---|---|---|
-| M0 | Creative direction and content baseline | Approved | Owner decisions recorded in master prompt |
-| M1 | Repository and architecture audit | Partially complete | `docs/PORTFOLIO_AUDIT_2027-01-01.md`; repository tree inspected, but Actions/deployment endpoints and local toolchain remain unverified |
-| M2 | Technical architecture and asset pipeline | Specified, not implemented | `docs/JAZARI_3D_PRODUCTION_SPEC.md`; stack/toolchain selection still requires environment audit |
-| M3 | JAZARI character/hero prototype | Not started | No Blender source, rig, GLB, scene or runtime prototype exists in inspected tree |
-| M4 | Five-section implementation | Not started | Pending M3 and content integration |
-| M5 | Responsive, accessibility and performance hardening | Not started | Pending implementation |
-| M6 | SEO, metadata, link and content verification | Not started | Pending implementation |
-| M7 | Final QA and deployment readiness | Not started | Pending all prior gates |
-
-## 3. Repository baseline evidence
-
-- Repository: `soobujmiah/soobujmiah.github.io`
-- Default branch observed through connected GitHub access: `main`.
-- At the time of baseline inspection, root contained only `README.md` (23 bytes). This is an observation from 2027-01-01, not a substitute for a fresh audit before implementation.
-- Existing `README.md` was replaced with a documentation pointer.
-- This session created the persistent instructions and documentation files listed below.
-- No application source, design, dependencies, build configuration, assets, tests, or deployment workflow were implemented or verified in this session.
-
-## 4. Documentation files established
-
-- [x] `AGENTS.md` — persistent agent instructions.
-- [x] `docs/README.md` — documentation index and handoff contract.
-- [x] `docs/PORTFOLIO_MASTER_PROMPT.md` — canonical master prompt and complete creative/technical specification.
-- [x] `docs/PORTFOLIO_PROGRESS.md` — this live status file.
-- [x] `docs/PORTFOLIO_AUDIT_2027-01-01.md` — evidence-based initial repository audit.
-- [x] `docs/JAZARI_3D_PRODUCTION_SPEC.md` — detailed 3D character, environment, animation, WebGL and cinematic production requirements.
-
-## 5. Contact data verification
-
-| Channel | Current baseline | Publication status |
+| Milestone | Status | Evidence / remaining work |
 |---|---|---|
-| GitHub | https://github.com/soobujmiah | Ready |
-| Telegram | https://t.me/soobujmiah | Ready |
-| About.me | https://about.me/soobujmiah | Verify live before publication |
-| Email | soobujmiah@gmail.com | Owner-confirmed |
-| WhatsApp | Preserve the currently working owner-provided conversation URL; historical context records https://wa.me/soobujmiah | Must test exact link before publication; do not rewrite or replace |
-| LinkedIn | Canonical profile URL not conclusively established in this baseline | Resolve from the owner's actual public profile; do not guess |
-| DEV Community | Canonical profile URL not conclusively established in this baseline | Resolve from the owner's actual public profile; do not guess |
+| M0 — Full repository audit | Complete for GitHub-visible repository state | Repository metadata, branches, PR, tree, source, dependencies, tests, CI, docs and asset pipeline inspected. See audit record. |
+| M1 — Policy and architecture reconciliation | Implemented | Current direction specifies five English + five Bangla pages, separate Contact pages, personal Digital Twin and zero-paid constraints. Historical JAZARI/single-page specs are superseded. |
+| M2 — Ten-route static and development architecture | **CI verified** | Build generated ten static HTML routes. Playwright returned HTTP 200 for every production route and every direct Vite development route, with correct locale and H1. |
+| M3 — Bilingual content and language integrity | First-pass content implemented; editorial review pending | Locale-specific copy, navigation, detailed seven-service descriptions, project summaries, skip link, menu labels and fallback text are present. A native-language editorial pass is still required. |
+| M4 — SEO and language alternates | **CI verified** | Ten canonical URLs, reciprocal `en`/`bn`/`x-default` alternates, route-specific title/description and a ten-entry sitemap were checked in browser QA. Search Console token remains unavailable; none was invented. |
+| M5 — Cinematic environment and interaction | Foundation retained; responsive QA passed | Existing procedural Three.js/WebGL2 environment is reused as a background layer. It is not represented as a Digital Twin. Headless responsive checks passed; physical-device performance remains unmeasured. |
+| M6 — Personal Digital Twin | Blocked on private references and modelling toolchain | No mesh, rig, animation or GLB exists. Request private reference photos only when modelling is ready; do not commit raw photos to this public repository. |
+| M7 — Tests and release QA | **CI verified** | GitHub Actions run 53199124473 passed typecheck, lint, 11 Vitest tests, production build and 107/107 Playwright/axe checks. See `docs/QA_EVIDENCE_2027-01-02.md`. |
+| M8 — Merge and production deployment | Not authorised | PR #1 remains open/draft. No merge or deployment. |
 
-Only these seven channels may appear. Do not add other social networks.
+## Changes made in the latest continuation
 
-## 6. Open decisions / blockers
+- Added `scripts/page-data.mjs` as the shared bilingual page/project/contact/service data source.
+- Added `scripts/render-route.mjs` as the shared HTML renderer for production generation and development requests.
+- Added `scripts/generate-pages.mjs` to emit ten static HTML routes and a reciprocal hreflang sitemap after Vite build.
+- Added Vite development middleware that renders direct bilingual URLs before the SPA fallback.
+- Replaced the obsolete single-page HTML source with a static route template while retaining the existing procedural 3D environment foundation.
+- Added responsive route-page, project-card, service-card and contact-channel styling.
+- Updated the build command to run the static route generator.
+- Replaced single-page Vitest assumptions with ten-route, locale, project, contact, service and SEO invariants.
+- Expanded Playwright/axe QA to check both production routes and all ten direct Vite development routes.
+- Localized Bangla navigation state, page controls, project summaries, service labels and no-JavaScript fallback copy.
+- Expanded About copy in both languages and added detailed descriptions for all seven service categories.
+- Corrected accessible-name mismatch and direct-route rendering defects discovered by browser QA.
+- Updated GitHub Actions `checkout` and `setup-node` to Node 24-compatible releases.
+- No application dependencies were added or removed. No paid service was used.
 
-1. Canonical LinkedIn profile URL must be identified from the actual profile.
-2. Canonical DEV Community profile URL must be identified from the actual profile.
-3. Exact current WhatsApp conversation URL must be opened/tested before publication. Preserve the owner's current working URL.
-4. Refresh the repository audit, inspect GitHub Actions/Pages deployment state and inspect the actual local toolchain before selecting the implementation stack.
-5. Determine whether a custom JAZARI 3D model can be created/commissioned or whether a licensed model can be adapted. Do not use an unlicensed character asset.
-6. Establish measurable mobile performance budgets after the initial technical audit and prototype.
+## Verification evidence
 
-## 7. Next actions
+- CI run: 53199124473, commit 8043947db4b309ae1a768368e635a99262a295fd, conclusion success. The latest job record confirms every step completed successfully, including install, typecheck, lint, Vitest, production build and Playwright/axe QA.
+- `npm ci`: passed.
+- `npm run typecheck`: passed.
+- `npm run lint`: passed.
+- `npm test`: 11/11 passed.
+- `npm run build`: passed; generated ten static routes and reciprocal language alternates.
+- `npm run qa`: 107/107 passed.
+- All ten production routes returned HTTP 200, had the expected document language, route-specific canonical URL, three hreflang alternates, five navigation links and one H1.
+- All ten production routes passed axe accessibility with zero violations and had no browser runtime errors.
+- All ten direct Vite development routes returned HTTP 200 with the correct locale and page heading.
+- Four project cards, seven service cards and seven contact channels passed their count checks.
+- All ten production routes passed mobile-width overflow checks at 390 px. Home, Projects, Services and Contact passed 834 px and 1440 px responsive overflow checks.
+- Bangla mobile menu opened and closed with Escape.
+- Sitemap contained ten routes and reciprocal English/Bangla alternates.
+- The first development-route QA exposed that Vite's SPA fallback returned generic content. Middleware was added ahead of fallback and all ten direct-route checks passed in the final CI run.
+- The first middleware QA iteration had an invalid diagnostic regex; corrected before the final successful run.
 
-1. Perform M1 read-only repository audit: root/tree, current branch, existing files, GitHub Pages configuration, Actions, dependency/build state, and repository policies.
-2. Report findings and propose the smallest suitable architecture before introducing dependencies.
-3. Create an asset and character specification for JAZARI.
-4. Prototype the hero and validate on mobile before implementing all sections.
-5. Continue milestone-by-milestone, updating this file after each meaningful change.
+## Limitations and open gates
 
-## 8. Verification log
+- The 3D chunk remains approximately 620.45 kB (174.86 kB gzip); Vite emits the existing large-chunk warning. Optimisation requires measured profiling.
+- CI uses headless Chromium/SwiftShader. No physical Android GPU, thermal, frame-rate, battery or touch-feel testing has been performed.
+- Lighthouse has not been run. No production deployment or live-host verification was performed.
+- The personal Digital Twin has no mesh, rig, animation or GLB; private owner references are still required at the modelling stage.
+- Search Console verification remains blocked because no owner-verified token was found.
+- The content is a first-pass bilingual draft and requires native-language editorial review, especially About, project detail depth and service wording.
 
-| Date | Check | Result | Evidence / notes |
-|---|---|---|---|
-| 2027-01-01 | Connected GitHub repository lookup | Passed | Repository `soobujmiah/soobujmiah.github.io`, default branch `main` |
-| 2027-01-01 | Root listing | Passed | Only `README.md` was listed at baseline |\n| 2027-01-01 | Documentation write and read-back | Passed | `AGENTS.md`, `README.md`, `docs/README.md`, `docs/PORTFOLIO_MASTER_PROMPT.md`, and `docs/PORTFOLIO_PROGRESS.md` fetched successfully from `main` after creation |
-| 2027-01-01 | Application build/test | Not run | No application implementation audited or built |
-| 2027-01-01 | Live website/deployment | Not checked | No deployment claim |
+## Current repository state (checked 2027-01-02)
 
-## 9. Update template
+- Latest feature branch head: `8043947db4b309ae1a768368e635a99262a295fd`.
+- Latest CI run 53199124473: success; all workflow steps completed successfully.
+- PR #1: open, draft, unmerged; GitHub reports mergeable.
+- Branch comparison: feature branch is 74 commits ahead and 2 commits behind `main`. The two base-branch commits are the previously documented temporary add/revert incident; the current `main` tree has no net file changes from that incident. Do not force-push or rewrite history.
+- No production deployment has been made.
 
-For each future session, append:
+## Next actions
 
-- **Date / agent / branch / commit:**
-- **Milestone:**
-- **Work completed:**
-- **Files changed:**
-- **Commands/checks executed:**
-- **Evidence and results:**
-- **Failures or unresolved risks:**
-- **Owner decisions needed:**
-- **Next exact action:**
-
-
-## 10. Audit and specification update — 2027-01-01
-
-- **Repository audit:** Initial read-only audit completed against the connected GitHub repository. The inspected `main` tree contains six documentation files only; no application source, package manifest, build config, public assets, 3D model, Blender source, test suite or workflow file was present.
-- **Branch:** Only `main` returned; branch protection reported disabled.
-- **GitHub Pages:** Repository metadata reports Pages enabled; successful/current deployment was not verified.
-- **Actions/deployments:** Connector rejected the workflow/deployment endpoint requests; status remains unknown and must not be described as absent.
-- **Build/tests/performance:** Not run; no application source available in the inspected tree.
-- **Video:** The supplied recording is a visual prototype reference only; no corresponding source/assets were found in the repository.
-- **Reference research:** Unseen Studio was reviewed for immersive interaction principles. Its live site exposes drag-to-explore, project filters, click-and-hold and sound controls. We will create an original JAZARI experience, not copy its design or assets.
-- **New documents:** `docs/PORTFOLIO_AUDIT_2027-01-01.md` and `docs/JAZARI_3D_PRODUCTION_SPEC.md`.
-- **Master prompt correction:** Hero headline corrected to the canonical professional title; detailed 3D specification made mandatory.
-- **Documentation read-back:** Passed; all six canonical instruction/spec/audit/progress documents were fetched again from `main` after the updates.
-- **Next exact action:** Read the new production spec, audit the available local toolchain and choose the smallest viable architecture; then build and verify one mobile-first cinematic vertical slice.
-
+1. Editorially review About, Projects and Services copy in both languages without inventing claims.
+2. Review visual output and motion behaviour on a real Android device; inspect GPU/thermal cost before enabling heavy scene defaults.
+3. Profile the Three.js scene chunk and reduce initial visualisation cost only where measurements justify it.
+4. Add page-specific project evidence and clearly scoped case-study detail without fabricated metrics or delivery claims.
+5. Continue Digital Twin modelling only after private reference intake and free-toolchain checks.
+6. Keep PR #1 open/draft; merge and deploy only after explicit owner approval.

@@ -1,16 +1,20 @@
-# Portfolio Project Documentation
+# Portfolio Documentation
 
-This directory is the persistent working record for the clean-slate JAZARI portfolio.
+## Current source of truth
 
-| File | Purpose | Update rule |
-|---|---|---|
-| [PORTFOLIO_MASTER_PROMPT.md](PORTFOLIO_MASTER_PROMPT.md) | Canonical creative direction, complete content, architecture, implementation requirements and acceptance criteria | Change only when the owner approves a durable direction change |
-| [PORTFOLIO_PROGRESS.md](PORTFOLIO_PROGRESS.md) | Current milestone, implementation status, evidence, blockers and next actions | Update during every work session |
-| [PORTFOLIO_AUDIT_2027-01-01.md](PORTFOLIO_AUDIT_2027-01-01.md) | Evidence-based initial repository audit and current gaps | Refresh when repository state changes |
-| [JAZARI_3D_PRODUCTION_SPEC.md](JAZARI_3D_PRODUCTION_SPEC.md) | Detailed character, Blender, environment, mesh, rig, animation, WebGL, shader and cinematic pipeline | Follow during design and implementation; owner-approved changes only |
-| [README.md](README.md) | This documentation index | Update when documentation structure changes |
+- [Portfolio Direction — Bilingual Pages, Personal Digital Twin & Free-Only Build](PORTFOLIO_DIRECTION_2027-01-01.md) — current owner-approved 10-route bilingual architecture, visual direction, Digital Twin and budget rules.
+- [Portfolio Progress](PORTFOLIO_PROGRESS.md) — current milestones, evidence, blockers and next action.
+- [Digital Twin Free Pipeline](DIGITAL_TWIN_FREE_PIPELINE.md) — free-only reconstruction/modelling workflow, intake and current blocker.
+- [Asset Manifest](ASSET_MANIFEST.md) — provenance, licence and status of source/runtime assets.
+- [QA Evidence](QA_EVIDENCE_2027-01-01.md) — historical evidence for the five-section foundation; not evidence for the new 10-route implementation.
+- [Assets source and pipeline](../assets-source/README.md) — private-reference intake, storyboard, Blender export helper and GLB validator.
 
-Repository-level [AGENTS.md](../AGENTS.md) instructs every coding agent to read these documents before work.
+## Historical / supporting documents
 
-## Session handoff contract
-At session start, read `AGENTS.md`, this index, the master prompt and progress file. Inspect the actual repository state before acting. At session end, update progress with exact paths, commands, test outcomes and the next actionable step. Do not claim completion without evidence.
+- [Portfolio Master Prompt](PORTFOLIO_MASTER_PROMPT.md) — historical content/design context. Its single-page/JAZARI direction is superseded by the current direction document.
+- [Initial Repository Audit](PORTFOLIO_AUDIT_2027-01-01.md) — original documentation-only baseline. It is not the current branch audit.
+- [JAZARI 3D Production Spec](JAZARI_3D_PRODUCTION_SPEC.md) — cancelled fictional-character specification; historical only and must not be used to create a robot.
+
+## Current implementation note
+
+The existing feature branch contains a verified five-section single-page foundation and procedural Three.js environment. It does not yet implement the required English and Bangla route pairs. Its prior 20/20 Vitest and 40/40 browser QA results apply only to that old structure. Re-run and replace architecture-specific tests after migration.
