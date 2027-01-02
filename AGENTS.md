@@ -50,6 +50,10 @@ This repository is the canonical source of truth for the Sobuj Miah portfolio.
 - The hosted scene has a committed GLB export, but it has not been visually approved, downloaded into the repository, validated against the site's Three.js runtime, or deployed.
 - Owner reference photos were supplied privately in this conversation. They must never be committed to this public repository.
 - Google Search Console verification token is not available in repository evidence; do not invent one.
+- Five private portrait/profile photos are now available in the conversation; never commit them.
+- SnapHead v0.6.1 was checked as a candidate. It requires Linux x86-64 and 14 GiB free disk, and downloads ~4.06 GiB. The current execution container meets architecture/disk/CPU preflight but outbound network is unavailable; no install was completed.
+- SnapHead regional shape parameters are CC BY-NC 4.0. Do not use its output in the public professional portfolio until commercial rights are cleared. Its scalp hairstyle and animation rig are not included.
+- No Desktop Commander device is connected. Do not claim access to the owner's PC.
 
 ## Verification commands
 ```bash
