@@ -2,72 +2,66 @@
 
 **Production:** https://soobujmiah.github.io/
 **Production branch:** `main`
-**Production commit:** `35d98f638b17af9e51d75cbc0c3dcc764034613f`
-**Foundation PR:** [#1 — merged](https://github.com/soobujmiah/soobujmiah.github.io/pull/1)
-**Pages deployment PR:** [#2 — merged](https://github.com/soobujmiah/soobujmiah.github.io/pull/2)
-**Documentation reconciliation PR:** [#3 — open, not merged](https://github.com/soobujmiah/soobujmiah.github.io/pull/3)
+**Production commit:** `032495ab553c4908b2d49883876f175d34558a72`
+**Latest production workflow:** [Run 53264998916 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53264998916)
+**Merged PRs:** [#1 foundation](https://github.com/soobujmiah/soobujmiah.github.io/pull/1), [#2 Pages deployment](https://github.com/soobujmiah/soobujmiah.github.io/pull/2), [#4 mobile overflow and QA evidence](https://github.com/soobujmiah/soobujmiah.github.io/pull/4), [#5 Android face reconstruction feasibility](https://github.com/soobujmiah/soobujmiah.github.io/pull/5)
+**Superseded open PR:** [#3 — historical Digital Twin blockout documentation](https://github.com/soobujmiah/soobujmiah.github.io/pull/3). Its old progress claims must not be treated as current.
 **Budget:** zero paid services, credits, subscriptions, paid assets or GPU rental.
 
-## Milestones
+## Current milestone status
 
 | Milestone | Status | Evidence / remaining work |
 |---|---|---|
-| M0 — Repository and policy audit | Complete for GitHub-visible state | Source, dependencies, scripts, CI, route generator, content model and documentation inspected. |
-| M1 — Ten-route bilingual architecture | **Live and route-checked** | Five English and five Bangla pages; all ten live routes return HTTP 200 with visible main content and H1. |
-| M2 — Content, locale integrity and SEO | Deployed; editorial review remains | Route-specific title/description, canonical URLs, reciprocal hreflang and ten-entry sitemap are present. Native-language editorial review remains. |
-| M3 — Cinematic Three.js environment | Deployed; lab audit passed | Procedural WebGL2 environment is lazy-loaded and has a non-WebGL fallback. Lighthouse homepage scores are 100 across all four categories on desktop and mobile emulation. Physical Android GPU/thermal/battery testing remains unperformed. |
-| M4 — Personal Digital Twin | **Blocked; current hosted blockout rejected** | The procedural character shown in the hosted 3D workspace is visibly disconnected/cartoon-like and does not resemble the supplied photographs. It is not approved, not a Digital Twin, and must not be integrated. A real photo-to-3D reconstruction pipeline is still needed. |
-| M5 — GLB validation and website integration | Not started for an approved model | No approved GLB exists in the public repository. Do not integrate the rejected hosted blockout. |
-| M6 — Final QA and release | Foundation verified; follow-up open | Production CI passed. Local repeat run passed 107/107 browser/axe checks. A follow-up CSS overflow fix and strict zero-overflow assertion are prepared on this branch. |
+| M0 — Repository and policy audit | Complete for GitHub-visible repository state | Main branch, repository metadata, source, dependencies, tests, CI, docs and deployment configuration inspected. |
+| M1 — Bilingual page architecture | **Deployed and CI-verified** | Exactly ten routes: Home, About, Projects, Services and Contact in English and Bangla. |
+| M2 — Content, locale integrity and SEO | Implemented; final editorial review remains | Locale-specific content, titles/descriptions, canonical URLs, reciprocal hreflang and ten-entry sitemap. Verify copy and public contact destinations before calling editorial review complete. |
+| M3 — Cinematic environment | Deployed; lab QA passed | Lazy-loaded Three.js/WebGL2 environment, reduced-motion/fallback support and responsive layout. Lighthouse homepage lab scores: 100 in all four categories on desktop and mobile emulation. Physical Android performance remains unmeasured. |
+| M4 — Digital Twin reconstruction | **Blocked at production-quality reconstruction** | Hosted procedural blockout was rejected for poor likeness. MediaPipe is selected only for capture/landmarks; it is not a complete head reconstruction. No approved personal head GLB exists in the public repository. |
+| M5 — GLB validation and website integration | Not started for an approved model | Requires a realistic owner-approved head/body model and validated GLB. Do not integrate the rejected blockout. |
+| M6 — Production QA and deployment | **Current production CI and deployment passed** | Latest main push run 53264998916: typecheck, lint, content/architecture tests, production build, Playwright browser QA and GitHub Pages deployment all succeeded. Earlier local QA evidence: 107/107 checks. |
 
-## Verified production foundation
+## Production route inventory
 
-- PR #1 and PR #2 are merged. The GitHub Pages deployment workflow completed successfully.
-- All ten approved routes are live: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`, `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`.
-- All ten routes were checked after deployment for HTTP 200, visible main content and a visible H1.
-- Project order is Ternux, ADT, DroidNux, Songjog. LAI is excluded from public portfolio content.
-- The live site is the foundation release, not the finished Digital Twin experience.
+All ten approved routes are deployed:
 
-## Current QA evidence (2027-01-02)
+- English: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`
+- Bangla: `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`
 
-- `npm ci`: passed; npm reported 0 vulnerabilities. Two transitive packages emitted Node engine warnings because sandbox Node was 22.22.1 while their declared minimum is 22.22.2.
-- `npm run typecheck`: pass.
-- `npm run lint`: pass.
-- `npm test`: 11/11 pass.
-- `npm run qa`: 107/107 pass after installing Playwright Chromium into a writable sandbox-local path.
-- Lighthouse on live homepage, desktop: Performance 100, Accessibility 100, Best Practices 100, SEO 100. FCP 0.9 s, LCP 0.9 s, Speed Index 1.2 s, TBT 20 ms, CLS 0.
-- Lighthouse on live homepage, mobile emulation: Performance 100, Accessibility 100, Best Practices 100, SEO 100. FCP 1.3 s, LCP 1.7 s, Speed Index 1.3 s, TBT 20 ms, CLS 0.
-- All seven public contact destinations and all four project repository destinations returned HTTP 200 in the link reachability check. This confirms URL reachability only, not account ownership or content correctness.
-- The 620.78 kB scene chunk (175.00 kB gzip) remains lazy-loaded and triggers Vite's large-chunk warning. Lighthouse showed no measured homepage regression in this run; do not split/refactor without profiling evidence.
-- A 1 px overflow was traced to the rotated decorative orbit on the English and Bangla Services pages. `overflow: clip` was added to the mobile route visual, and QA now requires exactly zero overflow. The rerun passed all 107 checks.
+The ten routes were checked after deployment for HTTP 200, correct locale and visible main content/H1. The public project order is Ternux, ADT, DroidNux, Songjog. LAI is excluded from public portfolio content.
 
-## Digital Twin: explicit rejection and blocker
+## Verification evidence
 
-- The hosted procedural blockout was opened on the owner's Android browser. The screenshot showed disconnected floating primitive parts and a cartoon-like silhouette, not a recognisable likeness.
-- The blockout is rejected. Its exported GLB, if present in the private hosted project, is not approved for website use. Previous part counts, rig details and file sizes do not establish likeness or production readiness.
-- No face model generated from the owner's photographs has been visually validated. No photorealistic or likeness-complete claim is permitted.
-- SnapHead was evaluated as a possible route but is not a suitable cleared solution: its published runtime targets Linux x86-64, the current device is Android ARM64, and its regional shape parameters carry CC BY-NC 4.0 terms. It must not be used for a public/commercial portfolio output without rights resolution.
-- No PC is available or connected. Termux/Ternux are the available local environments.
-- Next technical path: research and test a genuinely Android/ARM64-compatible, free/open-source multi-view reconstruction route that can run in Termux or an available hosted free execution environment. Verify licence, runtime, memory and output quality before committing to it. If none exists within the free constraint, report the concrete blocker rather than create another generic model.
-- Raw reference photographs remain private and must not be committed to this public repository.
+- PR #4 merged at `49460389efddaf325d2fcf41db41d67c0eabfcf3`; PR #5 merged at `032495ab553c4908b2d49883876f175d34558a72`.
+- Latest push workflow 53264998916 completed successfully. Its verification job passed TypeScript typecheck, lint, content/architecture tests, production build and Playwright browser QA. The GitHub Pages deployment job also completed successfully.
+- Previously recorded local checks: `npm run typecheck`, `npm run lint`, `npm test` (11/11), `npm run qa` (107/107).
+- Previously recorded live-homepage Lighthouse lab scores: desktop and mobile emulation each Performance 100, Accessibility 100, Best Practices 100 and SEO 100. These are not physical-device benchmarks.
+- Services-page 1 px overflow was fixed; Playwright assertion now requires exactly zero horizontal overflow.
+- Scene chunk is approximately 620.78 kB (175 kB gzip), lazy-loaded. Vite emits a chunk-size warning. Do not refactor without profiling evidence.
+- Public contact and project URLs were checked for HTTP reachability; this does not prove ownership or validate profile contents.
 
-## Remaining work
+## Digital Twin feasibility decision
 
-1. Merge and deploy the zero-overflow follow-up only after CI passes and owner approval.
-2. Continue real photo-to-3D feasibility work for Android/Termux; no more procedural stand-ins.
-3. Obtain an owner-approved realistic head before creating hair/beard details, full body, clothing, rig and animation.
-4. Validate an approved GLB (mesh, materials, normals, skeleton, animation clips, bounds and payload), then integrate it into Three.js behind the existing fallback.
-5. Run real-device Android GPU, frame pacing, thermal, battery and touch checks when possible.
-6. Complete native-language editorial review and verify exact public contact identities with the owner.
-7. Preserve Google Search Console verification only if the owner supplies the exact verified token; none is currently available.
+- Google MediaPipe Face Landmarker Android is suitable as a private local capture/landmark foundation: 478 estimated 3D landmarks, 52 blendshapes and facial transformation matrices. It does not generate a complete head, scalp, ears, rear-head geometry or a watertight textured production mesh.
+- STFR is not viable for the current Android/ARM64-only, no-GPU-rental path: its documented pipeline requires CUDA, COLMAP, 2DGS, tiny-cuda-nn, DAViD and Wrap registration, with an RTX 3090 runtime estimate.
+- DECA and EMOCA have non-commercial research restrictions; they are not cleared for public/commercial portfolio output.
+- Face3Dv3 has no declared licence in GitHub metadata and no current build validation.
+- No free, end-to-end, commercially cleared Android/ARM64 reconstruction pipeline has been verified. Do not invent a model or use another generic procedural stand-in.
+- Next viable technical work: implement a private local capture/landmark prototype, then evaluate or implement a separate legally compatible head-template/multi-view geometry stage. The capture prototype must not be called the finished Digital Twin.
+- Raw personal reference photographs must remain private and must never be committed to this public repository.
 
-No production changes are deployed from this follow-up branch. No paid service, generation credit, subscription or GPU rental was used.
+## Remaining portfolio work
 
+1. Final native-language editorial review of all ten routes.
+2. Verify exact public contact destinations and owner-controlled identities.
+3. Preserve Google Search Console verification only if the exact owner-verified token is supplied; none is currently available in repository evidence.
+4. Continue free/open-source Digital Twin reconstruction research and prototype work; report the specific tool/runtime/rights blocker rather than substituting a generic character.
+5. Once a realistic model is approved, validate GLB topology, normals, UVs, materials, skeleton, animation, bounds and payload before Three.js integration.
+6. Perform physical Android GPU, frame pacing, thermal, battery and touch testing when the owner device is available for that validation.
 
-## Android face reconstruction feasibility (2027-01-02)
+## Operating constraints
 
-- Added `docs/ANDROID_FACE_RECONSTRUCTION_FEASIBILITY.md` with an evidence-based comparison of MediaPipe Face Landmarker, STFR, DECA, EMOCA/INFERNO and Face3Dv3.
-- Selected the official MediaPipe Android sample as a viable local capture/landmark foundation: 478 3D landmarks, 52 expression blendshapes and facial transform matrices. It is not a complete 3D head and cannot by itself supply scalp, ears, rear head or a watertight production mesh.
-- Rejected STFR for this device-only path: despite smartphone-video input and GPL-3.0 code, its published pipeline requires CUDA, a 3090-class GPU (README runtime estimate), and external Wrap registration.
-- Rejected DECA/EMOCA for public portfolio use under their stated non-commercial research terms. Face3Dv3 has no declared licence in GitHub metadata and no current build validation.
-- Next implementation milestone is a private, on-device capture/landmark prototype. It must remain clearly labelled as a capture tool, not a completed Digital Twin. A separate legally compatible mesh-fitting/reconstruction stage and owner likeness approval remain mandatory.
+- Keep the existing Termux/Ternux environment unchanged. Do not install software, change permissions, restart services or alter device configuration unless a specific requirement is demonstrated and the owner is given exact instructions.
+- Prefer work inside the current ChatGPT/GitHub workflow. Ask for Linux-side assistance only when a required tool cannot run here and a concrete command/output is needed.
+- No paid APIs, credits, subscriptions, paid assets/plugins, hosted paid GPUs or GPU rental.
+- Never publish raw personal photographs, credentials, tokens or private contact data.
+- Distinguish code/CI verification from physical-device verification. Do not claim a milestone complete without its acceptance evidence.
