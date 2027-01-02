@@ -57,7 +57,7 @@ export const channels = [
   ['DEV Community', 'dev.to/soobujmiah', 'https://dev.to/soobujmiah'],
   ['About.me', 'about.me/soobujmiah', 'https://about.me/soobujmiah'],
   ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
-  ['WhatsApp', 'wa.me/8801617040846', 'https://wa.me/8801617040846']
+  ['WhatsApp', 'wa.me/soobujmiah', 'https://wa.me/soobujmiah']
 ];
 
 export const serviceDescriptions = [
@@ -68,4 +68,15 @@ export const serviceDescriptions = [
   ['Local AI and LLM experimentation, model-runtime integration, agent workflows and privacy-conscious automation. Experimental scope is distinguished from production-ready delivery.', 'স্থানীয় এআই ও এলএলএম পরীক্ষা, মডেল রানটাইম সংযুক্তি, এজেন্ট কার্যপ্রবাহ এবং গোপনীয়তাসচেতন স্বয়ংক্রিয়করণ। পরীক্ষামূলক কাজকে উৎপাদন-প্রস্তুত সেবার দাবি থেকে আলাদা রাখা হয়।'],
   ['Document preparation, record organisation, communication coordination and routine office workflow support.', 'নথি প্রস্তুত, রেকর্ড গোছানো, যোগাযোগের সমন্বয় এবং নিয়মিত দাপ্তরিক কার্যপ্রবাহে সহায়তা।'],
   ['Requirement analysis, technology selection, software and system troubleshooting, setup guidance and practical technical assessment.', 'প্রয়োজন বিশ্লেষণ, প্রযুক্তি নির্বাচন, সফটওয়্যার ও সিস্টেম সমস্যা নির্ণয়, সেটআপ নির্দেশনা এবং ব্যবহারিক কারিগরি মূল্যায়ন।']
+];
+
+export const experiences = [
+  ['Independent Developer', 'Pro-Jukti Info Tech', 'Apr 2026 — Present', 'Savar, Bangladesh', 'Practical software and digital solutions across web, Android, Linux, local AI and small-business workflows.', 'ওয়েব, অ্যান্ড্রয়েড, লিনাক্স, স্থানীয় এআই ও ছোট ব্যবসার কার্যপ্রবাহে ব্যবহারিক সফটওয়্যার ও ডিজিটাল সমাধান তৈরি।', 'স্বাধীন সফটওয়্যার নির্মাতা', 'এপ্রিল ২০২৬ — বর্তমান', 'সাভার, বাংলাদেশ'],
+  ['Office Admin & Digital Operations Specialist', 'Rabeya Education Family', 'Mar 2025 — Present', 'Savar, Bangladesh', 'Daily office administration, databases and records, digital communications, website SEO and media content.', 'দৈনন্দিন অফিস প্রশাসন, ডেটাবেস ও নথি ব্যবস্থাপনা, ডিজিটাল যোগাযোগ, ওয়েবসাইট এসইও এবং মিডিয়া কনটেন্ট পরিচালনা।', 'অফিস প্রশাসন ও ডিজিটাল কার্যক্রম বিশেষজ্ঞ', 'মার্চ ২০২৫ — বর্তমান', 'সাভার, বাংলাদেশ'],
+  ['Computer Operator', 'Mohammadi Enterprises', 'Sep 2022 — Feb 2024', 'Savar, Bangladesh', 'Digital operations, online presence, document processing and systematic filing records.', 'ডিজিটাল কার্যক্রম, অনলাইন উপস্থিতি, নথি প্রক্রিয়াকরণ এবং সুশৃঙ্খল ফাইল রেকর্ড পরিচালনা।', 'কম্পিউটার অপারেটর', 'সেপ্টেম্বর ২০২২ — ফেব্রুয়ারি ২০২৪', 'সাভার, বাংলাদেশ'],
+  ['Coordinator', 'Abdullah Trading Pvt Ltd', 'Jun 2021 — Jun 2022', 'Jubail, Saudi Arabia', 'Multi-team logistics, site workflows, stakeholder communication, resource allocation and scheduling.', 'বহু-দলের লজিস্টিকস, সাইট কার্যপ্রবাহ, সংশ্লিষ্ট পক্ষের যোগাযোগ, সম্পদ বণ্টন ও সময়সূচি সমন্বয়।', 'সমন্বয়কারী', 'জুন ২০২১ — জুন ২০২২', 'জুবাইল, সৌদি আরব'],
+  ['Electrician', 'Saudi Electricity Company', 'Feb 2020 — May 2021', 'Jeddah, Saudi Arabia', 'Electrical installation and preventive maintenance, fault identification and safety procedures.', 'বৈদ্যুতিক স্থাপন ও প্রতিরোধমূলক রক্ষণাবেক্ষণ, ত্রুটি শনাক্তকরণ এবং নিরাপত্তা পদ্ধতি অনুসরণ।', 'বিদ্যুৎকর্মী', 'ফেব্রুয়ারি ২০২০ — মে ২০২১', 'জেদ্দা, সৌদি আরব'],
+  ['Progress Reporter', 'Petroleum, Chemical & Mining Company (PCMC)', 'Feb 2018 — Dec 2019', 'Al Jubayl, Saudi Arabia', 'Daily progress tracking, maintenance logs, milestone reporting and coordination with field teams.', 'দৈনিক অগ্রগতি, রক্ষণাবেক্ষণ লগ, মাইলফলক প্রতিবেদন এবং মাঠপর্যায়ের দলের সঙ্গে সমন্বয়।', 'কাজের অগ্রগতি প্রতিবেদক', 'ফেব্রুয়ারি ২০১৮ — ডিসেম্বর ২০১৯', 'আল জুবাইল, সৌদি আরব'],
+  ['Fire Watcher', 'Saudi Aramco — Fadhili Gas Project', 'Apr 2017 — Feb 2018', 'Al Jubayl, Saudi Arabia', 'Hot-work area monitoring, fire-hazard awareness and site safety procedures.', 'হট-ওয়ার্ক এলাকা পর্যবেক্ষণ, অগ্নিঝুঁকি সচেতনতা এবং সাইট নিরাপত্তা পদ্ধতি অনুসরণ।', 'অগ্নি নিরাপত্তা প্রহরী', 'এপ্রিল ২০১৭ — ফেব্রুয়ারি ২০১৮', 'আল জুবাইল, সৌদি আরব'],
+  ['Freelance Web, Graphic & Email Marketer', 'Fiverr / Self-employed', 'Jan 2015 — Dec 2017', 'Remote', 'Web and graphic design, email campaigns, audience lists and customer outreach for remote clients.', 'দূরবর্তী গ্রাহকদের জন্য ওয়েব ও গ্রাফিক ডিজাইন, ইমেইল ক্যাম্পেইন, অডিয়েন্স তালিকা এবং গ্রাহক যোগাযোগ।', 'স্বাধীন ওয়েব, গ্রাফিক ও ইমেইল বিপণনকর্মী', 'জানুয়ারি ২০১৫ — ডিসেম্বর ২০১৭', 'দূরবর্তী কাজ']
 ];

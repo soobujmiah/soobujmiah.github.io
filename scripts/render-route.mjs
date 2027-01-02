@@ -1,4 +1,4 @@
-import { pages, serviceDescriptions, projects, channels, origin } from './page-data.mjs';
+import { pages, serviceDescriptions, projects, channels, experiences, origin } from './page-data.mjs';
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const routeUrl = (path) => new URL(path, origin).href;
@@ -10,6 +10,9 @@ export function renderPage(template, page, locale) {
   const nav = pages.map((item) => `<a href="${item[locale]}"${item.key === page.key ? ' aria-current="page"' : ''}>${item.title[index]}</a>`).join('');
   const projectMarkup = page.key === 'projects'
     ? `<div class="route-grid">${projects.map(([name, summaryEn, summaryBn, href], i) => `<article class="route-card${i === 2 ? ' route-card--featured' : ''}"><span class="route-number">0${i + 1}</span><div class="route-project-role">${locale === 'bn' ? ['পরিবেশ ও প্ল্যাটফর্ম', 'উন্নয়ন সরঞ্জাম', 'প্রধান প্রকৌশল প্রকল্প', 'পণ্য উন্নয়ন'][i] : ['Environment & platform', 'Developer tooling', 'Primary engineering focus', 'Product development'][i]}</div><h2>${escapeHtml(name)}</h2><p>${escapeHtml(locale === 'bn' ? summaryBn : summaryEn)}</p><a href="${href}" target="_blank" rel="noreferrer">${locale === 'bn' ? 'রিপোজিটরি দেখুন' : 'View repository'} ↗</a></article>`).join('')}</div>`
+    : '';
+  const experienceMarkup = page.key === 'about'
+    ? `<section class="experience-section" aria-labelledby="experience-title"><div class="experience-heading"><span class="route-body-label">${locale === 'bn' ? 'পেশাগত পথচলা' : 'PROFESSIONAL JOURNEY'}</span><h2 id="experience-title">${locale === 'bn' ? 'অভিজ্ঞতা, দায়িত্ব ও ধারাবাহিক বিকাশ।' : 'A career shaped by operations and technology.'}</h2></div><ol class="experience-list">${experiences.map(([role, company, period, place, detailEn, detailBn, roleBn, periodBn, placeBn], i) => `<li class="experience-item"><span class="experience-number">0${i + 1}</span><div class="experience-main"><h3>${escapeHtml(locale === 'bn' ? roleBn : role)}</h3><p class="experience-company">${escapeHtml(company)}</p><p class="experience-detail">${escapeHtml(locale === 'bn' ? detailBn : detailEn)}</p></div><div class="experience-meta"><span>${escapeHtml(locale === 'bn' ? periodBn : period)}</span><span>${escapeHtml(locale === 'bn' ? placeBn : place)}</span></div></li>`).join('')}</ol></section>`
     : '';
   const channelMarkup = page.key === 'contact'
     ? `<ul class="route-channels">${channels.map(([name, handle, href]) => `<li><a href="${href}"${href.startsWith('mailto:') ? '' : ' target="_blank" rel="noreferrer"'}><strong>${escapeHtml(name)}</strong><span>${escapeHtml(handle)}</span><b aria-hidden="true">↗</b></a></li>`).join('')}</ul>`
@@ -49,7 +52,7 @@ export function renderPage(template, page, locale) {
     <div class="route-visual" aria-hidden="true"><div class="route-orbit route-orbit--outer"></div><div class="route-orbit route-orbit--middle"></div><div class="route-orbit route-orbit--inner"></div><div class="route-orb"></div><div class="route-visual-cross"></div><span class="route-visual-index">SM / ${pageNumber}</span><span class="route-visual-caption">${locale === 'bn' ? 'ধারণা · নকশা · নির্মাণ' : 'IDEA · DESIGN · ENGINEERING'}</span></div>
   </div>
   <div class="route-body"><div class="route-body-label">${locale === 'bn' ? 'এই অধ্যায় সম্পর্কে' : 'THE STORY / 0' + pageNumber}</div><div class="route-copy">${page.body[index].split(/\\n\\n+/).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}</div></div>
-  ${projectMarkup}${serviceMarkup}${channelMarkup}
+  ${experienceMarkup}${projectMarkup}${serviceMarkup}${channelMarkup}
   <div class="route-bottomline"><span>${locale === 'bn' ? 'আরও নিচে এগিয়ে যান' : 'CONTINUE THE JOURNEY'}</span><span>↓</span></div>
 </section><footer class="route-footer"><span>© 2027 Sobuj Miah</span><span>${locale === 'bn' ? 'প্রমাণভিত্তিক প্রকৌশল' : 'Engineering, verified by evidence'}</span></footer></main>`)
     .replace(/<a class="skip-link" href="#main">[^<]*<\/a>/, `<a class="skip-link" href="#main">${locale === 'bn' ? 'মূল অংশে যান' : 'Skip to content'}</a>`)

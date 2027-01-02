@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { pages, projects, channels, serviceDescriptions, origin } from '../scripts/page-data.mjs';
+import { pages, projects, channels, serviceDescriptions, experiences, origin } from '../scripts/page-data.mjs';
 
 describe('bilingual route architecture', () => {
   it('defines exactly five page types in each locale', () => {
@@ -64,6 +64,25 @@ describe('approved public content', () => {
   });
 
 
+  it('publishes the eight CV-sourced professional roles in reverse chronological order', () => {
+    expect(experiences).toHaveLength(8);
+    expect(experiences[0].slice(0, 3)).toEqual(['Independent Developer', 'Pro-Jukti Info Tech', 'Apr 2026 — Present']);
+    expect(experiences[1].slice(0, 3)).toEqual(['Office Admin & Digital Operations Specialist', 'Rabeya Education Family', 'Mar 2025 — Present']);
+    expect(experiences.at(-1).slice(0, 3)).toEqual(['Freelance Web, Graphic & Email Marketer', 'Fiverr / Self-employed', 'Jan 2015 — Dec 2017']);
+    for (const entry of experiences) {
+      expect(entry).toHaveLength(9);
+      expect(entry[6]).toMatch(/[ঀ-৿]/);
+      expect(entry[7]).toMatch(/[ঀ-৿]/);
+      expect(entry[8]).toMatch(/[ঀ-৿]/);
+      expect(entry[4].length).toBeGreaterThan(20);
+      expect(entry[5]).toMatch(/[ঀ-৿]/);
+    }
+  });
+
+  it('keeps the owner-confirmed WhatsApp contact URL', () => {
+    expect(channels.find(([name]) => name === 'WhatsApp')?.[2]).toBe('https://wa.me/soobujmiah');
+  });
+
   it('provides seven scoped service descriptions in both locales', () => {
     expect(serviceDescriptions).toHaveLength(7);
     for (const [english, bangla] of serviceDescriptions) {
@@ -76,6 +95,15 @@ describe('approved public content', () => {
   it('publishes only the seven approved contact channels', () => {
     expect(channels.map(([name]) => name)).toEqual(['GitHub', 'LinkedIn', 'Telegram', 'DEV Community', 'About.me', 'Email', 'WhatsApp']);
     expect(channels).toHaveLength(7);
+  });
+
+  it('restores both owner-backed Google Search Console verification methods', () => {
+    const template = readFileSync(resolve(process.cwd(), 'index.html'), 'utf8');
+    const verificationFile = readFileSync(resolve(process.cwd(), 'public/google7974d87a16aa1b38.html'), 'utf8');
+    expect(template.match(/name="google-site-verification"/g)).toHaveLength(1);
+    expect(template).toContain('content="Z7hOImSydB4nMFUCSyYaLVRpIPHu8FJBlIbfVSbhWs8"');
+    expect(verificationFile.startsWith('google-site-verification: google7974d87a16aa1b38.html')).toBe(true);
+    expect(verificationFile.endsWith(String.fromCharCode(10))).toBe(true);
   });
 
   it('keeps the approved canonical origin', () => {
