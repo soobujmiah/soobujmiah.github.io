@@ -16,7 +16,7 @@
 | M1 — Ten-route bilingual architecture | **Merged and production checked** | Five English and five Bangla routes; all ten returned HTTP 200 with visible main content and H1 after deployment. |
 | M2 — Content, language integrity and SEO | Foundation deployed; editorial review open | Locale-specific content, canonical URLs, reciprocal hreflang and sitemap exist. Native-language editorial review and contact destination verification remain. |
 | M3 — Cinematic environment | Foundation deployed; device performance open | Procedural Three.js/WebGL2 scene and motion controls exist. Physical Android GPU, thermal, frame-rate and battery tests have not been run. |
-| M4 — Personal Digital Twin blockout | **Hosted scene blockout and rig created; visual approval pending** | Private 3D Jutsu project revision 2 contains 36 editable hero parts, a 15-bone armature and `Sobuj_Idle_Breathing` keyframes. Teal-blue panjabi selected. Face is a procedural blockout, not a likeness-approved sculpt. |
+| M4 — Personal Digital Twin blockout | **Hosted scene blockout and rig created; visual approval pending** | Private 3D Jutsu project revision 3 contains 51 editable hero parts, a 15-bone armature and `Sobuj_Idle_Breathing` keyframes. Teal-blue panjabi selected. Face is a procedural blockout, not a likeness-approved sculpt. |
 | M5 — GLB validation and website integration | In progress / not verified | A 946,508-byte GLB export exists in the private hosted scene. It has not been downloaded to this repo, independently validated, visually approved or loaded by the website. |
 | M6 — Final QA and release | Open | Existing production CI and route checks passed. Lighthouse, production visual audit, physical Android performance and final Digital Twin integration remain. |
 
@@ -36,8 +36,8 @@
 - Created a full-body procedural silhouette with skin, hair, beard, facial features, dark teal-blue panjabi, trim, buttons, trousers and shoes.
 - Created a 15-bone humanoid armature. The separate semantic body/clothing parts are bone-parented.
 - Added a named `Sobuj_Idle_Breathing` action with a restrained 120-frame idle cycle.
-- Export operation generated a GLB of 946,508 bytes and an editable Blender scene of 2,856,179 bytes.
-- A 720×900 preview render was generated, but the current session could not retrieve it for visual inspection. Therefore camera framing, visual likeness, contact and animation readability remain unverified.
+- Export operation generated a GLB of 1,025,272 bytes and an editable Blender scene of 3,103,394 bytes.
+- A 720×900 preview render was generated before the latest face-detail edit, but the current session could not retrieve it for visual inspection. Therefore camera framing, visual likeness, contact and animation readability remain unverified.
 - The hosted GLB is not yet part of the public repository. Do not link an expiring signed download URL in website code.
 
 ## Current limitations and open gates
