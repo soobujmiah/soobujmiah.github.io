@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { pages, projects, channels, serviceDescriptions, origin } from '../scripts/page-data.mjs';
+import { pages, projects, channels, serviceDescriptions, experiences, origin } from '../scripts/page-data.mjs';
 
 describe('bilingual route architecture', () => {
   it('defines exactly five page types in each locale', () => {
@@ -63,6 +63,22 @@ describe('approved public content', () => {
     ]);
   });
 
+
+  it('publishes the eight CV-sourced professional roles in reverse chronological order', () => {
+    expect(experiences).toHaveLength(8);
+    expect(experiences[0].slice(0, 3)).toEqual(['Independent Developer', 'Pro-Jukti Info Tech', 'Apr 2026 — Present']);
+    expect(experiences[1].slice(0, 3)).toEqual(['Office Admin & Digital Operations Specialist', 'Rabeya Education Family', 'Mar 2025 — Present']);
+    expect(experiences.at(-1).slice(0, 3)).toEqual(['Freelance Web, Graphic & Email Marketer', 'Fiverr / Self-employed', 'Jan 2015 — Dec 2017']);
+    for (const entry of experiences) {
+      expect(entry).toHaveLength(6);
+      expect(entry[4].length).toBeGreaterThan(20);
+      expect(entry[5]).toMatch(/[ঀ-৿]/);
+    }
+  });
+
+  it('keeps the owner-confirmed WhatsApp contact URL', () => {
+    expect(channels.find(([name]) => name === 'WhatsApp')?.[2]).toBe('https://wa.me/soobujmiah');
+  });
 
   it('provides seven scoped service descriptions in both locales', () => {
     expect(serviceDescriptions).toHaveLength(7);
