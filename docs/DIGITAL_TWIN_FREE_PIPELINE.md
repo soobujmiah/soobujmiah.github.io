@@ -1,7 +1,7 @@
 # Personal Digital Twin — Free-Only Production Pipeline
 
 **Budget:** No paid services, credits, subscriptions, GPU rentals, asset purchases or premium plugins.
-**Owner references:** Two portrait photographs supplied privately in this conversation. They are not stored in this repository.
+**Owner references:** Five portrait/profile photographs supplied privately across the conversation. They are not stored in this repository.
 **Current stage:** Procedural full-body blockout and rig created in a private hosted 3D scene. Likeness sculpt, visual approval, export validation and website integration remain open.
 
 ## Canonical direction
@@ -13,10 +13,23 @@ Target deliverable: a recognisable full-body humanoid with natural face and hair
 ## Privacy and reference handling
 
 - Owner photographs are private source material. Never commit raw photos, face crops, embeddings or personal reference data to the public repository.
-- The two supplied portraits are useful for front-face, hair, beard and clothing reference, but do not reveal complete side/back geometry or full-body proportions.
+- The five supplied photos include frontal and both side-profile views, providing stronger evidence for face width, nose projection, jawline, ears, beard and hairline. They do not reveal full-body proportions or complete back geometry.
 - The selected clothing direction is a deep teal-blue panjabi, based on the first supplied photo.
 - Request side/profile or full-body views only when a specific modelling dependency requires them.
 - Do not claim exact likeness or hidden-side accuracy without visual comparison and owner approval.
+
+## SnapHead evaluation — technical and licensing gate
+
+Official repository: https://github.com/SnapHead3D/SnapHead
+
+- Current documented release: v0.6.1.
+- Supported runtime: Linux x86-64; at least 14 GiB free disk; first setup downloads about 4.06 GiB. It runs CPU-only and offline after installation.
+- Supports up to five photos; front photo first, then left and right. The user's current set includes frontal and both side profiles.
+- Output: textured static head; GLB, USDZ, FBX and OBJ. Hair/scalp hairstyle and animation rig are excluded.
+- Code: Apache-2.0. Regional shape parameters: CC BY-NC 4.0. This is a material restriction for a public professional portfolio that may promote paid services. **Do not publish a SnapHead-derived model unless the relevant model/parameter rights are clarified or replaced with commercially cleared assets.**
+- Current sandbox preflight: Linux x86_64, 5 CPU cores, ~5.9 GiB RAM, ~30 GiB free disk. Required shell utilities are present. RAM requirement is not specified by upstream, so successful runtime is not guaranteed.
+- Installation attempt was stopped before download: outbound DNS/network is unavailable in the execution container. No package/model was downloaded; no install occurred.
+- No owner-controlled Desktop Commander device is connected, so the user's own PC cannot currently be used remotely.
 
 ## Approved no-cost authoring route
 
