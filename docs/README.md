@@ -17,4 +17,4 @@
 
 ## Current implementation note
 
-The existing feature branch contains a verified five-section single-page foundation and procedural Three.js environment. It does not yet implement the required English and Bangla route pairs. Its prior 20/20 Vitest and 40/40 browser QA results apply only to that old structure. Re-run and replace architecture-specific tests after migration.
+The `main` branch contains the deployed ten-route bilingual portfolio and procedural Three.js environment. The hosted procedural character blockout was rejected because it does not resemble the owner; it is not an approved Digital Twin and must not be integrated. Current route, browser QA and Lighthouse evidence is recorded in `QA_EVIDENCE_2027-01-02.md` and `PORTFOLIO_PROGRESS.md`.
