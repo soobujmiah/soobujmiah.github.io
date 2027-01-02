@@ -62,3 +62,12 @@
 7. Preserve Google Search Console verification only if the owner supplies the exact verified token; none is currently available.
 
 No production changes are deployed from this follow-up branch. No paid service, generation credit, subscription or GPU rental was used.
+
+
+## Android face reconstruction feasibility (2027-01-02)
+
+- Added `docs/ANDROID_FACE_RECONSTRUCTION_FEASIBILITY.md` with an evidence-based comparison of MediaPipe Face Landmarker, STFR, DECA, EMOCA/INFERNO and Face3Dv3.
+- Selected the official MediaPipe Android sample as a viable local capture/landmark foundation: 478 3D landmarks, 52 expression blendshapes and facial transform matrices. It is not a complete 3D head and cannot by itself supply scalp, ears, rear head or a watertight production mesh.
+- Rejected STFR for this device-only path: despite smartphone-video input and GPL-3.0 code, its published pipeline requires CUDA, a 3090-class GPU (README runtime estimate), and external Wrap registration.
+- Rejected DECA/EMOCA for public portfolio use under their stated non-commercial research terms. Face3Dv3 has no declared licence in GitHub metadata and no current build validation.
+- Next implementation milestone is a private, on-device capture/landmark prototype. It must remain clearly labelled as a capture tool, not a completed Digital Twin. A separate legally compatible mesh-fitting/reconstruction stage and owner likeness approval remain mandatory.
