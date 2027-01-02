@@ -1,10 +1,12 @@
 # Sobuj Miah — Bilingual Engineering Portfolio
 
-**An Independent Software and System Engineer**
+**Independent Software & AI Systems Engineer**
 
-This repository contains the implementation of a cinematic, Android-first portfolio. The approved target is **10 static route pages**: five English pages and their five Bangla equivalents. Contact is a separate page in each language.
+Production portfolio: https://soobujmiah.github.io/
 
-## Approved routes
+## Approved page structure
+
+Exactly ten static routes: five English pages and their five Bangla equivalents. Contact is a separate page in both languages.
 
 | Page | English | বাংলা |
 |---|---|---|
@@ -14,20 +16,21 @@ This repository contains the implementation of a cinematic, Android-first portfo
 | Services | `/services/` | `/bn/services/` |
 | Contact | `/contact/` | `/bn/contact/` |
 
-Language integrity is mandatory: English routes use English UI/copy; Bangla routes use Bangla-script UI/copy, except proper project/brand names and unavoidable technical identifiers. Every route must link to its equivalent language route and expose correct canonical and hreflang metadata.
+English routes use English UI/copy; Bangla routes use Bangla-script UI/copy, except proper project/brand names and unavoidable technical identifiers. Routes expose canonical URLs and reciprocal language alternates.
 
-## Current repository state
+## Current production state
 
-- Production branch: `main`; the live site is deployed at https://soobujmiah.github.io/.
-- Foundation PR #1 and GitHub Pages deployment PR #2 are merged. The latest production deployment workflow succeeded.
-- All ten approved English/Bangla routes are live and were checked after deployment.
-- The procedural Three.js/WebGL2 environment is reusable engineering infrastructure. It is not a personal Digital Twin.
-- The hosted procedural character blockout was visually rejected because it does not resemble the owner. It is not approved and must not be integrated or described as a Digital Twin.
-- The public repository contains no approved personal head mesh, rig, animation or GLB. Real photo-to-3D reconstruction remains blocked by the lack of a confirmed free, supported Android/Termux pipeline.
-- Lighthouse on the live homepage scored 100 in Performance, Accessibility, Best Practices and SEO on both desktop and mobile emulation. These are lab results, not physical-device benchmarks.
-- A follow-up feature branch fixes a one-pixel decorative overflow on the two Services routes and tightens QA to require zero horizontal overflow.
+- Production branch: `main`.
+- Foundation, deployment, mobile overflow/QA and Android face-reconstruction feasibility PRs (#1, #2, #4 and #5) are merged.
+- Latest production commit: `032495ab553c4908b2d49883876f175d34558a72`.
+- Latest CI and GitHub Pages deployment: [Run 53264998916 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53264998916).
+- All ten approved routes are deployed.
+- The procedural Three.js/WebGL2 environment is engineering infrastructure, not a personal Digital Twin.
+- A previously created procedural character blockout was rejected because it did not resemble the owner. It must not be integrated or described as a Digital Twin.
+- No approved personal head mesh/GLB is in this public repository. A free, legally cleared, end-to-end Android/ARM64 reconstruction pipeline has not yet been verified.
+- Lighthouse homepage lab scores were 100 in Performance, Accessibility, Best Practices and SEO on desktop and mobile emulation. These are not physical-device benchmarks.
 
-See [current progress](docs/PORTFOLIO_PROGRESS.md) and [QA evidence](docs/QA_EVIDENCE_2027-01-02.md) for current evidence and blockers.
+See [current progress and evidence](docs/PORTFOLIO_PROGRESS.md).
 
 ## Project content rules
 
@@ -35,11 +38,9 @@ Exactly four projects, in order: Ternux, ADT, DroidNux and Songjog. DroidNux is 
 
 Services include Android software development, separate Android device support, Windows/Linux computer solutions, web development, AI/automation, office administration/business operations and technical consultation. Do not invent credentials, clients, metrics or delivery claims.
 
-Public contact channels are limited to GitHub, LinkedIn, Telegram, DEV Community, About.me, email and WhatsApp.
-
 ## Technology and budget policy
 
-Current stack: Vite, TypeScript, Three.js/WebGL2, GSAP, Vitest, Playwright, axe-core and ESLint. Bilingual page content lives in `scripts/page-data.mjs`; `scripts/render-route.mjs` is shared by the Vite development middleware and `scripts/generate-pages.mjs`, which emits static route HTML and the sitemap.
+Current stack: Vite, TypeScript, Three.js/WebGL2, GSAP, Vitest, Playwright, axe-core and ESLint. Bilingual page content lives in `scripts/page-data.mjs`; `scripts/render-route.mjs` is shared by the Vite development middleware and `scripts/generate-pages.mjs`.
 
 **Zero paid services:** no paid APIs, generation credits, subscriptions, paid assets/plugins, hosted GPU services or GPU rental. Raw personal reference photographs must remain private and must never be committed to this public repository.
 
@@ -55,7 +56,7 @@ npm run build
 npm run qa
 ```
 
-Playwright Chromium must be installed before local browser QA:
+Install Playwright Chromium before local browser QA:
 
 ```bash
 npx playwright install chromium
@@ -64,9 +65,9 @@ npx playwright install chromium
 ## Documentation
 
 - [Current portfolio direction](docs/PORTFOLIO_DIRECTION_2027-01-01.md)
-- [Repository audit](docs/PORTFOLIO_AUDIT_2027-01-01.md)
 - [Progress and evidence](docs/PORTFOLIO_PROGRESS.md)
 - [Digital Twin free pipeline](docs/DIGITAL_TWIN_FREE_PIPELINE.md)
+- [Android face reconstruction feasibility](docs/ANDROID_FACE_RECONSTRUCTION_FEASIBILITY.md)
 - [Asset manifest](docs/ASSET_MANIFEST.md)
 - [Documentation map](docs/README.md)
 
