@@ -1,22 +1,26 @@
 # Asset Manifest
 
-**Last updated:** 2027-01-02
-**Policy:** Private source photographs and personal references are never committed to this public repository. Every published asset must have recorded provenance and licence before it is added.
+**Last reconciled:** 2027-01-02  
+**Policy:** Raw personal photographs and private references are never committed to this public repository. Every published asset must have recorded provenance and rights.
 
-| Asset | Path | Source / author | Licence / rights | Status |
+| Asset | Path | Provenance | Rights / licence | Status |
 |---|---|---|---|---|
-| Portfolio HTML, CSS, TypeScript and custom shaders | `index.html`, `src/style.css`, `src/main.ts`, `src/scene.ts`, `src/shaders.ts` | Original repository code for Sobuj Miah | No `LICENSE` file currently present; repository usage rights are not declared | Implemented; build, typecheck, lint and 40/40 browser QA pass |
-| Procedural Engineering Nexus scene and custom GLSL membrane | `src/scene.ts`, `src/shaders.ts` | Original code; no external 3D asset | Repository licence | Implemented; lazy-loaded; WebGL2/fallback verified |
-| Favicon | `public/favicon.svg` | Original hand-authored SVG | Original / no third-party rights | Implemented; referenced |
-| Apple touch icon | `public/apple-touch-icon.png` | Original generated icon (Pillow) | Original / no third-party rights | Implemented; referenced |
-| Open Graph image | `public/og-image.png` | Original generated image (Pillow) | Original / no third-party rights | Implemented; referenced by OG/Twitter metadata (1200×630) |
-| Robots and sitemap | `public/robots.txt`, `public/sitemap.xml` | Original repository content | n/a | Implemented; deployed on GitHub Pages |
-| Three.js | npm dependency `three@0.182.0` | Three.js authors | MIT | Runtime dependency; lazy chunk 620.45 kB (174.86 kB gzip) |
-| GSAP | npm dependency `gsap@3.14.2` | GreenSock | GSAP standard licence | Runtime dependency; choreography |
-| TypeScript, Vite, Vitest, Playwright, axe-core, ESLint | dev dependencies | Upstream projects | Upstream open-source licences (see `package-lock.json`/`node_modules`) | Development only; not shipped in the production bundle |
-| Typography | CSS system font stacks | Local operating-system fonts | n/a | Implemented; no external font request |
-| Personal Digital Twin | Not created | Owner photographs (private) + free Blender workflow | Owner-provided references; output rights to be confirmed | **Blocked** — hosted procedural blockout rejected by owner; no approved likeness mesh, rig, animation, GLB or integration |
-| Private reference photographs | Not in repository | Owner | Private; consent/rights required | **Not committed** — kept outside the public repo |
-| Additional 3D models, textures, sounds, fonts | None yet | — | — | Not present |
+| Portfolio source | `index.html`, `src/*`, `scripts/*` | Repository implementation | No repository `LICENSE` file was found; public visibility does not grant reuse rights. | Implemented; main-branch CI and deployment passed in run 53266284090. |
+| Procedural Engineering Nexus scene and GLSL shader | `src/scene.ts`, `src/shaders.ts` | Original repository implementation | No repository-level licence declared. | Deployed; lazy-loaded. Not the owner's Digital Twin. |
+| Favicon | `public/favicon.svg` | Original hand-authored SVG | No third-party asset identified. | Present and referenced. |
+| Apple touch icon | `public/apple-touch-icon.png` | Original generated icon | No third-party asset identified. | Present and referenced. |
+| Open Graph image | `public/og-image.png` | Original generated image | No third-party asset identified. | Present; referenced by social metadata. |
+| Robots and sitemap | `public/robots.txt`, `public/sitemap.xml` | Generated/maintained repository content | n/a | Present; deployed. |
+| Three.js | npm dependency `three@0.182.0` | Upstream Three.js | MIT (see upstream package) | Runtime dependency; scene chunk about 620.78 kB (about 175 kB gzip), lazy-loaded. |
+| GSAP | npm dependency `gsap@3.14.2` | GreenSock | GSAP standard licence; check current terms for any redistribution/use beyond the present package | Runtime dependency; used for motion. |
+| TypeScript, Vite, Vitest, Playwright, axe-core, ESLint | `package.json`, `package-lock.json` | Upstream projects | Individual upstream licences; inspect lockfile/package metadata for a full inventory. | Development dependencies; CI passed. |
+| Typography | CSS system font stacks | Local system fonts | n/a | No external font fetch configured. |
+| Blender GLB export helper | `assets-source/scripts/blender/export_gltf.py` | Repository script | Original script; no repository-level licence declared. | Present; not executed against an approved model. |
+| GLB validator | `assets-source/scripts/validate_glb.py` | Repository Python script | Original script; no repository-level licence declared. | Present; no production GLB to validate. |
+| Personal Digital Twin | No model asset | Requires private owner references and owner approval | Output rights/consent must be confirmed | **Not created.** No approved mesh, rig, animation or GLB. |
+| Private reference photographs | Not in repository | Owner | Private; consent required | **Not committed.** |
+| Additional 3D models, textures, audio or external fonts | None identified in current tree | — | — | Not present. |
 
-No Google Fonts runtime dependency is used. If a licensed font is added later, record its licence, files and self-hosting/provenance here before use.
+## Licensing note
+
+The repository has no root `LICENSE` file in the audited tree. Do not describe all repository code as MIT/open source. Before inviting reuse or distributing a code package, the owner should choose and add an appropriate repository licence. This is separate from third-party dependency licences.
