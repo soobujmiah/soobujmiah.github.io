@@ -1,58 +1,54 @@
 # Personal Digital Twin — Free/Open-Source Production Pipeline
 
-**Status:** Pipeline documented; implementation **blocked at M0**. No owner reference photographs were found in the repository or workspace, and Blender is not installed in this sandbox.
-**Budget constraint:** Zero paid services, credits, subscriptions, GPU rentals or asset purchases.
+**Status (2027-01-02):** Website environment is deployed; personal Digital Twin production is not started. Feasibility research is documented. A full reconstruction pipeline meeting Android/ARM64, zero-cost and public/commercial licensing constraints has not been verified.
+**Budget:** zero paid services, credits, subscriptions, GPU rentals or asset purchases.
 
-## Canonical creative direction
+## Canonical direction
 
-The portfolio presenter is Sobuj Miah's own realistic 3D digital twin, based on photographs supplied by the owner. Do not create or retain a fictional robot/mascot as the primary presenter. The human engineer remains central.
+The intended presenter is the owner's realistic personal 3D Digital Twin, based on owner-provided private references. The fictional JAZARI robot/mascot is cancelled. The deployed procedural Three.js environment is not a Digital Twin and must not be described as one.
 
-Target asset: a realistic full-body humanoid with recognisable facial likeness, natural skin and clothing materials, a usable skeleton, and restrained presentation gestures. Required runtime delivery is an optimised GLB plus editable source where possible.
+Target: recognisable full-body human model, owner-reviewed facial likeness, natural skin/clothing materials, usable humanoid rig, restrained named animation clips, editable source where practical and validated GLB for the web runtime.
 
-## Environment audit — 2027-01-01
+## Current feasibility findings
 
-- Available: Node.js v26.15.1, npm 12.2.2, Python 3.14.9, PIL 13.0.0, ~25 GB disk, ~3.8 GB RAM.
-- Not available: Blender, physical devices, a valid Digital Twin model, and owner reference photographs in the repository/workspace. Only generic agent avatars exist, which are not likeness references.
-- No paid image-to-3D, hosted GPU or GPU rental was used or attempted.
-- Tooling added for the later stage: `assets-source/README.md`, `assets-source/scripts/blender/export_gltf.py`, `assets-source/scripts/validate_glb.py`, and `assets-source/storyboards/home-awakening.md`.
+- MediaPipe Face Landmarker on Android is a possible local capture/landmark foundation (478 estimated 3D landmarks, 52 blendshapes and transformation matrices). It does not create a complete head, scalp, ears, rear-head geometry, textured watertight mesh or full body.
+- STFR's documented pipeline depends on CUDA/NVIDIA GPU and several command-line reconstruction components; it is not a fit for the current Android/ARM64-only, no-GPU-rental constraints.
+- DECA and EMOCA carry non-commercial research restrictions and are not cleared for public/commercial portfolio use.
+- Face3Dv3 has unresolved licence and build provenance.
+- Blender is the intended open-source authoring tool, but availability in the current execution environment has not been established by this repository audit. Do not claim it is installed or unavailable without a fresh environment check.
+- No approved personal mesh, rig, animation or GLB exists in the public repository.
+- Raw personal photos must stay private; never commit them to this public repository.
 
-## Free-first toolchain
+Detailed evidence and caveats: [Android Face Reconstruction Feasibility](ANDROID_FACE_RECONSTRUCTION_FEASIBILITY.md).
 
-- Blender: modelling, sculpting, retopology, UVs, PBR materials, rigging, animation, scene assembly and GLB export.
-- Open-source local reconstruction/photogrammetry tools: evaluate only after confirming current licence, hardware requirements and actual availability.
-- Three.js/WebGL2: browser rendering and interaction.
-- GSAP: camera and section choreography.
-- glTF Transform / Blender validator: inspection and optimization.
-- GitHub Actions: repeatable build and static checks, subject to available repository minutes and quotas.
+## Work stages and gates
 
-No paid image-to-3D generation endpoint, hosted GPU, credit-based service or subscription may be invoked. A service is not considered free merely because it has an installed plugin or a free account.
+1. **Private capture prototype:** evaluate MediaPipe Android capture/landmark flow locally. It is only a data-acquisition and landmark tool, not the final reconstruction.
+2. **Geometry strategy:** find or implement a legally compatible head-template/multi-view geometry workflow that can run within the real hardware and zero-budget constraints. Validate output rights and dependencies first.
+3. **Owner likeness review:** compare a private head blockout against supplied reference views. Do not proceed to fine detail until the owner approves likeness.
+4. **Body and materials:** build body/clothing proportionally from available references; record unknown/assumed features.
+5. **Rig and animation:** create and validate a humanoid rig and named, controllable animation clips.
+6. **GLB validation:** inspect topology, normals, UVs, materials, skeleton, animation, bounds and payload.
+7. **Web integration:** lazy-load the approved GLB into Three.js; preserve keyboard/touch controls, reduced-motion and non-WebGL fallback.
+8. **Physical validation:** test actual Android frame pacing, GPU load, thermal behaviour, battery and touch interaction.
 
-## Reconstruction constraints
+## Input and privacy gate
 
-A single portrait does not contain full 3D information. The production process must not claim exact likeness or hidden-side accuracy without inspection. If more reference views are needed, request front, left/right three-quarter and full-body photos from the owner. Do not publish raw personal photographs in the public repository. Keep reference images private and use only generated/owner-approved deliverables for public assets.
+When the geometry stage is genuinely ready, request the minimum required private multi-angle references: front, left/right three-quarter, profile (if available), full body and clothing details. Ask for explicit consent to create a personal digital double and whether the output may be published. Keep raw references outside this public repository. Never infer hidden-side details or claim exact likeness without review.
 
-## Milestones
+## Rejected paths
 
-1. **M0 — Source and tool audit:** inspect supplied photos, current environment, free tools, licences and hardware limits. **Status: blocked** — no references, no Blender in this sandbox. No installation or permission escalation on the owner's host without approval.
-2. **M1 — Face/head blockout:** create a first editable head/face model and compare against the owner's references. Not started.
-3. **M2 — Full body and clothing:** build a proportionally consistent full-body model and PBR materials. Not started.
-4. **M3 — Rig and motion:** humanoid armature, weight validation and named gestures for identity, projects, services and contact. Not started.
-5. **M4 — Export and optimise:** validate GLB geometry, materials, animations, bounds and payload size. Not started.
-6. **M5 — Website integration:** load the approved model into the Three.js scene with scroll-aware camera choreography and a semantic non-WebGL fallback. Not started.
+- Rejected procedural humanoid blockout: owner found it unlike the real person; never integrate it as the Digital Twin.
+- STFR: incompatible with current no-NVIDIA-GPU/Android-only constraints.
+- DECA/EMOCA: licensing not cleared for public/commercial output.
+- Face3Dv3: licence/build provenance unresolved.
 
-## Intake checklist
+## Acceptance criteria
 
-See `assets-source/references/README.md` for the private intake list (front, three-quarters, profile, full body, hands, clothing, consent/rights) and `assets-source/README.md` for the pipeline and privacy rule. Do not commit raw photographs.
-
-## Acceptance
-
-- No paid service or credit is used.
-- Face similarity is reviewed against owner-provided references.
-- Mesh, materials, rig and animation are real editable 3D assets, not a photo plane or CSS illusion.
-- Blender source and validated GLB are retained in the repository when practical.
-- Model is optimised and tested on mobile.
-- All claims are evidence-based; incomplete gates remain explicitly open.
-
-## Current limitation
-
-The website may use an original procedural architectural environment while the personal model is being built. It must not render a fake human or imply that a digital twin already exists. The current site states this explicitly in its Digital Twin status panel.
+- Zero paid services or credits.
+- Real editable geometry and materials, not a photo plane, stock avatar or CSS figure.
+- Owner-reviewed likeness and recorded limits for unseen geometry.
+- Validated humanoid rig and named animation clips.
+- Validated GLB, provenance and rights.
+- Responsive browser integration with accessible fallback and reduced-motion support.
+- Physical Android performance evidence before claiming device acceptance.

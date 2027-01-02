@@ -1,67 +1,73 @@
-# Portfolio Progress
+# Portfolio Progress — Current State
 
-**Production:** https://soobujmiah.github.io/
-**Production branch:** `main`
-**Production commit:** `032495ab553c4908b2d49883876f175d34558a72`
-**Latest production workflow:** [Run 53264998916 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53264998916)
-**Merged PRs:** [#1 foundation](https://github.com/soobujmiah/soobujmiah.github.io/pull/1), [#2 Pages deployment](https://github.com/soobujmiah/soobujmiah.github.io/pull/2), [#4 mobile overflow and QA evidence](https://github.com/soobujmiah/soobujmiah.github.io/pull/4), [#5 Android face reconstruction feasibility](https://github.com/soobujmiah/soobujmiah.github.io/pull/5)
-**Superseded open PR:** [#3 — historical Digital Twin blockout documentation](https://github.com/soobujmiah/soobujmiah.github.io/pull/3). Its old progress claims must not be treated as current.
+**Last reconciled:** 2027-01-02  
+**Repository:** `soobujmiah/soobujmiah.github.io`  
+**Production:** https://soobujmiah.github.io/  
+**Production branch:** `main`  
+**Production commit before current documentation audit:** `541cf700aad72923b6d029b804415be7bd201090`  
+**Latest production workflow:** [Run 53266284090 — verification and deployment succeeded](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53266284090)  
+**Merged PRs:** #1, #2, #4, #5, #6. **PR #3:** closed, superseded historical blockout documentation.  
 **Budget:** zero paid services, credits, subscriptions, paid assets or GPU rental.
 
-## Current milestone status
+## Executive status
+
+The bilingual portfolio foundation is live. The current main-branch push completed typecheck, lint, content/architecture tests, production build, Playwright browser QA and GitHub Pages deployment successfully. This does not mean the full owner-approved creative project is finished: editorial/contact review, Digital Twin reconstruction, physical Android testing and final visual approval remain open.
+
+## Milestones
 
 | Milestone | Status | Evidence / remaining work |
 |---|---|---|
-| M0 — Repository and policy audit | Complete for GitHub-visible repository state | Main branch, repository metadata, source, dependencies, tests, CI, docs and deployment configuration inspected. |
-| M1 — Bilingual page architecture | **Deployed and CI-verified** | Exactly ten routes: Home, About, Projects, Services and Contact in English and Bangla. |
-| M2 — Content, locale integrity and SEO | Implemented; final editorial review remains | Locale-specific content, titles/descriptions, canonical URLs, reciprocal hreflang and ten-entry sitemap. Verify copy and public contact destinations before calling editorial review complete. |
-| M3 — Cinematic environment | Deployed; lab QA passed | Lazy-loaded Three.js/WebGL2 environment, reduced-motion/fallback support and responsive layout. Lighthouse homepage lab scores: 100 in all four categories on desktop and mobile emulation. Physical Android performance remains unmeasured. |
-| M4 — Digital Twin reconstruction | **Blocked at production-quality reconstruction** | Hosted procedural blockout was rejected for poor likeness. MediaPipe is selected only for capture/landmarks; it is not a complete head reconstruction. No approved personal head GLB exists in the public repository. |
-| M5 — GLB validation and website integration | Not started for an approved model | Requires a realistic owner-approved head/body model and validated GLB. Do not integrate the rejected blockout. |
-| M6 — Production QA and deployment | **Current production CI and deployment passed** | Latest main push run 53264998916: typecheck, lint, content/architecture tests, production build, Playwright browser QA and GitHub Pages deployment all succeeded. Earlier local QA evidence: 107/107 checks. |
+| M0 — Repository and policy audit | In progress | GitHub-visible repository, source, dependencies, tests, CI, deployment and documentation are being reconciled. Physical owner environment is not being modified. |
+| M1 — Ten-route bilingual architecture | Deployed / CI passed | Five English and five Bangla routes; direct-route, locale, canonical/hreflang and sitemap checks are in CI. |
+| M2 — Content and editorial quality | Implemented; review open | First-pass copy exists. Native-language editorial review, factual experience review and exact public contact destination/ownership validation remain. |
+| M3 — Cinematic website environment | Deployed; lab QA passed | Lazy-loaded Three.js/WebGL2 procedural environment, responsive layouts, reduced-motion and fallback support. This is not the Digital Twin. |
+| M4 — Personal Digital Twin | Blocked at full reconstruction | MediaPipe is a capture/landmark foundation only. No approved realistic head/body model, rig, animation or GLB exists. |
+| M5 — GLB validation and integration | Not started | Depends on an owner-approved realistic model and validated asset. |
+| M6 — CI and Pages deployment | Passed for current production commit | Run 53266284090: verification job and GitHub Pages deployment job both succeeded. |
+| M7 — Physical Android acceptance | Not run | GPU/frame pacing, thermal, battery, touch and real-device visual checks have not been performed. |
 
-## Production route inventory
+## Route inventory
 
-All ten approved routes are deployed:
+- English: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`.
+- Bangla: `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`.
+- Project order: Ternux, ADT, DroidNux, Songjog. LAI is excluded from public portfolio content.
 
-- English: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`
-- Bangla: `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`
+## Verified evidence
 
-The ten routes were checked after deployment for HTTP 200, correct locale and visible main content/H1. The public project order is Ternux, ADT, DroidNux, Songjog. LAI is excluded from public portfolio content.
+- PR #6 merged at `541cf700aad72923b6d029b804415be7bd201090`; its own PR verification passed before merge.
+- Main push workflow [53266284090](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53266284090) completed successfully. Verification steps: dependency install, TypeScript typecheck, lint, content/architecture tests, production build, Playwright Chromium install and browser QA. Deployment steps: Pages configuration, artifact upload and GitHub Pages deploy — all passed.
+- Earlier follow-up QA: `npm run typecheck`, `npm run lint`, `npm test` (11/11), `npm run qa` (107/107).
+- Earlier live-homepage Lighthouse lab audit: desktop and mobile emulation each scored 100 in Performance, Accessibility, Best Practices and SEO. These are historical lab measurements, not a guarantee for every route/device and not physical Android evidence.
+- 390 px Services overflow was fixed and the mobile QA assertion was tightened to zero overflow.
+- Three.js scene chunk is approximately 620.78 kB (about 175 kB gzip), lazy-loaded; Vite still reports a chunk-size warning. Optimisation should follow profiling, not speculative refactoring.
+- Contact/project URLs previously returned HTTP 200. That proves reachability only, not that the account is owner-controlled or the profile content is correct.
 
-## Verification evidence
+## Digital Twin feasibility and decision
 
-- PR #4 merged at `49460389efddaf325d2fcf41db41d67c0eabfcf3`; PR #5 merged at `032495ab553c4908b2d49883876f175d34558a72`.
-- Latest push workflow 53264998916 completed successfully. Its verification job passed TypeScript typecheck, lint, content/architecture tests, production build and Playwright browser QA. The GitHub Pages deployment job also completed successfully.
-- Previously recorded local checks: `npm run typecheck`, `npm run lint`, `npm test` (11/11), `npm run qa` (107/107).
-- Previously recorded live-homepage Lighthouse lab scores: desktop and mobile emulation each Performance 100, Accessibility 100, Best Practices 100 and SEO 100. These are not physical-device benchmarks.
-- Services-page 1 px overflow was fixed; Playwright assertion now requires exactly zero horizontal overflow.
-- Scene chunk is approximately 620.78 kB (175 kB gzip), lazy-loaded. Vite emits a chunk-size warning. Do not refactor without profiling evidence.
-- Public contact and project URLs were checked for HTTP reachability; this does not prove ownership or validate profile contents.
+- MediaPipe Face Landmarker Android can support local landmark/expression capture; it does not create a complete textured head or full-body mesh.
+- STFR is not viable on the current Android/ARM64-only, no-GPU-rental path because its documented pipeline depends on CUDA and a high-end NVIDIA GPU.
+- DECA/EMOCA licensing is not cleared for public/commercial portfolio output; Face3Dv3 licensing/build provenance is unresolved.
+- No free, end-to-end, commercially cleared Android/ARM64 reconstruction pipeline has been verified.
+- Do not integrate the rejected procedural blockout, stock avatar, fictional robot or photo plane as the owner's Digital Twin.
+- Next technical route: private local capture/landmark prototype, followed by a separately validated and legally compatible head-template/multi-view geometry stage. The capture prototype is not the finished model.
+- Raw reference photos remain private and must never enter this public repository.
 
-## Digital Twin feasibility decision
+## Remaining work — release checklist
 
-- Google MediaPipe Face Landmarker Android is suitable as a private local capture/landmark foundation: 478 estimated 3D landmarks, 52 blendshapes and facial transformation matrices. It does not generate a complete head, scalp, ears, rear-head geometry or a watertight textured production mesh.
-- STFR is not viable for the current Android/ARM64-only, no-GPU-rental path: its documented pipeline requires CUDA, COLMAP, 2DGS, tiny-cuda-nn, DAViD and Wrap registration, with an RTX 3090 runtime estimate.
-- DECA and EMOCA have non-commercial research restrictions; they are not cleared for public/commercial portfolio output.
-- Face3Dv3 has no declared licence in GitHub metadata and no current build validation.
-- No free, end-to-end, commercially cleared Android/ARM64 reconstruction pipeline has been verified. Do not invent a model or use another generic procedural stand-in.
-- Next viable technical work: implement a private local capture/landmark prototype, then evaluate or implement a separate legally compatible head-template/multi-view geometry stage. The capture prototype must not be called the finished Digital Twin.
-- Raw personal reference photographs must remain private and must never be committed to this public repository.
-
-## Remaining portfolio work
-
-1. Final native-language editorial review of all ten routes.
-2. Verify exact public contact destinations and owner-controlled identities.
-3. Preserve Google Search Console verification only if the exact owner-verified token is supplied; none is currently available in repository evidence.
-4. Continue free/open-source Digital Twin reconstruction research and prototype work; report the specific tool/runtime/rights blocker rather than substituting a generic character.
-5. Once a realistic model is approved, validate GLB topology, normals, UVs, materials, skeleton, animation, bounds and payload before Three.js integration.
-6. Perform physical Android GPU, frame pacing, thermal, battery and touch testing when the owner device is available for that validation.
+1. Reconcile every repository document with the current direction and actual main/production state; archive conflicting historical instructions.
+2. Audit and refine all ten pages for native-language quality, factual accuracy, consistent project/service descriptions and visual hierarchy.
+3. Verify each public contact destination and confirm owner-controlled identities; do not infer ownership from HTTP 200.
+4. Check current sitemap/robots, metadata, canonical/hreflang and social preview assets on the deployed site.
+5. Preserve Google Search Console verification only when the exact owner-verified token is available; none is currently recorded.
+6. Continue free/open-source Digital Twin feasibility/prototype work; stop at genuine hardware/licence/input blockers rather than fabricating a model.
+7. Once approved model exists, validate topology, normals, UVs, materials, skeleton, animation clips, bounds and payload, then integrate.
+8. Perform physical Android GPU, frame pacing, thermal, battery and touch testing.
+9. Re-run CI and production route checks after any code/content changes; deploy only after successful required verification.
 
 ## Operating constraints
 
-- Keep the existing Termux/Ternux environment unchanged. Do not install software, change permissions, restart services or alter device configuration unless a specific requirement is demonstrated and the owner is given exact instructions.
-- Prefer work inside the current ChatGPT/GitHub workflow. Ask for Linux-side assistance only when a required tool cannot run here and a concrete command/output is needed.
-- No paid APIs, credits, subscriptions, paid assets/plugins, hosted paid GPUs or GPU rental.
-- Never publish raw personal photographs, credentials, tokens or private contact data.
-- Distinguish code/CI verification from physical-device verification. Do not claim a milestone complete without its acceptance evidence.
+- Keep Termux/Ternux and the owner's Linux/device configuration unchanged. No installs, permission changes, service restarts or configuration changes.
+- Prefer current ChatGPT/GitHub workflow. Request owner-side commands only when a concrete tool or device dependency cannot be accessed here.
+- No paid APIs, credits, subscriptions, paid assets/plugins, hosted GPUs or GPU rental.
+- Never publish raw personal photographs, secrets, tokens or private contact data.
+- Distinguish CI/lab verification from physical-device verification. No unsupported "complete" or "verified" claims.

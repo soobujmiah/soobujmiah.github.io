@@ -1,107 +1,60 @@
 # QA Evidence — 2027-01-02
 
-## CI execution
+## Latest production verification
 
 - Repository: `soobujmiah/soobujmiah.github.io`
-- Branch: `feat/immersive-portfolio-foundation`
-- Commit: `8043947db4b309ae1a768368e635a99262a295fd`
-- Workflow run: [53199124473](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53198915387)
-- Result: **success**
-- Node.js: 22.x for project scripts; GitHub Actions JavaScript actions use Node 24-compatible releases.
+- Production branch: `main`
+- Production commit: `541cf700aad72923b6d029b804415be7bd201090`
+- Workflow run: [53266284090](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53266284090)
+- Overall result: **success**
+- Verification job: **success**
+- GitHub Pages deployment job: **success**
 
-## Command results
+### CI steps
 
-| Check | Result |
-|---|---|
-| `npm ci` | Pass |
-| `npm run typecheck` | Pass |
-| `npm run lint` | Pass |
-| `npm test` | 11/11 pass |
-| `npm run build` | Pass; ten static routes generated |
-| `npm run qa` | 107/107 pass |
+The main push workflow completed successfully through:
+- checkout and Node.js setup;
+- `npm ci`;
+- TypeScript typecheck;
+- ESLint;
+- content and architecture tests;
+- production build;
+- Playwright Chromium installation;
+- Playwright browser QA;
+- GitHub Pages configuration, artifact upload and deployment.
 
-## Production route and SEO matrix
+This is current CI and deployment evidence. It is not physical Android validation.
 
-The browser QA opened each production route directly:
+## Previously recorded browser QA evidence
 
-- English: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`
-- Bangla: `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`
+The successful QA follow-up recorded:
+- `npm run typecheck` — pass;
+- `npm run lint` — pass;
+- `npm test` — 11/11 pass;
+- `npm run qa` — 107/107 pass after the mobile overflow fix;
+- all ten routes returned HTTP 200 with correct locale and visible H1;
+- route-specific title/description, canonical and hreflang;
+- five navigation links and equivalent-language switch;
+- zero 390 px horizontal overflow;
+- zero axe-core violations and no browser runtime errors;
+- four project cards, seven service cards and seven contact channels;
+- Bangla mobile menu open/close via Escape;
+- ten-entry sitemap with language alternates.
 
-For all ten routes:
-- HTTP status 200.
-- Correct `html[lang]`.
-- Non-empty route-specific title and description.
-- Correct self-referencing canonical URL.
-- Reciprocal `en`, `bn` and `x-default` hreflang alternates.
-- Five navigation links and exactly one H1.
-- Correct equivalent-language switch destination.
-- No horizontal overflow at 390 px.
-- axe-core: zero violations.
-- No browser runtime errors.
+The exact CI run above is the authoritative latest production gate; earlier detailed test counts are retained as historical evidence from their respective runs.
 
-Additional production checks:
-- Projects page: exactly four project cards in approved order.
-- Services page: exactly seven service cards with bilingual descriptions.
-- Contact page: exactly seven approved contact channels.
-- Home, Projects, Services and Contact: no horizontal overflow at 834 px and 1440 px.
-- Bangla mobile navigation: opens and closes on Escape.
-- Generated sitemap: ten URLs with reciprocal English/Bangla alternates.
+## Lighthouse lab results
 
-## Vite development direct-route matrix
+A previous live-homepage Lighthouse lab run recorded 100/100/100/100 for Performance, Accessibility, Best Practices and SEO on desktop and mobile emulation. Recorded metrics: desktop FCP 0.9 s, LCP 0.9 s, Speed Index 1.2 s, TBT 20 ms, CLS 0; mobile-emulation FCP 1.3 s, LCP 1.7 s, Speed Index 1.3 s, TBT 20 ms, CLS 0.
 
-The QA harness also starts a Vite development server and requests all ten URLs directly, without first navigating from the home page.
+These results apply to the homepage in that lab run. They do not prove every route, real-device performance, GPU stability, thermal behaviour, battery use or final visual approval.
 
-All ten returned HTTP 200 with the expected `html[lang]` and H1:
-- English: `/`, `/about/`, `/projects/`, `/services/`, `/contact/`
-- Bangla: `/bn/`, `/bn/about/`, `/bn/projects/`, `/bn/services/`, `/bn/contact/`
+## Known limitations
 
-The Vite middleware intercepts known page paths before the generic SPA fallback and uses the same shared route renderer as the production generator.
-
-## Findings and fixes
-
-- First production QA run reported a `label-content-name-mismatch` on all ten pages. Visible navigation/wordmark names were aligned; the subsequent axe run passed.
-- First Vite development QA run returned HTTP 200 but generic SPA content for direct routes. A Vite middleware was added before fallback; the final run validated all ten direct routes.
-- One intermediate diagnostic regex caused a QA script syntax error; it was corrected before the final successful run.
-
-## Limitations
-
-- CI uses headless Chromium with SwiftShader, not a physical Android GPU.
-- No device frame-rate, thermal, battery or touch-feel results are claimed.
-- No Lighthouse run or production-host test was performed.
-- The 3D scene chunk is 620.45 kB (174.86 kB gzip) and still produces Vite's large-chunk warning.
-- No Digital Twin mesh, rig, animation or GLB exists yet.
-- QA verifies route rendering and structural/accessibility behaviour, not final visual design approval.
-
-
-## Follow-up local verification and live Lighthouse audit
-
-Environment: isolated hosted Linux sandbox, Node.js 22.22.1, Playwright Chromium installed under a writable sandbox-local cache. These are lab checks, not measurements from the owner's Android phone.
-
-| Check | Result |
-|---|---|
-| `npm ci` | Pass; 0 reported vulnerabilities; two transitive Node engine warnings (minimum 22.22.2) |
-| `npm run typecheck` | Pass |
-| `npm run lint` | Pass |
-| `npm test` | 11/11 pass |
-| `npm run qa` | 107/107 pass after the mobile overflow fix |
-
-Lighthouse was run against the live homepage (`https://soobujmiah.github.io/`):
-
-| Category | Desktop | Mobile emulation |
-|---|---:|---:|
-| Performance | 100 | 100 |
-| Accessibility | 100 | 100 |
-| Best Practices | 100 | 100 |
-| SEO | 100 | 100 |
-
-| Metric | Desktop | Mobile emulation |
-|---|---:|---:|
-| First Contentful Paint | 0.9 s | 1.3 s |
-| Largest Contentful Paint | 0.9 s | 1.7 s |
-| Speed Index | 1.2 s | 1.3 s |
-| Total Blocking Time | 20 ms | 20 ms |
-| Cumulative Layout Shift | 0 | 0 |
-
-The follow-up found a 1 px overflow on both Services routes at 390 px, caused by the rotated decorative orbit. The mobile `.route-visual` now clips its decorative overflow, and QA now requires exactly zero horizontal overflow. The full 107-check rerun passed.
-
-The live homepage Lighthouse scores do not prove physical Android GPU performance, thermal stability, battery use, or final visual quality. The 620.78 kB (175.00 kB gzip) Three.js scene chunk remains lazy-loaded and still triggers Vite's bundle-size warning.
+- CI browser uses headless Chromium/SwiftShader, not the owner's physical Android GPU.
+- Physical Android frame pacing, thermal, battery and touch-feel tests have not been performed.
+- The Three.js scene chunk is approximately 620.78 kB (about 175 kB gzip) and remains lazy-loaded; Vite emits a chunk-size warning.
+- No approved personal Digital Twin mesh, rig, animation or GLB exists.
+- Google Search Console verification token is not present in repository evidence.
+- HTTP 200 on public contact links does not establish owner control or identity correctness.
+- Lighthouse results are lab measurements and not a guarantee of field performance.
