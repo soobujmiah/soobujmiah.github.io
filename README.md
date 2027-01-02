@@ -21,10 +21,13 @@ English routes use English UI/copy; Bangla routes use Bangla-script UI/copy, exc
 ## Current production state
 
 - Production branch: `main`.
-- Foundation, deployment, mobile overflow/QA and Android face-reconstruction feasibility PRs (#1, #2, #4 and #5) are merged.
-- Latest production commit: `032495ab553c4908b2d49883876f175d34558a72`.
-- Latest CI and GitHub Pages deployment: [Run 53264998916 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53264998916).
-- All ten approved routes are deployed.
+- Foundation, deployment, QA, repository documentation, Contact navigation, professional experience, Search Console verification and project evidence PRs (#1, #2, #4–#10) are merged.
+- Latest production commit: `4eadb552e4e7714922c856729f1cad004da4a0ee`.
+- Latest CI and GitHub Pages deployment: [Run 53292206921 — success](https://github.com/soobujmiah/soobujmiah.github.io/actions/runs/53264998916).
+- All ten approved routes are deployed and publicly inspected; both locale homepages and all inner routes render with the expected language and heading.
+- About includes an eight-role bilingual professional timeline sourced from the owner's saved CV.
+- Projects includes four bilingual case-study descriptions and separate repository/documentation links.
+- The exact saved Google Search Console meta tag and HTML verification file are restored and publicly reachable.
 - The procedural Three.js/WebGL2 environment is engineering infrastructure, not a personal Digital Twin.
 - A previously created procedural character blockout was rejected because it did not resemble the owner. It must not be integrated or described as a Digital Twin.
 - No approved personal head mesh/GLB is in this public repository. A free, legally cleared, end-to-end Android/ARM64 reconstruction pipeline has not yet been verified.
