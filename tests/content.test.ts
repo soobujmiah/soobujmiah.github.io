@@ -70,7 +70,10 @@ describe('approved public content', () => {
     expect(experiences[1].slice(0, 3)).toEqual(['Office Admin & Digital Operations Specialist', 'Rabeya Education Family', 'Mar 2025 — Present']);
     expect(experiences.at(-1).slice(0, 3)).toEqual(['Freelance Web, Graphic & Email Marketer', 'Fiverr / Self-employed', 'Jan 2015 — Dec 2017']);
     for (const entry of experiences) {
-      expect(entry).toHaveLength(6);
+      expect(entry).toHaveLength(9);
+      expect(entry[6]).toMatch(/[ঀ-৿]/);
+      expect(entry[7]).toMatch(/[ঀ-৿]/);
+      expect(entry[8]).toMatch(/[ঀ-৿]/);
       expect(entry[4].length).toBeGreaterThan(20);
       expect(entry[5]).toMatch(/[ঀ-৿]/);
     }
