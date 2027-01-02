@@ -1,58 +1,61 @@
-# Personal Digital Twin — Free/Open-Source Production Pipeline
+# Personal Digital Twin — Free-Only Production Pipeline
 
-**Status:** Pipeline documented; implementation **blocked at M0**. No owner reference photographs were found in the repository or workspace, and Blender is not installed in this sandbox.
-**Budget constraint:** Zero paid services, credits, subscriptions, GPU rentals or asset purchases.
+**Budget:** No paid services, credits, subscriptions, GPU rentals, asset purchases or premium plugins.
+**Owner references:** Two portrait photographs supplied privately in this conversation. They are not stored in this repository.
+**Current stage:** Procedural full-body blockout and rig created in a private hosted 3D scene. Likeness sculpt, visual approval, export validation and website integration remain open.
 
-## Canonical creative direction
+## Canonical direction
 
-The portfolio presenter is Sobuj Miah's own realistic 3D digital twin, based on photographs supplied by the owner. Do not create or retain a fictional robot/mascot as the primary presenter. The human engineer remains central.
+The portfolio presenter is the owner's own realistic 3D Digital Twin, based on owner-provided photographs. The fictional JAZARI robot/mascot is cancelled.
 
-Target asset: a realistic full-body humanoid with recognisable facial likeness, natural skin and clothing materials, a usable skeleton, and restrained presentation gestures. Required runtime delivery is an optimised GLB plus editable source where possible.
+Target deliverable: a recognisable full-body humanoid with natural face and hair geometry, skin/clothing materials, a usable humanoid rig, named restrained gestures, and an optimised GLB plus editable source where practical. A procedural blockout is not the finished likeness.
 
-## Environment audit — 2027-01-01
+## Privacy and reference handling
 
-- Available: Node.js v26.15.1, npm 12.2.2, Python 3.14.9, PIL 13.0.0, ~25 GB disk, ~3.8 GB RAM.
-- Not available: Blender, physical devices, a valid Digital Twin model, and owner reference photographs in the repository/workspace. Only generic agent avatars exist, which are not likeness references.
-- No paid image-to-3D, hosted GPU or GPU rental was used or attempted.
-- Tooling added for the later stage: `assets-source/README.md`, `assets-source/scripts/blender/export_gltf.py`, `assets-source/scripts/validate_glb.py`, and `assets-source/storyboards/home-awakening.md`.
+- Owner photographs are private source material. Never commit raw photos, face crops, embeddings or personal reference data to the public repository.
+- The two supplied portraits are useful for front-face, hair, beard and clothing reference, but do not reveal complete side/back geometry or full-body proportions.
+- The selected clothing direction is a deep teal-blue panjabi, based on the first supplied photo.
+- Request side/profile or full-body views only when a specific modelling dependency requires them.
+- Do not claim exact likeness or hidden-side accuracy without visual comparison and owner approval.
 
-## Free-first toolchain
+## Approved no-cost authoring route
 
-- Blender: modelling, sculpting, retopology, UVs, PBR materials, rigging, animation, scene assembly and GLB export.
-- Open-source local reconstruction/photogrammetry tools: evaluate only after confirming current licence, hardware requirements and actual availability.
-- Three.js/WebGL2: browser rendering and interaction.
-- GSAP: camera and section choreography.
-- glTF Transform / Blender validator: inspection and optimization.
-- GitHub Actions: repeatable build and static checks, subject to available repository minutes and quotas.
+- Hosted 3D scene editing was selected because it is available without installing Blender locally or renting a GPU. Scene building, editing and rendering in this route do not spend credits; AI image/video generation from a render is excluded.
+- Blender-compatible Python `bpy` authoring in the hosted scene.
+- Three.js/WebGL2 for browser rendering; GSAP for camera/section choreography.
+- GitHub Actions for repeatable checks, subject to repository quota.
+- If a future operation requests payment, credits, subscription or rental, stop and use a genuinely free/open-source alternative. Plugin installation alone is not proof of a free entitlement.
 
-No paid image-to-3D generation endpoint, hosted GPU, credit-based service or subscription may be invoked. A service is not considered free merely because it has an installed plugin or a free account.
+## Current hosted scene
 
-## Reconstruction constraints
+- Project: `Sobuj Miah — Personal Digital Twin` (private hosted project; project link is shared in the conversation, not committed here).
+- Committed scene revision: 2.
+- Editable hero collection: 36 separate body/face/clothing parts.
+- Clothing: deep teal-blue panjabi with collar, placket and buttons; charcoal trousers and dark shoes.
+- Materials: procedural Principled BSDF values.
+- Armature: 15 bones covering root, spine, head, both arms/hands and both legs/feet.
+- Animation: named `Sobuj_Idle_Breathing` action, 120 frames at 30 fps, subtle breathing/head motion.
+- Export: GLB 946,508 bytes; editable Blender scene 2,856,179 bytes.
+- Preview: a 720×900 render was generated. The session could not retrieve the rendered image for agent visual inspection; framing, geometry quality, contact and likeness remain unverified.
+- Important: the face is still a primitive-based blockout, not a sculpted realistic likeness. Separate rigid parts are bone-parented; skin deformation/weight painting has not been implemented or validated.
 
-A single portrait does not contain full 3D information. The production process must not claim exact likeness or hidden-side accuracy without inspection. If more reference views are needed, request front, left/right three-quarter and full-body photos from the owner. Do not publish raw personal photographs in the public repository. Keep reference images private and use only generated/owner-approved deliverables for public assets.
+## Production milestones
 
-## Milestones
+1. **M0 — Private reference intake:** two portraits received; no raw reference files committed. More views only when needed.
+2. **M1 — Full-body silhouette:** first editable full-body blockout created in teal-blue panjabi. Structural creation succeeded; visual approval pending.
+3. **M2 — Rig and idle motion:** 15-bone armature and named idle action created. Animation samples and deformation/parenting still require visual audit.
+4. **M3 — Likeness sculpt and materials:** not complete. Refine head shape, hairline, eyes, nose, beard and skin detail against private references.
+5. **M4 — GLB export validation:** export exists, but normals, materials, bounds, animation playback and target-runtime compatibility have not been independently verified.
+6. **M5 — Website integration:** not started. Integrate only an approved, validated GLB into the Three.js scene with lazy loading and a semantic non-WebGL fallback.
+7. **M6 — Device QA:** not started. Test Android frame pacing, thermal behaviour, memory and battery impact before enabling the model by default.
 
-1. **M0 — Source and tool audit:** inspect supplied photos, current environment, free tools, licences and hardware limits. **Status: blocked** — no references, no Blender in this sandbox. No installation or permission escalation on the owner's host without approval.
-2. **M1 — Face/head blockout:** create a first editable head/face model and compare against the owner's references. Not started.
-3. **M2 — Full body and clothing:** build a proportionally consistent full-body model and PBR materials. Not started.
-4. **M3 — Rig and motion:** humanoid armature, weight validation and named gestures for identity, projects, services and contact. Not started.
-5. **M4 — Export and optimise:** validate GLB geometry, materials, animations, bounds and payload size. Not started.
-6. **M5 — Website integration:** load the approved model into the Three.js scene with scroll-aware camera choreography and a semantic non-WebGL fallback. Not started.
+## Acceptance criteria
 
-## Intake checklist
-
-See `assets-source/references/README.md` for the private intake list (front, three-quarters, profile, full body, hands, clothing, consent/rights) and `assets-source/README.md` for the pipeline and privacy rule. Do not commit raw photographs.
-
-## Acceptance
-
-- No paid service or credit is used.
-- Face similarity is reviewed against owner-provided references.
-- Mesh, materials, rig and animation are real editable 3D assets, not a photo plane or CSS illusion.
-- Blender source and validated GLB are retained in the repository when practical.
-- Model is optimised and tested on mobile.
-- All claims are evidence-based; incomplete gates remain explicitly open.
-
-## Current limitation
-
-The website may use an original procedural architectural environment while the personal model is being built. It must not render a fake human or imply that a digital twin already exists. The current site states this explicitly in its Digital Twin status panel.
+- No paid service, credit, subscription, GPU rental or paid asset is used.
+- Face similarity is reviewed against the owner's private references and approved by the owner.
+- Mesh, materials, rig and animation are genuine editable 3D assets, not a photo plane or CSS illusion.
+- Rig and animation are inspected at rest, peak and final frames; no unintended offsets or intersections.
+- GLB is validated for bounds, normals, material compatibility, animation clips and payload size.
+- Website integration is lazy-loaded and preserves readable content when WebGL or the model is unavailable.
+- Mobile performance is measured on a real Android device.
+- Claims reflect only evidence actually obtained; unresolved gates remain open.
