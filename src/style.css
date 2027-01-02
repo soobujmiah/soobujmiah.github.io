@@ -2122,7 +2122,7 @@ html[lang="bn"] .language-switch { letter-spacing: 0; }
   .route-kicker { margin-bottom: 2rem; font-size: 0.52rem; }
   .route-page h1 { font-size: clamp(2.7rem, 12.5vw, 4.7rem); }
   .route-lead { margin-top: 1.2rem; font-size: 1.04rem; }
-  .route-visual { width: min(88vw, 390px); justify-self: center; margin: -0.5rem auto 1rem; }
+  .route-visual { width: min(88vw, 390px); justify-self: center; margin: -0.5rem auto 1rem; overflow: clip; }
   .route-body { grid-template-columns: 1fr; gap: 1.2rem; padding-top: 2rem; }
   .route-bottomline { margin-top: 2.5rem; }
 }
