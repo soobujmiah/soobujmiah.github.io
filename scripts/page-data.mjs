@@ -57,7 +57,7 @@ export const channels = [
   ['DEV Community', 'dev.to/soobujmiah', 'https://dev.to/soobujmiah'],
   ['About.me', 'about.me/soobujmiah', 'https://about.me/soobujmiah'],
   ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
-  ['WhatsApp', 'wa.me/8801617040846', 'https://wa.me/8801617040846']
+  ['WhatsApp', 'wa.me/soobujmiah', 'https://wa.me/soobujmiah']
 ];
 
 export const serviceDescriptions = [
