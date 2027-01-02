@@ -1884,6 +1884,14 @@ ol {
   background: rgba(7, 16, 14, 0.72);
   backdrop-filter: blur(14px);
 }
+.route-project-role {
+  margin: 1.1rem 0 0.75rem;
+  color: var(--green);
+  font: 500 0.58rem var(--mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
 .route-card--featured {
   border-color: rgba(114, 229, 176, 0.5);
   background: rgba(18, 54, 39, 0.42);
