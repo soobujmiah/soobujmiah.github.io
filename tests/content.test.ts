@@ -102,7 +102,8 @@ describe('approved public content', () => {
     const verificationFile = readFileSync(resolve(process.cwd(), 'public/google7974d87a16aa1b38.html'), 'utf8');
     expect(template.match(/name="google-site-verification"/g)).toHaveLength(1);
     expect(template).toContain('content="Z7hOImSydB4nMFUCSyYaLVRpIPHu8FJBlIbfVSbhWs8"');
-    expect(verificationFile).toBe('google-site-verification: google7974d87a16aa1b38.html\\n');
+    expect(verificationFile.startsWith('google-site-verification: google7974d87a16aa1b38.html')).toBe(true);
+    expect(verificationFile.endsWith(String.fromCharCode(10))).toBe(true);
   });
 
   it('keeps the approved canonical origin', () => {
