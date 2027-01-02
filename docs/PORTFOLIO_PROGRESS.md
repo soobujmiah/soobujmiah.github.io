@@ -40,6 +40,15 @@
 - A 720×900 preview render was generated before the latest face-detail edit, but the current session could not retrieve it for visual inspection. Therefore camera framing, visual likeness, contact and animation readability remain unverified.
 - The hosted GLB is not yet part of the public repository. Do not link an expiring signed download URL in website code.
 
+## SnapHead feasibility and legal gate
+
+- Official SnapHead v0.6.1 was reviewed. It supports Linux x86-64 only, requires at least 14 GiB free disk, downloads about 4.06 GiB on first install, and reconstructs from up to five views. Its CLI works locally/offline after installation.
+- Current model sandbox preflight: Linux x86_64, 5 CPU cores, about 5.9 GiB total RAM, 30 GiB free disk; required shell tools exist. This is sufficient for the published architecture/disk preflight, but runtime memory sufficiency is not documented or proven.
+- Binary/model download could not start because outbound DNS/network is unavailable in the execution container. No package was downloaded or installed.
+- No Remote Desktop Commander device is connected, so no owner PC is currently reachable.
+- SnapHead code is Apache-2.0, but its regional shape parameters are CC BY-NC 4.0. The output is therefore **not cleared for the public/commercial portfolio**. Do not integrate or publish a SnapHead-derived head until licensing is resolved. It may be evaluated only as a private prototype if the owner accepts the applicable non-commercial terms.
+- SnapHead does not generate scalp hairstyle or animation rig; those remain separate Blender work.
+
 ## Current limitations and open gates
 
 - The current face uses procedural primitive geometry and has not been sculpted or approved against the supplied photographs. Do not describe it as photorealistic or likeness-complete.
@@ -53,10 +62,12 @@
 
 ## Next actions
 
-1. Inspect the hosted scene preview and correct silhouette, face proportions, camera framing and material issues.
+1. Resolve a secure x86-64 Linux execution route with at least 14 GiB free disk and working network; connect an owner-controlled PC through Desktop Commander or provide another approved environment.
+2. Resolve commercial-use rights for the head reconstruction model before selecting it for public portfolio output.
+3. Inspect the hosted scene preview and correct silhouette, face proportions, camera framing and material issues.
 2. Improve the face geometry against the supplied references; request additional side/full-body photos only when a specific modelling step needs them.
-3. Verify rig parenting, animation samples, GLB export, normals, material compatibility and file size.
-4. Transfer the approved GLB into the repository without exposing source photographs; integrate it behind the existing WebGL fallback.
-5. Run typecheck, lint, tests, build, Playwright/axe QA, link checks and mobile performance profiling.
-6. Review the live site on the owner's Android device; run Lighthouse and final bilingual editorial checks.
-7. Merge and deploy any new production changes only after explicit owner approval.
+5. Verify rig parenting, animation samples, GLB export, normals, material compatibility and file size.
+6. Transfer the approved GLB into the repository without exposing source photographs; integrate it behind the existing WebGL fallback.
+7. Run typecheck, lint, tests, build, Playwright/axe QA, link checks and mobile performance profiling.
+8. Review the live site on the owner's Android device; run Lighthouse and final bilingual editorial checks.
+9. Merge and deploy any new production changes only after explicit owner approval.
