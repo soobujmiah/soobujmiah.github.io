@@ -4,7 +4,7 @@
 
 - [Portfolio Direction — Bilingual Pages, Personal Digital Twin & Free-Only Build](PORTFOLIO_DIRECTION_2027-01-01.md) — current owner-approved 10-route bilingual architecture, visual direction, Digital Twin and budget rules.
 - [Portfolio Progress](PORTFOLIO_PROGRESS.md) — current milestones, evidence, blockers and next action.
-- [Digital Twin Free Pipeline](DIGITAL_TWIN_FREE_PIPELINE.md) — free-only reconstruction/modelling workflow, intake and current blocker.
+- [Digital Twin Free Pipeline](DIGITAL_TWIN_FREE_PIPELINE.md) — free-only reconstruction/modelling workflow, intake and current blocker.\n- [Android Face Reconstruction Feasibility](ANDROID_FACE_RECONSTRUCTION_FEASIBILITY.md) — assessment of MediaPipe, STFR, DECA, EMOCA and Android-compatible options.
 - [Asset Manifest](ASSET_MANIFEST.md) — provenance, licence and status of source/runtime assets.
 - [QA Evidence](QA_EVIDENCE_2027-01-01.md) — historical evidence for the five-section foundation; not evidence for the new 10-route implementation.
 - [Assets source and pipeline](../assets-source/README.md) — private-reference intake, storyboard, Blender export helper and GLB validator.
