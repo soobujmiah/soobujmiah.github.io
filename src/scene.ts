@@ -208,6 +208,9 @@ export function createEngineeringScene(
     }),
   );
   core.position.set(0, 1.15, -0.15);
+  const coreGeometry = core.geometry as THREE.BufferGeometry;
+  const corePosition = coreGeometry.getAttribute('position') as THREE.BufferAttribute;
+  const coreBasePositions = new Float32Array(corePosition.array);
   portal.add(core);
 
   // Distant architecture.
@@ -454,6 +457,17 @@ export function createEngineeringScene(
 
     core.rotation.y = seconds * 0.22;
     core.rotation.x = Math.sin(seconds * 0.31) * 0.12;
+    // Low-poly geometric morph: subtle radial breathing with deterministic vertex phase.
+    for (let vertex = 0; vertex < corePosition.count; vertex += 1) {
+      const offset = vertex * 3;
+      const bx = coreBasePositions[offset];
+      const by = coreBasePositions[offset + 1];
+      const bz = coreBasePositions[offset + 2];
+      const pulse = 1 + Math.sin(seconds * 1.05 + bx * 3.1 + by * 2.4 + bz * 1.7) * 0.105;
+      corePosition.setXYZ(vertex, bx * pulse, by * pulse, bz * pulse);
+    }
+    corePosition.needsUpdate = true;
+    coreGeometry.computeVertexNormals();
 
     floorRing.rotation.z = seconds * 0.006;
     innerRing.rotation.z = -seconds * 0.004;
