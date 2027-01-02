@@ -1,4 +1,4 @@
-import { pages, serviceDescriptions, projects, channels, experiences, origin } from './page-data.mjs';
+import { pages, serviceDescriptions, projects, projectDetails, channels, experiences, origin } from './page-data.mjs';
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const routeUrl = (path) => new URL(path, origin).href;
@@ -9,7 +9,10 @@ export function renderPage(template, page, locale) {
   const alternate = locale === 'bn' ? page.en : page.bn;
   const nav = pages.map((item) => `<a href="${item[locale]}"${item.key === page.key ? ' aria-current="page"' : ''}>${item.title[index]}</a>`).join('');
   const projectMarkup = page.key === 'projects'
-    ? `<div class="route-grid">${projects.map(([name, summaryEn, summaryBn, href], i) => `<article class="route-card${i === 2 ? ' route-card--featured' : ''}"><span class="route-number">0${i + 1}</span><div class="route-project-role">${locale === 'bn' ? ['পরিবেশ ও প্ল্যাটফর্ম', 'উন্নয়ন সরঞ্জাম', 'প্রধান প্রকৌশল প্রকল্প', 'পণ্য উন্নয়ন'][i] : ['Environment & platform', 'Developer tooling', 'Primary engineering focus', 'Product development'][i]}</div><h2>${escapeHtml(name)}</h2><p>${escapeHtml(locale === 'bn' ? summaryBn : summaryEn)}</p><a href="${href}" target="_blank" rel="noreferrer">${locale === 'bn' ? 'রিপোজিটরি দেখুন' : 'View repository'} ↗</a></article>`).join('')}</div>`
+    ? `<div class="route-grid">${projects.map(([name, summaryEn, summaryBn, href], i) => {
+      const [detailEn, detailBn, evidenceHref, evidenceEn, evidenceBn] = projectDetails[i];
+      return `<article class="route-card${i === 2 ? ' route-card--featured' : ''}"><span class="route-number">0${i + 1}</span><div class="route-project-role">${locale === 'bn' ? ['পরিবেশ ও প্ল্যাটফর্ম', 'উন্নয়ন সরঞ্জাম', 'প্রধান প্রকৌশল প্রকল্প', 'পণ্য উন্নয়ন'][i] : ['Environment & platform', 'Developer tooling', 'Primary engineering focus', 'Product development'][i]}</div><h2>${escapeHtml(name)}</h2><p>${escapeHtml(locale === 'bn' ? summaryBn : summaryEn)}</p><p class="project-detail">${escapeHtml(locale === 'bn' ? detailBn : detailEn)}</p><div class="project-links"><a href="${href}" target="_blank" rel="noreferrer">${locale === 'bn' ? 'রিপোজিটরি দেখুন' : 'View repository'} ↗</a><a href="${evidenceHref}" target="_blank" rel="noreferrer">${locale === 'bn' ? evidenceBn : evidenceEn} ↗</a></div></article>`;
+    }).join('')}</div>`
     : '';
   const experienceMarkup = page.key === 'about'
     ? `<section class="experience-section" aria-labelledby="experience-title"><div class="experience-heading"><span class="route-body-label">${locale === 'bn' ? 'পেশাগত পথচলা' : 'PROFESSIONAL JOURNEY'}</span><h2 id="experience-title">${locale === 'bn' ? 'অভিজ্ঞতা, দায়িত্ব ও ধারাবাহিক বিকাশ।' : 'A career shaped by operations and technology.'}</h2></div><ol class="experience-list">${experiences.map(([role, company, period, place, detailEn, detailBn, roleBn, periodBn, placeBn], i) => `<li class="experience-item"><span class="experience-number">0${i + 1}</span><div class="experience-main"><h3>${escapeHtml(locale === 'bn' ? roleBn : role)}</h3><p class="experience-company">${escapeHtml(company)}</p><p class="experience-detail">${escapeHtml(locale === 'bn' ? detailBn : detailEn)}</p></div><div class="experience-meta"><span>${escapeHtml(locale === 'bn' ? periodBn : period)}</span><span>${escapeHtml(locale === 'bn' ? placeBn : place)}</span></div></li>`).join('')}</ol></section>`
