@@ -2240,3 +2240,32 @@ html[lang="bn"] .experience-meta { font-family: "Noto Sans Bengali", "Hind Silig
   .experience-item { grid-template-columns: 30px minmax(0, 1fr); gap: 0.7rem; }
   .experience-meta { grid-column: 2; flex-direction: row; flex-wrap: wrap; text-align: left; font-size: 0.58rem; }
 }
+
+/* Evidence-linked project case studies. */
+.project-detail {
+  max-width: 680px;
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+}
+.project-links a {
+  display: inline-block;
+  color: var(--green);
+  font: 0.68rem var(--mono);
+  line-height: 1.6;
+  border-bottom: 1px solid rgba(114, 229, 176, 0.28);
+  padding-bottom: 0.25rem;
+}
+.project-links a:hover { border-color: var(--green); }
+html[lang="bn"] .project-links a { font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif; }
+@media (max-width: 700px) {
+  .project-links { gap: 0.9rem; }
+}
