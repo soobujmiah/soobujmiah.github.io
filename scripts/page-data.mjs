@@ -51,13 +51,13 @@ export const projects = [
 ];
 
 export const channels = [
-  ['GitHub', 'github.com/soobujmiah', 'https://github.com/soobujmiah'],
-  ['LinkedIn', 'linkedin.com/in/soobujmiah', 'https://linkedin.com/in/soobujmiah'],
+  ['WhatsApp', 'wa.me/soobujmiah', 'https://wa.me/soobujmiah'],
   ['Telegram', '@soobujmiah', 'https://t.me/soobujmiah'],
+  ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
+  ['LinkedIn', 'linkedin.com/in/soobujmiah', 'https://linkedin.com/in/soobujmiah'],
   ['DEV Community', 'dev.to/soobujmiah', 'https://dev.to/soobujmiah'],
   ['About.me', 'about.me/soobujmiah', 'https://about.me/soobujmiah'],
-  ['Email', 'soobujmiah@gmail.com', 'mailto:soobujmiah@gmail.com'],
-  ['WhatsApp', 'wa.me/soobujmiah', 'https://wa.me/soobujmiah']
+  ['GitHub', 'github.com/soobujmiah', 'https://github.com/soobujmiah']
 ];
 
 export const serviceDescriptions = [
