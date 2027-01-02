@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { pages, projects, channels, serviceDescriptions, experiences, origin } from '../scripts/page-data.mjs';
+import { pages, projects, projectDetails, channels, serviceDescriptions, experiences, origin } from '../scripts/page-data.mjs';
 
 describe('bilingual route architecture', () => {
   it('defines exactly five page types in each locale', () => {
@@ -52,6 +52,17 @@ describe('bilingual route architecture', () => {
 describe('approved public content', () => {
   it('lists exactly four projects in the approved order', () => {
     expect(projects.map(([name]) => name)).toEqual(['Ternux', 'ADT', 'DroidNux', 'Songjog']);
+  });
+
+  it('provides bilingual project detail and a direct evidence/documentation link for every project', () => {
+    expect(projectDetails).toHaveLength(4);
+    for (const [detailEn, detailBn, evidenceUrl, labelEn, labelBn] of projectDetails) {
+      expect(detailEn.length).toBeGreaterThan(80);
+      expect(detailBn.length).toBeGreaterThan(80);
+      expect(evidenceUrl).toMatch(/^https:\/\/github\.com\/soobujmiah\//);
+      expect(labelEn.length).toBeGreaterThan(5);
+      expect(labelBn).toMatch(/[ঀ-৿]/);
+    }
   });
 
   it('keeps each project linked to its repository', () => {
