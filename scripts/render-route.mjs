@@ -20,6 +20,7 @@ export function renderPage(template, page, locale) {
       : ['Android Software Development','Android Device Support','Windows & Linux Computer Solutions','Web Development & Digital Solutions','AI & Automation Systems','Office Administration & Business Operations','Technical Consultation & Support'])
       .map((label, i) => `<article class="route-card"><span class="route-number">0${i + 1}</span><h2>${label}</h2><p>${escapeHtml(serviceDescriptions[i][index])}</p></article>`).join('')}</div>`
     : '';
+  const pageNumber = String(pages.findIndex((item) => item.key === page.key) + 1).padStart(2, '0');
   const title = `${page.title[index]} — Sobuj Miah`;
   const description = page.description[index];
   let html = template
@@ -37,7 +38,20 @@ export function renderPage(template, page, locale) {
     .replace(/<a class="wordmark" href="[^"]*"[^>]*>/, `<a class="wordmark" href="${locale === 'bn' ? '/bn/' : '/'}">`)
     .replace(/<a class="topbar-contact" href="[^"]*">[\s\S]*?<\/a>/, `<a class="topbar-contact" href="${page[locale]}">${locale === 'bn' ? 'যোগাযোগ' : 'Open page'} <span aria-hidden="true">↗</span></a>`)
     .replace('aria-label="Open navigation"', `aria-label="${locale === 'bn' ? 'নেভিগেশন খুলুন' : 'Open navigation'}"`)
-    .replace(/<main id="main" tabindex="-1">[\s\S]*?<\/main>/, `<main id="main" tabindex="-1"><div class="world-layer" aria-hidden="true"><canvas id="world-canvas"></canvas><div class="scene-loader" id="scene-loader"><span class="loader-mark"></span><span class="loader-label">${locale === 'bn' ? 'পরিবেশ প্রস্তুত হচ্ছে' : 'Preparing the environment'}</span></div><div class="scene-fallback" id="scene-fallback"><span class="fallback-ring"></span><span class="fallback-copy">${locale === 'bn' ? 'প্রকৌশলের জগৎ' : 'The Engineering Universe'}</span></div></div><section class="route-page"><div class="route-kicker">${locale === 'bn' ? 'সবুজ মিয়া / পেশাগত পরিচয়' : 'SOBUJ MIAH / INDEPENDENT ENGINEERING'}</div><h1>${escapeHtml(page.heading[index])}</h1><p class="route-lead">${escapeHtml(page.lead[index])}</p><div class="route-copy">${page.body[index].split(/\\n\\n+/).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}</div>${projectMarkup}${serviceMarkup}${channelMarkup}<div class="route-actions"><a class="button button-primary" href="${page.key === 'contact' ? 'mailto:soobujmiah@gmail.com' : page.key === 'home' ? '/projects/' : '/contact/'}">${page.cta[index]} ↗</a><a class="language-switch" href="${alternate}">${locale === 'bn' ? 'ইংরেজি' : 'বাংলা'} <span aria-hidden="true">↗</span></a></div></section><footer class="route-footer"><span>© 2027 Sobuj Miah</span><span>${locale === 'bn' ? 'প্রমাণভিত্তিক প্রকৌশল' : 'Engineering, verified by evidence'}</span></footer></main>`)
+    .replace(/<main id="main" tabindex="-1">[\s\S]*?<\/main>/, `<main id="main" tabindex="-1"><div class="world-layer" aria-hidden="true"><canvas id="world-canvas"></canvas><div class="scene-loader" id="scene-loader"><span class="loader-mark"></span><span class="loader-label">${locale === 'bn' ? 'পরিবেশ প্রস্তুত হচ্ছে' : 'Preparing the environment'}</span></div><div class="scene-fallback" id="scene-fallback"><span class="fallback-ring"></span><span class="fallback-copy">${locale === 'bn' ? 'প্রকৌশলের জগৎ' : 'The Engineering Universe'}</span></div></div><section class="route-page route-page--${page.key}">
+  <div class="route-hero">
+    <div class="route-hero-copy">
+      <div class="route-kicker"><span>${locale === 'bn' ? 'সবুজ মিয়া / স্বাধীন প্রকৌশল' : 'SOBUJ MIAH / INDEPENDENT ENGINEERING'}</span><b>${pageNumber} / 05</b></div>
+      <h1>${escapeHtml(page.heading[index])}</h1>
+      <p class="route-lead">${escapeHtml(page.lead[index])}</p>
+      <div class="route-actions"><a class="button button-primary" href="${page.key === 'contact' ? 'mailto:soobujmiah@gmail.com' : page.key === 'home' ? '/projects/' : '/contact/'}">${page.cta[index]} ↗</a><a class="language-switch" href="${alternate}">${locale === 'bn' ? 'ইংরেজি' : 'বাংলা'} <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="route-visual" aria-hidden="true"><div class="route-orbit route-orbit--outer"></div><div class="route-orbit route-orbit--middle"></div><div class="route-orbit route-orbit--inner"></div><div class="route-orb"></div><div class="route-visual-cross"></div><span class="route-visual-index">SM / ${pageNumber}</span><span class="route-visual-caption">${locale === 'bn' ? 'ধারণা · নকশা · নির্মাণ' : 'IDEA · DESIGN · ENGINEERING'}</span></div>
+  </div>
+  <div class="route-body"><div class="route-body-label">${locale === 'bn' ? 'এই অধ্যায় সম্পর্কে' : 'THE STORY / 0' + pageNumber}</div><div class="route-copy">${page.body[index].split(/\\n\\n+/).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}</div></div>
+  ${projectMarkup}${serviceMarkup}${channelMarkup}
+  <div class="route-bottomline"><span>${locale === 'bn' ? 'আরও নিচে এগিয়ে যান' : 'CONTINUE THE JOURNEY'}</span><span>↓</span></div>
+</section><footer class="route-footer"><span>© 2027 Sobuj Miah</span><span>${locale === 'bn' ? 'প্রমাণভিত্তিক প্রকৌশল' : 'Engineering, verified by evidence'}</span></footer></main>`)
     .replace(/<a class="skip-link" href="#main">[^<]*<\/a>/, `<a class="skip-link" href="#main">${locale === 'bn' ? 'মূল অংশে যান' : 'Skip to content'}</a>`)
     .replace(/<meta property="og:image:alt" content="[^"]*"\s*\/>/, `<meta property="og:image:alt" content="${escapeHtml(title)}" />`)
     .replace(/<noscript>[\s\S]*?<\/noscript>/, `<noscript><p class="noscript">${locale === 'bn' ? 'দৃশ্যমান পরিবেশ চালু করতে জাভাস্ক্রিপ্ট প্রয়োজন।' : 'JavaScript is required to initialise the visual environment.'}</p></noscript>`)
