@@ -36,7 +36,7 @@ export function renderPage(template, page, locale) {
     .replace('</head>', `<link rel="alternate" hreflang="en" href="${routeUrl(page.en)}" /><link rel="alternate" hreflang="bn" href="${routeUrl(page.bn)}" /><link rel="alternate" hreflang="x-default" href="${routeUrl(page.en)}" /></head>`)
     .replace(/<nav class="primary-nav" id="primary-nav"[^>]*>[\s\S]*?<\/nav>/, `<nav class="primary-nav" id="primary-nav">${nav}</nav>`)
     .replace(/<a class="wordmark" href="[^"]*"[^>]*>/, `<a class="wordmark" href="${locale === 'bn' ? '/bn/' : '/'}">`)
-    .replace(/<a class="topbar-contact" href="[^"]*">[\s\S]*?<\/a>/, `<a class="topbar-contact" href="${page[locale]}">${locale === 'bn' ? 'যোগাযোগ' : 'Open page'} <span aria-hidden="true">↗</span></a>`)
+    .replace(/<a class="topbar-contact" href="[^"]*">[\s\S]*?<\/a>/, `<a class="topbar-contact" href="${locale === 'bn' ? '/bn/contact/' : '/contact/'}">${locale === 'bn' ? 'যোগাযোগ' : 'Contact'} <span aria-hidden="true">↗</span></a>`)
     .replace('aria-label="Open navigation"', `aria-label="${locale === 'bn' ? 'নেভিগেশন খুলুন' : 'Open navigation'}"`)
     .replace(/<main id="main" tabindex="-1">[\s\S]*?<\/main>/, `<main id="main" tabindex="-1"><div class="world-layer" aria-hidden="true"><canvas id="world-canvas"></canvas><div class="scene-loader" id="scene-loader"><span class="loader-mark"></span><span class="loader-label">${locale === 'bn' ? 'পরিবেশ প্রস্তুত হচ্ছে' : 'Preparing the environment'}</span></div><div class="scene-fallback" id="scene-fallback"><span class="fallback-ring"></span><span class="fallback-copy">${locale === 'bn' ? 'প্রকৌশলের জগৎ' : 'The Engineering Universe'}</span></div></div><section class="route-page route-page--${page.key}">
   <div class="route-hero">
