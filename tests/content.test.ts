@@ -104,7 +104,7 @@ describe('approved public content', () => {
   });
 
   it('publishes only the seven approved contact channels', () => {
-    expect(channels.map(([name]) => name)).toEqual(['GitHub', 'LinkedIn', 'Telegram', 'DEV Community', 'About.me', 'Email', 'WhatsApp']);
+    expect(channels.map(([name]) => name)).toEqual(['WhatsApp', 'Telegram', 'Email', 'LinkedIn', 'DEV Community', 'About.me', 'GitHub']);
     expect(channels).toHaveLength(7);
   });
 
