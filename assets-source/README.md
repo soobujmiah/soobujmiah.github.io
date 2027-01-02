@@ -48,10 +48,10 @@ If Blender is unavailable, stop that operation and use a free alternative; do no
 From Blender's background mode, point the script at the scene/collection and output path:
 
 ```bash
-blender --background assets-source/jazari-character.blend --python assets-source/scripts/blender/export_gltf.py -- /path/to/output.glb
+blender --background /path/to/approved-digital-twin.blend --python /path/to/export_gltf.py -- /path/to/output.glb
 ```
 
-The script exports only the selected/collection objects with animation, applies modifiers and uses Y-up glTF conventions. Adjust collection/object filters for the actual scene once it exists.
+The repository does not currently contain an approved `.blend` source or the referenced export helper. Treat this as a template command only; add and verify a real export script before relying on it. Do not use the rejected hosted procedural blockout as the source model.
 
 ## GLB validation helper
 

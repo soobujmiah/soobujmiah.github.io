@@ -71,3 +71,37 @@ The Vite middleware intercepts known page paths before the generic SPA fallback 
 - The 3D scene chunk is 620.45 kB (174.86 kB gzip) and still produces Vite's large-chunk warning.
 - No Digital Twin mesh, rig, animation or GLB exists yet.
 - QA verifies route rendering and structural/accessibility behaviour, not final visual design approval.
+
+
+## Follow-up local verification and live Lighthouse audit
+
+Environment: isolated hosted Linux sandbox, Node.js 22.22.1, Playwright Chromium installed under a writable sandbox-local cache. These are lab checks, not measurements from the owner's Android phone.
+
+| Check | Result |
+|---|---|
+| `npm ci` | Pass; 0 reported vulnerabilities; two transitive Node engine warnings (minimum 22.22.2) |
+| `npm run typecheck` | Pass |
+| `npm run lint` | Pass |
+| `npm test` | 11/11 pass |
+| `npm run qa` | 107/107 pass after the mobile overflow fix |
+
+Lighthouse was run against the live homepage (`https://soobujmiah.github.io/`):
+
+| Category | Desktop | Mobile emulation |
+|---|---:|---:|
+| Performance | 100 | 100 |
+| Accessibility | 100 | 100 |
+| Best Practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+| Metric | Desktop | Mobile emulation |
+|---|---:|---:|
+| First Contentful Paint | 0.9 s | 1.3 s |
+| Largest Contentful Paint | 0.9 s | 1.7 s |
+| Speed Index | 1.2 s | 1.3 s |
+| Total Blocking Time | 20 ms | 20 ms |
+| Cumulative Layout Shift | 0 | 0 |
+
+The follow-up found a 1 px overflow on both Services routes at 390 px, caused by the rotated decorative orbit. The mobile `.route-visual` now clips its decorative overflow, and QA now requires exactly zero horizontal overflow. The full 107-check rerun passed.
+
+The live homepage Lighthouse scores do not prove physical Android GPU performance, thermal stability, battery use, or final visual quality. The 620.78 kB (175.00 kB gzip) Three.js scene chunk remains lazy-loaded and still triggers Vite's bundle-size warning.

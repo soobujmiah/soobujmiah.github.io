@@ -18,15 +18,16 @@ Language integrity is mandatory: English routes use English UI/copy; Bangla rout
 
 ## Current repository state
 
-- Default branch: `main`.
-- Active implementation branch: `feat/immersive-portfolio-foundation`.
-- Draft PR #1 is open and unmerged.
-- The branch contains ten statically generated bilingual routes. GitHub Actions run 53198915387 passed typecheck, lint, 11 tests, production build and 107/107 browser QA checks, including all ten direct Vite development routes.
+- Production branch: `main`; the live site is deployed at https://soobujmiah.github.io/.
+- Foundation PR #1 and GitHub Pages deployment PR #2 are merged. The latest production deployment workflow succeeded.
+- All ten approved English/Bangla routes are live and were checked after deployment.
 - The procedural Three.js/WebGL2 environment is reusable engineering infrastructure. It is not a personal Digital Twin.
-- The personal Digital Twin is not built; no model, rig, animation or GLB is present.
-- Route-specific SEO metadata and a ten-route hreflang sitemap are generated during build. No production deployment or Search Console verification change has been made.
+- The hosted procedural character blockout was visually rejected because it does not resemble the owner. It is not approved and must not be integrated or described as a Digital Twin.
+- The public repository contains no approved personal head mesh, rig, animation or GLB. Real photo-to-3D reconstruction remains blocked by the lack of a confirmed free, supported Android/Termux pipeline.
+- Lighthouse on the live homepage scored 100 in Performance, Accessibility, Best Practices and SEO on both desktop and mobile emulation. These are lab results, not physical-device benchmarks.
+- A follow-up feature branch fixes a one-pixel decorative overflow on the two Services routes and tightens QA to require zero horizontal overflow.
 
-See [the refreshed repository audit](docs/PORTFOLIO_AUDIT_2027-01-01.md) and [current progress](docs/PORTFOLIO_PROGRESS.md) for evidence and blockers.
+See [current progress](docs/PORTFOLIO_PROGRESS.md) and [QA evidence](docs/QA_EVIDENCE_2027-01-02.md) for current evidence and blockers.
 
 ## Project content rules
 
