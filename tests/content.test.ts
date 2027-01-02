@@ -97,6 +97,14 @@ describe('approved public content', () => {
     expect(channels).toHaveLength(7);
   });
 
+  it('restores both owner-backed Google Search Console verification methods', () => {
+    const template = readFileSync(resolve(process.cwd(), 'index.html'), 'utf8');
+    const verificationFile = readFileSync(resolve(process.cwd(), 'public/google7974d87a16aa1b38.html'), 'utf8');
+    expect(template.match(/name="google-site-verification"/g)).toHaveLength(1);
+    expect(template).toContain('content="Z7hOImSydB4nMFUCSyYaLVRpIPHu8FJBlIbfVSbhWs8"');
+    expect(verificationFile).toBe('google-site-verification: google7974d87a16aa1b38.html\\n');
+  });
+
   it('keeps the approved canonical origin', () => {
     expect(origin).toBe('https://soobujmiah.github.io');
   });
