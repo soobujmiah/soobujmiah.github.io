@@ -74,7 +74,7 @@ try {
     check(`locale metadata ${path}`, state.lang === locale && state.title.length > 8 && state.description.length > 40, JSON.stringify({ lang: state.lang, title: state.title }));
     check(`canonical and hreflang ${path}`, state.canonical === expectedCanonical && state.alternates.length === 3, JSON.stringify({ canonical: state.canonical, alternates: state.alternates }));
     check(`navigation and single H1 ${path}`, state.navCount === 5 && state.headingCount === 1);
-    check(`responsive width ${path}`, state.overflow <= 1, `overflow=${state.overflow}px`);
+    check(`responsive width ${path}`, state.overflow === 0, `overflow=${state.overflow}px`);
     check(`language switch ${path}`, state.languageSwitch === (locale === 'en' ? `/bn${path === '/' ? '/' : path}` : path.replace('/bn', '') || '/'), String(state.languageSwitch));
     if (key === 'projects') check(`four projects ${path}`, state.projectCount === 4, `count=${state.projectCount}`);
     if (key === 'services') check(`seven services ${path}`, state.serviceCount === 7, `count=${state.serviceCount}`);
