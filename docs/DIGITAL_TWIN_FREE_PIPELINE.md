@@ -29,13 +29,13 @@ Target deliverable: a recognisable full-body humanoid with natural face and hair
 ## Current hosted scene
 
 - Project: `Sobuj Miah — Personal Digital Twin` (private hosted project; project link is shared in the conversation, not committed here).
-- Committed scene revision: 2.
-- Editable hero collection: 36 separate body/face/clothing parts.
+- Committed scene revision: 3.
+- Editable hero collection: 51 separate body/face/clothing parts.
 - Clothing: deep teal-blue panjabi with collar, placket and buttons; charcoal trousers and dark shoes.
 - Materials: procedural Principled BSDF values.
 - Armature: 15 bones covering root, spine, head, both arms/hands and both legs/feet.
 - Animation: named `Sobuj_Idle_Breathing` action, 120 frames at 30 fps, subtle breathing/head motion.
-- Export: GLB 946,508 bytes; editable Blender scene 2,856,179 bytes.
+- Export: GLB 1,025,272 bytes; editable Blender scene 3,103,394 bytes.
 - Preview: a 720×900 render was generated. The session could not retrieve the rendered image for agent visual inspection; framing, geometry quality, contact and likeness remain unverified.
 - Important: the face is still a primitive-based blockout, not a sculpted realistic likeness. Separate rigid parts are bone-parented; skin deformation/weight painting has not been implemented or validated.
 
